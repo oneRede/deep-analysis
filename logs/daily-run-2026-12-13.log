@@ -1,0 +1,556 @@
+========================================
+开始时间: 2026-12-13 07:00:04
+========================================
+正在运行 RSS 聚合器...
+/Users/rede/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+✅ 已从 /Users/rede/Git/deep_analysis/.env 加载环境变量
+============================================================
+📰 AI技术追踪 - 每日报告
+📅 报告日期: 2026-12-12 (昨天)
+🕐 运行时间: 2026-12-13 07:00:05
+============================================================
+
+🤖 使用本地模型: qwen2.5:3b
+✅ Ollama 连接成功，模型 qwen2.5:3b 可用
+
+🚀 开始抓取 RSS feeds - 2026-12-13 07:00:05
+
+
+============================================================
+🕷️  自定义网页爬取
+============================================================
+
+🕷️  爬取: DeepSeek Blog (https://deepseek.ai/blog)
+✅ DeepSeek Blog: 10 篇文章
+🕷️  爬取: DeepSeek Research (https://www.deepseek.ai/research)
+✅ DeepSeek Research: 10 篇文章
+🕷️  爬取: Qwen Blog (https://qwenlm.github.io/blog/)
+✅ Qwen Blog: 5 篇文章
+🕷️  爬取: Zhipu AI Research (https://www.zhipuai.cn/en/research/)
+✅ Zhipu AI Research: 7 篇文章
+🕷️  爬取: Kimi Blog (https://platform.kimi.ai/blog)
+✅ Kimi Blog: 9 篇文章
+🕷️  爬取: Anthropic Research (https://www.anthropic.com/research)
+✅ Anthropic Research: 19 篇文章
+🕷️  爬取 OpenAI (使用Playwright)
+🕷️  爬取: OpenAI News (https://openai.com/news)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI News: 12 篇文章
+🕷️  爬取: OpenAI Research (https://openai.com/research)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI Research: 0 篇文章
+✅ OpenAI 总计: 12 篇文章
+🕷️  爬取: xAI Blog (https://x.ai/blog)
+✅ xAI Blog: 11 篇文章
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/blog)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/blog) 失败: 429 Client Error: Too Many Requests for url: https://www.physicalintelligence.company/blog
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/research)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/research) 失败: 429 Client Error: Too Many Requests for url: https://www.physicalintelligence.company/research
+🕷️  爬取: Skild AI (https://www.skild.ai/blogs)
+🕷️  爬取: Figure AI (https://www.figure.ai/news)
+🕷️  爬取: 1X Technologies (https://www.1x.tech/discover)
+🕷️  爬取: UBTECH (优必选) (https://www.ubtrobot.com/en/news-list)
+🕷️  爬取: Unitree (宇树科技) (https://www.unitree.com/)
+🕷️  爬取: Agibot (智元机器人) (https://agibot.com/news)
+✅ Skild AI: 15 篇文章
+✅ 1X Technologies: 11 篇文章
+✅ UBTECH (优必选): 4 篇文章
+✅ Unitree (宇树科技): 4 篇文章
+✅ Agibot (智元机器人): 8 篇文章
+🕷️  爬取: Agibot Research (https://agibot.com/research/)
+❌ 爬取 Agibot Research 失败: 404 Client Error: Not Found for url: https://agibot.com/research/content/featured.js
+🕷️  爬取: Cerebras (https://www.cerebras.ai/blog)
+✅ Cerebras: 43 篇文章
+🕷️  爬取: Cerebras (https://www.cerebras.ai/publications)
+✅ Cerebras: 43 篇文章
+🕷️  爬取: SambaNova (https://sambanova.ai/blog)
+✅ SambaNova: 1 篇文章
+🕷️  爬取: Tenstorrent (https://tenstorrent.com/newsroom)
+❌ 爬取 Tenstorrent 失败: 429 Client Error: Too Many Requests for url: https://tenstorrent.com/newsroom
+🕷️  爬取: D-Matrix (https://www.d-matrix.ai/blog/)
+  📡 尝试curl方式...
+  ✅ curl成功访问
+✅ D-Matrix: 6 篇文章
+🕷️  爬取: Etched (https://etched.com/progress)
+✅ Etched: 3 篇文章
+🕷️  爬取: Etched (https://etched.com/research)
+✅ Etched: 3 篇文章
+🕷️  爬取: Cambricon (寒武纪) (https://www.cambricon.com/)
+✅ Cambricon (寒武纪): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/news)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/en/research)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Enflame (燧原科技) (https://www.enflame-tech.com/news)
+✅ Enflame (燧原科技): 8 篇文章
+🕷️  爬取: MetaX (沐曦) (https://www.metax-tech.com/news.html)
+✅ MetaX (沐曦): 0 篇文章
+🕷️  爬取: Biren (壁仞科技) (https://www.birentech.com/news/)
+✅ Biren (壁仞科技): 8 篇文章
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier1 文章: 1 篇（基于摘要）
+       处理 1/1: Joint statement from OpenAI and Anthropic on recen...
+✅ 自定义网页爬取: 1 篇文章
+
+============================================================
+🕷️  军事新闻网站爬取
+============================================================
+
+📡 爬取: Jane's Defence
+  找到 0 个文章链接，开始获取详细内容...
+✅ Jane's Defence: 0 篇文章
+📡 爬取: Army Technology
+  ⚠️  cloudscraper失败: 403 Client Error: Forbidden for url: https://www.army-technology.com/
+✅ Army Technology: 6 篇文章
+📡 爬取: 环球网军事
+✅ 环球网军事: 0 篇文章
+
+✅ 军事新闻爬取总计: 6 篇文章
+
+
+============================================================
+📂 TIER1 (13 个信源)
+============================================================
+
+📡 抓取: arXiv cs.CL (计算与语言) (https://export.arxiv.org/rss/cs.CL)
+⚠️  警告: arXiv cs.CL (计算与语言) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.AI (人工智能) (https://export.arxiv.org/rss/cs.AI)
+✅ arXiv cs.AI (人工智能): 0 篇新文章
+📡 抓取: arXiv cs.LG (机器学习) (https://export.arxiv.org/rss/cs.LG)
+⚠️  警告: arXiv cs.LG (机器学习) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.RO (机器人) (https://export.arxiv.org/rss/cs.RO)
+⚠️  警告: arXiv cs.RO (机器人) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.CV (计算机视觉) (https://export.arxiv.org/rss/cs.CV)
+⚠️  警告: arXiv cs.CV (计算机视觉) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.AR (硬件架构) (https://export.arxiv.org/rss/cs.AR)
+⚠️  警告: arXiv cs.AR (硬件架构) - <unknown>:2:0: syntax error
+📡 抓取: arXiv physics.optics (光学/光计算) (https://export.arxiv.org/rss/physics.optics)
+⚠️  警告: arXiv physics.optics (光学/光计算) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.ET (新兴技术) (https://export.arxiv.org/rss/cs.ET)
+⚠️  警告: arXiv cs.ET (新兴技术) - <unknown>:2:0: syntax error
+📡 抓取: arXiv cs.PL (编程语言) (https://export.arxiv.org/rss/cs.PL)
+✅ arXiv cs.PL (编程语言): 0 篇新文章
+📡 抓取: NVIDIA Technical Blog (https://developer.nvidia.com/blog/feed/)
+✅ NVIDIA Technical Blog: 0 篇新文章
+📡 抓取: NVIDIA AI Blog (https://blogs.nvidia.com/blog/category/deep-learning/feed/)
+✅ NVIDIA AI Blog: 0 篇新文章
+📡 抓取: Google DeepMind Blog (https://deepmind.google/blog/rss.xml)
+✅ Google DeepMind Blog: 0 篇新文章
+📡 抓取: SK hynix Newsroom (https://news.skhynix.com/en/feed/)
+✅ SK hynix Newsroom: 0 篇新文章
+
+============================================================
+📂 TIER2 (22 个信源)
+============================================================
+
+📡 抓取: CMU Machine Learning Blog (https://blog.ml.cmu.edu/feed/)
+✅ CMU Machine Learning Blog: 0 篇新文章
+📡 抓取: Hugging Face Blog (https://huggingface.co/blog/feed.xml)
+✅ Hugging Face Blog: 0 篇新文章
+📡 抓取: The Gradient (https://thegradient.pub/rss/)
+✅ The Gradient: 0 篇新文章
+📡 抓取: Together AI Blog (https://www.together.ai/blog/rss.xml)
+✅ Together AI Blog: 0 篇新文章
+📡 抓取: LLVM Blog (https://blog.llvm.org/index.xml)
+✅ LLVM Blog: 0 篇新文章
+📡 抓取: Rust Blog (https://blog.rust-lang.org/feed.xml)
+✅ Rust Blog: 0 篇新文章
+📡 抓取: V8 Blog (https://v8.dev/blog.atom)
+✅ V8 Blog: 0 篇新文章
+📡 抓取: WebKit Blog (https://webkit.org/feed/)
+✅ WebKit Blog: 0 篇新文章
+📡 抓取: Mozilla Hacks (https://hacks.mozilla.org/feed/)
+✅ Mozilla Hacks: 0 篇新文章
+📡 抓取: MaskRay (Fangrui Song) (https://maskray.me/blog/atom.xml)
+⚠️  警告: MaskRay (Fangrui Song) - document declared as us-ascii, but parsed as utf-8
+📡 抓取: Embedded in Academia (John Regehr) (https://blog.regehr.org/feed)
+✅ Embedded in Academia (John Regehr): 0 篇新文章
+📡 抓取: Eli Bendersky's website (https://eli.thegreenplace.net/feeds/all.atom.xml)
+✅ Eli Bendersky's website: 0 篇新文章
+📡 抓取: Adrian Sampson's blog (https://www.cs.cornell.edu/~asampson/blog.xml)
+✅ Adrian Sampson's blog: 0 篇新文章
+📡 抓取: Daniel Lemire's blog (https://lemire.me/blog/feed/)
+✅ Daniel Lemire's blog: 0 篇新文章
+📡 抓取: Meta LLaMA Releases (https://github.com/meta-llama/llama-models/releases.atom)
+✅ Meta LLaMA Releases: 0 篇新文章
+📡 抓取: Mistral AI Releases (https://github.com/mistralai/mistral-inference/releases.atom)
+✅ Mistral AI Releases: 0 篇新文章
+📡 抓取: OpenAI GPT Releases (https://github.com/openai/openai-python/releases.atom)
+✅ OpenAI GPT Releases: 0 篇新文章
+📡 抓取: Anthropic Claude Releases (https://github.com/anthropics/anthropic-sdk-python/releases.atom)
+✅ Anthropic Claude Releases: 0 篇新文章
+📡 抓取: SambaNova Blog (https://sambanova.ai/blog/rss.xml)
+✅ SambaNova Blog: 0 篇新文章
+📡 抓取: TrendForce Insights (https://insights.trendforce.com/feed)
+✅ TrendForce Insights: 0 篇新文章
+📡 抓取: SemiEngineering (https://semiengineering.com/feed/)
+✅ SemiEngineering: 0 篇新文章
+📡 抓取: Nature Photonics (https://www.nature.com/nphoton.rss)
+✅ Nature Photonics: 0 篇新文章
+
+============================================================
+📂 TIER3 (30 个信源)
+============================================================
+
+📡 抓取: 量子位 (https://www.qbitai.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027...
+✅ 量子位: 1 篇新文章
+📡 抓取: r/MachineLearning (https://www.reddit.com/r/MachineLearning/.rss)
+✅ r/MachineLearning: 0 篇新文章
+📡 抓取: r/LocalLLaMA (https://www.reddit.com/r/LocalLLaMA/.rss)
+✅ r/LocalLLaMA: 0 篇新文章
+📡 抓取: r/Compilers (https://www.reddit.com/r/Compilers/.rss)
+✅ r/Compilers: 0 篇新文章
+📡 抓取: r/ProgrammingLanguages (https://www.reddit.com/r/ProgrammingLanguages/.rss)
+✅ r/ProgrammingLanguages: 0 篇新文章
+📡 抓取: Tom's Hardware (https://www.tomshardware.com/feeds/all)
+  🤖 批量分析 14 篇文章...
+     批次 1/3: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: FAA drone noise complaints triple as residents bui...
+       处理 2/5: Two-thirds of planned Texas data centers don’t hav...
+       处理 3/5: Seagate has sold out all of next year's HDD supply...
+       处理 4/5: Free Game Claimer browser extension claims free ga...
+       处理 5/5: Read Tom's Hardware ad-free and dive into this wee...
+     批次 2/3: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Intel's first gaming-optimized chip with massive L...
+       处理 2/5: Data centers consume 50% of Dublin's power as Irel...
+       处理 3/5: Billionaire AI mogul Dario Amodei says he talks to...
+       处理 4/5: Corsair packs $1,000 64GB memory kit in crumpled p...
+       处理 5/5: Grab a new pre-built gaming PC before the holidays...
+     批次 3/3: 4 篇
+     处理 tier2/3/military 文章: 4 篇（基于全文）
+       处理 1/4: AI agent cracks HDMI video encryption with private...
+       处理 2/4: Ukrainian AI-guided drone smashes head-on into jet...
+       处理 3/4: U.S. confirms it is testing orbital weapons in maj...
+       处理 4/4: Elon Musk's TeraFab and TSMC move to poach chip en...
+✅ Tom's Hardware: 14 篇新文章
+📡 抓取: TechCrunch (https://techcrunch.com/feed/)
+  🤖 批量分析 3 篇文章...
+     批次 1/1: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: Google may have paused its work with data labeling...
+       处理 2/3: Ex-OpenAI and Anthropic safety insiders turn to la...
+       处理 3/3: OpenAI reportedly sees major revenue slowdown...
+✅ TechCrunch: 3 篇新文章
+📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Zoox co-founder’s newest project is a shape-shifti...
+✅ TechCrunch AI: 1 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Guns, Cash and Air Filters: AI Doom Prep Widens Be...
+✅ The Information: 1 篇新文章
+📡 抓取: Financial Times World (https://www.ft.com/world?format=rss)
+  🤖 批量分析 7 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Vance declares end of globalism as he hones populi...
+       处理 2/5: Trump accuses Zelenskyy of obstructing peace effor...
+       处理 3/5: US Senate averts shutdown by passing short-term fu...
+       处理 4/5: Iran expands attacks to throttle Gulf oil exports...
+       处理 5/5: Chart of the Week: Korea and Taiwan are US chip st...
+     批次 2/2: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: The divisions laid bare on Israel’s streets...
+       处理 2/2: The booming business of being alone...
+✅ Financial Times World: 7 篇新文章
+📡 抓取: Bloomberg Markets (https://feeds.bloomberg.com/markets/news.rss)
+  🤖 批量分析 6 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Plunging US Bank Stocks Flash a Dangerous Sign for...
+       处理 2/5: G-20 Summit in Miami, Govt shutdown averted, Lutni...
+       处理 3/5: Rubio and Vance Navigate Political Paths Beyond Tr...
+       处理 4/5: Netflix’s Greek Hit Highlights Global Streaming Ap...
+       处理 5/5: Abu Dhabi Wants Wall Street to Bring More Than Jus...
+     批次 2/2: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: BlackRock, Pictet See European Stocks Trailing in ...
+✅ Bloomberg Markets: 6 篇新文章
+📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
+  🤖 批量分析 6 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Carney, Modi Agree to Trade and Defense Pacts in C...
+       处理 2/5: Trump Signs Temporary Spending Bill to Avert Gover...
+       处理 3/5: Trump Bets Blockade Will Make Iran Buckle But Alli...
+       处理 4/5: Steven Rattner on the Reality Facing the New Democ...
+       处理 5/5: Senate Passes Bill to Avert Shutdown, Delaying Fig...
+     批次 2/2: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Lawmakers Race to Beat Funding Deadline...
+✅ Bloomberg Politics: 6 篇新文章
+📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+  🤖 批量分析 4 篇文章...
+     批次 1/1: 4 篇
+     处理 tier2/3/military 文章: 4 篇（基于全文）
+       处理 1/4: ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in ...
+       处理 2/4: Why the AI Growth-Boom Scenario Is a Leap of Faith...
+       处理 3/4: World Economy Latest: Fed Raises Rates, Signals Ad...
+       处理 4/4: Modi Eyes Key Trade Deals in Global Trip as US Tal...
+✅ Bloomberg Economics: 4 篇新文章
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+  🤖 批量分析 9 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: LADWP Offers Interim Bill Pay After ‘Malicious’ Ac...
+       处理 2/5: Nvidia’s Business Model Faces Major Overhaul...
+       处理 3/5: Jet2 Joins Ryanair Flagging Third-Party Breach of ...
+       处理 4/5: AXA Identifies Unauthorized Access to Some HK, Mac...
+       处理 5/5: Huawei Says Ascend Shipments Topped 1 Million, Bea...
+     批次 2/2: 4 篇
+     处理 tier2/3/military 文章: 4 篇（基于全文）
+       处理 1/4: Anthropic to Enter Nasdaq 100, CoreWeave Exit in I...
+       处理 2/4: Iconiq Raises $5.66 Billion for Its Next Flagship ...
+       处理 3/4: OpenAI Misses Product Revenue Goal by 42%, WSJ Say...
+       处理 4/4: AI Stocks Rebound as Oil Prices Retreat...
+✅ Bloomberg Technology: 9 篇新文章
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+  🤖 批量分析 2 篇文章...
+     批次 1/1: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: 16-year-old ‘stayed up all night’ to build an AI s...
+       处理 2/2: A pro-business mayor is shaking up France’s presid...
+✅ CNBC Top News: 2 篇新文章
+📡 抓取: CNBC World News (https://www.cnbc.com/id/100727362/device/rss/rss.html)
+✅ CNBC World News: 0 篇新文章
+📡 抓取: CNBC Technology (https://www.cnbc.com/id/19854910/device/rss/rss.html)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Europe is betting on homegrown energy startups to ...
+✅ CNBC Technology: 1 篇新文章
+📡 抓取: The New York Times HomePage (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
+✅ The New York Times HomePage: 0 篇新文章
+📡 抓取: The New York Times World (https://rss.nytimes.com/services/xml/rss/nyt/World.xml)
+  🤖 批量分析 2 篇文章...
+     批次 1/1: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: Canada’s National Security Shifts to Meet a Brave ...
+       处理 2/2: Ethel Caterham, World’s Oldest Person, Dies at 117...
+✅ The New York Times World: 2 篇新文章
+📡 抓取: The New York Times Business (https://rss.nytimes.com/services/xml/rss/nyt/Business.xml)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Helene Hahn Loyd, a Hollywood Force With a Cindere...
+✅ The New York Times Business: 1 篇新文章
+📡 抓取: The New York Times Technology (https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Police Turn to A.I., Seeking More Tools to Help So...
+✅ The New York Times Technology: 1 篇新文章
+📡 抓取: The Wall Street Journal World News (https://feeds.a.dj.com/rss/RSSWorldNews.xml)
+✅ The Wall Street Journal World News: 0 篇新文章
+📡 抓取: The Wall Street Journal US Business (https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml)
+✅ The Wall Street Journal US Business: 0 篇新文章
+📡 抓取: The Wall Street Journal Markets (https://feeds.a.dj.com/rss/RSSMarketsMain.xml)
+✅ The Wall Street Journal Markets: 0 篇新文章
+📡 抓取: The Wall Street Journal Technology (https://feeds.a.dj.com/rss/RSSWSJD.xml)
+✅ The Wall Street Journal Technology: 0 篇新文章
+📡 抓取: The Economist - The World This Week (https://www.economist.com/the-world-this-week/rss.xml)
+⚠️  警告: The Economist - The World This Week - document declared as us-ascii, but parsed as utf-8
+📡 抓取: The Economist Business (https://www.economist.com/business/rss.xml)
+⚠️  警告: The Economist Business - document declared as us-ascii, but parsed as utf-8
+📡 抓取: The Economist Finance & Economics (https://www.economist.com/finance-and-economics/rss.xml)
+⚠️  警告: The Economist Finance & Economics - document declared as us-ascii, but parsed as utf-8
+📡 抓取: The Economist International (https://www.economist.com/international/rss.xml)
+⚠️  警告: The Economist International - document declared as us-ascii, but parsed as utf-8
+📡 抓取: The Economist Science & Technology (https://www.economist.com/science-and-technology/rss.xml)
+⚠️  警告: The Economist Science & Technology - document declared as us-ascii, but parsed as utf-8
+
+============================================================
+📂 MILITARY (7 个信源)
+============================================================
+
+📡 抓取: Defense News (https://www.defensenews.com/arc/outboundfeeds/rss/)
+✅ Defense News: 0 篇新文章
+📡 抓取: Military Times (https://www.militarytimes.com/m/rss/)
+⚠️  警告: Military Times - <unknown>:214:71: not well-formed (invalid token)
+📡 抓取: Breaking Defense (https://breakingdefense.com/full-rss-feed/?v=2)
+✅ Breaking Defense: 0 篇新文章
+📡 抓取: Stars and Stripes (https://subscribe.stripes.com/rss)
+⚠️  警告: Stars and Stripes - document declared as us-ascii, but parsed as utf-8
+📡 抓取: TASS Defense (http://tass.com/rss/v2.xml)
+  🤖 批量分析 56 篇文章...
+     批次 1/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Houthis claim attacks on Jeddah’s port, facilities...
+       处理 2/5: New speaker of Libya’s parliament to set off on of...
+       处理 3/5: TASS receives special Runet Award for its project ...
+       处理 4/5: Russian Film Festival in Paris is important diplom...
+       处理 5/5: Initiative for New Year truce confirms Russia’s re...
+     批次 2/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Twelve injured in Ukrainian drone attack on Valuyk...
+       处理 2/5: Dmitriev to participate in G20 summit events as pa...
+       处理 3/5: Russian ambassador does not rule out Moldova could...
+       处理 4/5: Dmitry Bivol defends three world boxing championsh...
+       处理 5/5: Government resignation will not change Belgium’s s...
+     批次 3/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Berlin prepares measures to exert pressure on Saxo...
+       处理 2/5: Serbian military counterintelligence joins investi...
+       处理 3/5: Most Germans expect AfD to win next Bundestag elec...
+       处理 4/5: Russian Ice Hockey Federation rejects compromises ...
+       处理 5/5: Support for Kiev to be key factor in upcoming Euro...
+     批次 4/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Russia ready to provide assistance to Serbia follo...
+       处理 2/5: State Duma member proposes creating global constit...
+       处理 3/5: Austrian expert doubts Kiev’s readiness to observe...
+       处理 4/5: Russian embassy offers condolences over explosion ...
+       处理 5/5: Alpine skiing season opens in Russia...
+     批次 5/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: EU to maintain aggressive anti-Russian rhetoric ev...
+       处理 2/5: EU can best aid Ukraine settlement by ending assis...
+       处理 3/5: Seven killed, about 1,300 injured in defense plant...
+       处理 4/5: EU stance prevents substantive engagement in talks...
+       处理 5/5: Military conscription for young people possible in...
+     批次 6/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: EU must change policy to restore with Moscow — Rus...
+       处理 2/5: IN BRIEF: Powerful explosion at Serbian defense pl...
+       处理 3/5: Two killed in gyrocopter crash in Russia’s Far Eas...
+       处理 4/5: Russia expects G20 summit to provide impetus for r...
+       处理 5/5: Defense plant blast near Belgrade kills firefighte...
+     批次 7/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Russian forces strike locomotive used to haul trai...
+       处理 2/5: Russian forces strike energy facilities behind Ukr...
+       处理 3/5: Russian forces strike Ukrtelecom data center with ...
+       处理 4/5: Channel One journalist Mikhail Akinchenko released...
+       处理 5/5: Russian forces strike transport, energy facilities...
+     批次 8/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Russian forces strike two gas distribution station...
+       处理 2/5: Russian forces strike beam bridge in Zaporozhye...
+       处理 3/5: Russian air defenses shoot down 892 Ukrainian dron...
+       处理 4/5: Russian forces strike roll-on/roll-off vessel carr...
+       处理 5/5: Russian forces strike three electrical substations...
+     批次 9/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Ukrainian attacks kill three civilians, injured 18...
+       处理 2/5: Over 300 people hospitalized following defense pla...
+       处理 3/5: At least 200 injured following blast at defense pl...
+       处理 4/5: Over 600 drones detected flying toward Moscow Regi...
+       处理 5/5: Powerful explosion hits defense facility near Belg...
+     批次 10/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Rally in Berlin calls for peace with Russia, conti...
+       处理 2/5: Trump may order military operation in Cuba by year...
+       处理 3/5: Kim Jong Un announces plans to open nearly 100 fac...
+       处理 4/5: US Congress approves funding bill through March 19...
+       处理 5/5: Trump raises his voice at Zelensky during phone ca...
+     批次 11/12: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Bivol defends three world titles against Smith in ...
+       处理 2/5: IMF deems Ukraine effectively insolvent without do...
+       处理 3/5: Security council deputy chairman urges early groun...
+       处理 4/5: US envoy to NATO sees prospect of broader Ukraine ...
+       处理 5/5: Kherson Region boosts energy facility security wit...
+     批次 12/12: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Zelensky says Ukraine ready for equal prisoner exc...
+✅ TASS Defense: 56 篇新文章
+📡 抓取: Military.com (https://www.military.com/feed/)
+  🤖 批量分析 5 篇文章...
+     批次 1/1: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Ethel Caterham, the World's Oldest Person, Dies at...
+       处理 2/5: Army Veteran and Single Mom of 4 Has Waited 11 Yea...
+       处理 3/5: China Tested Space Weapon in Low-Earth Orbit, Pent...
+       处理 4/5: TCAVA Veterans Benefits Bill Passes Senate: What C...
+       处理 5/5: Army-Navy Game 2026: Readers Pick Navy in Military...
+✅ Military.com: 5 篇新文章
+📡 抓取: The War Zone (https://www.twz.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: China’s Mysterious Trimaran Is An Ultra-Modular Un...
+✅ The War Zone: 1 篇新文章
+
+============================================================
+📊 总计: 122 篇新文章
+============================================================
+
+
+============================================================
+📄 报告预览 - 2026-12-12
+============================================================
+
+# RSS 聚合报告 - 2026-12-12
+
+**生成时间**: 2026-12-13 07:11:46
+**报告日期**: 2026-12-12 (昨天)
+**新发现文章**: 122 篇
+
+## 📊 分类统计
+
+- **AI模型**: 1 篇
+- **Harness工程**: 3 篇
+- **具身智能**: 3 篇
+- **AI芯片**: 3 篇
+- **军事技术**: 15 篇
+- **经济**: 21 篇
+- **时政**: 69 篇
+- **AI应用**: 7 篇
+
+---
+
+## 🏷️  AI模型
+
+**1 篇文章**
+
+### 1. Read Tom's Hardware ad-free and dive into this week's Premium exclusives
+- **来源**: Tom's Hardware (TIER3)
+- **发布日期**: Sat, 12 Dec 2026 16:05:00 +0000 (今天)
+- **类型**: news
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://...
+
+
+============================================================
+✅ 报告已保存到: /Users/rede/Git/deep_analysis/report/2026-12-12
+============================================================
+   📄 全部文章: rss-aggregation-2026-12-12.md
+   📄 AI模型: rss-aggregation-2026-12-12-AI模型.md
+   📄 Harness工程: rss-aggregation-2026-12-12-Harness工程.md
+   📄 具身智能: rss-aggregation-2026-12-12-具身智能.md
+   📄 AI芯片: rss-aggregation-2026-12-12-AI芯片.md
+   📄 军事技术: rss-aggregation-2026-12-12-军事技术.md
+   📄 经济: rss-aggregation-2026-12-12-经济.md
+   📄 时政: rss-aggregation-2026-12-12-时政.md
+   📄 AI应用: rss-aggregation-2026-12-12-AI应用.md
+============================================================
+✅ 缓存已更新:
+   • 今日新增: 122 个 URL
+   • 总计: 10731 个 URL，跨 29 天
+   • 缓存日期范围: 2026-11-13 至 2026-12-12
+
+🎉 完成! 昨天(2026-12-12)的文章已整理完毕
+
+退出代码: 0
+结束时间: 2026-12-13 07:11:46
+========================================
+
