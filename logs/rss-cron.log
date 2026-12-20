@@ -83569,3 +83569,219 @@ Call log:
 📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
 ⚠️  警告: Bloomberg Politics - <urlopen error [Errno 60] Operation timed out>
 📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+⚠️  警告: Bloomberg Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+⚠️  警告: Bloomberg Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: 3 big things we're watching in the holiday-shorten...
+✅ CNBC Top News: 1 篇新文章
+📡 抓取: CNBC World News (https://www.cnbc.com/id/100727362/device/rss/rss.html)
+✅ CNBC World News: 0 篇新文章
+📡 抓取: CNBC Technology (https://www.cnbc.com/id/19854910/device/rss/rss.html)
+  🤖 批量分析 3 篇文章...
+     批次 1/1: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: SpaceX aborts Starship test flight due to fuel lea...
+       处理 2/3: Anthropic to block Claude from being used to pretr...
+       处理 3/3: Senate approves AI chip export control bills amid ...
+✅ CNBC Technology: 3 篇新文章
+📡 抓取: The New York Times HomePage (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
+⚠️  警告: The New York Times HomePage - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times World (https://rss.nytimes.com/services/xml/rss/nyt/World.xml)
+⚠️  警告: The New York Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times Business (https://rss.nytimes.com/services/xml/rss/nyt/Business.xml)
+⚠️  警告: The New York Times Business - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times Technology (https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml)
+⚠️  警告: The New York Times Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Wall Street Journal World News (https://feeds.a.dj.com/rss/RSSWorldNews.xml)
+✅ The Wall Street Journal World News: 0 篇新文章
+📡 抓取: The Wall Street Journal US Business (https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml)
+✅ The Wall Street Journal US Business: 0 篇新文章
+📡 抓取: The Wall Street Journal Markets (https://feeds.a.dj.com/rss/RSSMarketsMain.xml)
+✅ The Wall Street Journal Markets: 0 篇新文章
+📡 抓取: The Wall Street Journal Technology (https://feeds.a.dj.com/rss/RSSWSJD.xml)
+✅ The Wall Street Journal Technology: 0 篇新文章
+📡 抓取: The Economist - The World This Week (https://www.economist.com/the-world-this-week/rss.xml)
+⚠️  警告: The Economist - The World This Week - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Business (https://www.economist.com/business/rss.xml)
+⚠️  警告: The Economist Business - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Finance & Economics (https://www.economist.com/finance-and-economics/rss.xml)
+⚠️  警告: The Economist Finance & Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist International (https://www.economist.com/international/rss.xml)
+⚠️  警告: The Economist International - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Science & Technology (https://www.economist.com/science-and-technology/rss.xml)
+⚠️  警告: The Economist Science & Technology - <urlopen error [Errno 61] Connection refused>
+
+============================================================
+📂 MILITARY (7 个信源)
+============================================================
+
+📡 抓取: Defense News (https://www.defensenews.com/arc/outboundfeeds/rss/)
+✅ Defense News: 0 篇新文章
+📡 抓取: Military Times (https://www.militarytimes.com/m/rss/)
+⚠️  警告: Military Times - <unknown>:214:71: not well-formed (invalid token)
+📡 抓取: Breaking Defense (https://breakingdefense.com/full-rss-feed/?v=2)
+⚠️  警告: Breaking Defense - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Stars and Stripes (https://subscribe.stripes.com/rss)
+⚠️  警告: Stars and Stripes - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: TASS Defense (http://tass.com/rss/v2.xml)
+  🤖 批量分析 55 篇文章...
+     批次 1/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Houthis attack pier in port of Saudi city of Jazan...
+       处理 2/5: Lebanese PM proposes referendum on disarming Hezbo...
+       处理 3/5: Colombian rebels learning how to operate drones in...
+       处理 4/5: SpaceX postpones Starship launch for one day due t...
+       处理 5/5: Putin to gather CIS leaders for informal pre-New Y...
+     批次 2/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Diplomat slams attempts to deny authenticity of Ma...
+       处理 2/5: Eisenkot’s team discovers empty files, formatted h...
+       处理 3/5: Russian diplomat accuses OSCE of Ukrainization of ...
+       处理 4/5: Azerbaijani, Iranian presidents call for soonest o...
+       处理 5/5: Le Pen says will not provide Kiev with additional ...
+     批次 3/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Ukrainian troops stage massive drone attack on Val...
+       处理 2/5: Lula da Silva slams G20 summit participants for fl...
+       处理 3/5: Russian forces strike Dnepr Hydroelectric Power Pl...
+       处理 4/5: Vance to run to US president in 2028 — media...
+       处理 5/5: Houthis say they struck East-West pipeline in Saud...
+     批次 4/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Two oil tankers strike mines in Strait of Hormuz —...
+       处理 2/5: Russian forces use Geran drone to hit three vessel...
+       处理 3/5: Russian diplomat assesses risk of war in Europe no...
+       处理 4/5: Turkey working to prevent escalation of Ukrainian ...
+       处理 5/5: One killed, three wounded in clashes after Hezboll...
+     批次 5/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Death toll from Serbian plant explosion mat rise t...
+       处理 2/5: US Senate fails to pass defense budget bill at its...
+       处理 3/5: BRICS doesn’t close door to new members, but its e...
+       处理 4/5: Nearly 50 Ukrainian drone shot down over Russian r...
+       处理 5/5: Over 130 ambulances attacked by Ukrainian troops i...
+     批次 6/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: British maritime agency reports attack on tanker o...
+       处理 2/5: Pope Leo XIV hails ceasefire between Russia, Ukrai...
+       处理 3/5: Tasnim: iranian high-tech specialist killed in car...
+       处理 4/5: Cuban president promises ‘hell on earth’ to any in...
+       处理 5/5: Hezbollah leader demand Lebanese authorities expel...
+     批次 7/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Russia plans to launch maritime dialogue within BR...
+       处理 2/5: Russia leads world in AI-powered robotic systems —...
+       处理 3/5: Putin discussed possible reaction to his G20 addre...
+       处理 4/5: One person killed, four others injured in Ukrainia...
+       处理 5/5: Ukrainian forces attack LPR energy infrastructure ...
+     批次 8/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Houthis launch drone attack on gas company in Saud...
+       处理 2/5: Russia views Canada as neighbor, not independent m...
+       处理 3/5: Russia-Canada trade declining, to fall below $94 m...
+       处理 4/5: 43 police officers injured, 45 arrested at pro-Net...
+       处理 5/5: Ukraine loses around $8.5 bln in five months of po...
+     批次 9/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Ukraine’s public debt situation has passed point o...
+       处理 2/5: Gas reserves in European storage facilities fall b...
+       处理 3/5: New fragment of oldest manuscript of Book of Revel...
+       处理 4/5: China increases fertilizer imports from Russia by ...
+       处理 5/5: China increases Russian pipeline gas imports by al...
+     批次 10/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Russian LNG exports to China rise by almost 40% to...
+       处理 2/5: Russian oil supplies to China rise by 17.5% in Jan...
+       处理 3/5: Ukrainian troops attack Crimean Bridge, launch ove...
+       处理 4/5: Russia, Ukraine still have work on conflict settle...
+       处理 5/5: Russia remains major global economy, says US Secre...
+     批次 11/11: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: West’s attempts to block Kaliningrad may end up wi...
+       处理 2/5: Russia’s Special Presidential envoy Dmitriev arriv...
+       处理 3/5: Russian president extends congratulations on Secur...
+       处理 4/5: Adequate response to follow no matter who tries te...
+       处理 5/5: Foreign intel services resort to all means to unde...
+✅ TASS Defense: 55 篇新文章
+📡 抓取: Military.com (https://www.military.com/feed/)
+❌ 错误: Military.com - Remote end closed connection without response
+📡 抓取: The War Zone (https://www.twz.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Is This Our First Glimpse Of A New Single-Engine C...
+✅ The War Zone: 1 篇新文章
+
+============================================================
+📊 总计: 95 篇新文章
+============================================================
+
+
+============================================================
+📄 报告预览 - 2026-12-20
+============================================================
+
+# RSS 聚合报告 - 2026-12-20
+
+**生成时间**: 2026-12-21 07:56:41
+**报告日期**: 2026-12-20 (昨天)
+**新发现文章**: 95 篇
+
+## 📊 分类统计
+
+- **AI模型**: 6 篇
+- **Harness工程**: 9 篇
+- **具身智能**: 7 篇
+- **AI芯片**: 4 篇
+- **军事技术**: 12 篇
+- **经济**: 11 篇
+- **时政**: 38 篇
+- **AI应用**: 8 篇
+
+---
+
+## 🏷️  AI模型
+
+**6 篇文章**
+
+### 1. 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得
+- **来源**: 量子位 (TIER3)
+- **发布日期**: Sun, 20 Dec 2026 07:11:46 +0000 (昨天)
+- **类型**: news
+- **优先级**: low
+- **分类**: AI模型
+- **链接**: https://www.qbitai.com/2026/12/518022.html
+- **AI 摘要**: 刘壮教授分享了他过去...
+
+
+============================================================
+✅ 报告已保存到: /Users/rede/Git/deep_analysis/report/2026-12-20
+============================================================
+   📄 全部文章: rss-aggregation-2026-12-20.md
+   📄 AI模型: rss-aggregation-2026-12-20-AI模型.md
+   📄 Harness工程: rss-aggregation-2026-12-20-Harness工程.md
+   📄 具身智能: rss-aggregation-2026-12-20-具身智能.md
+   📄 AI芯片: rss-aggregation-2026-12-20-AI芯片.md
+   📄 军事技术: rss-aggregation-2026-12-20-军事技术.md
+   📄 经济: rss-aggregation-2026-12-20-经济.md
+   📄 时政: rss-aggregation-2026-12-20-时政.md
+   📄 AI应用: rss-aggregation-2026-12-20-AI应用.md
+============================================================
+✅ 缓存已更新:
+   • 今日新增: 95 个 URL
+   • 总计: 10560 个 URL，跨 30 天
+   • 缓存日期范围: 2026-11-22 至 2026-12-20
+
+🎉 完成! 昨天(2026-12-20)的文章已整理完毕
+
+📄 查看报告：
+   open report/rss-aggregation-2026-12-21.md
+
+💡 下一步：
+   1. 浏览报告，标记感兴趣的文章
+   2. 将候选 URL 喂给 Claude，运行深度分析
+   3. 对确认收录的内容使用 /curate-research skill
