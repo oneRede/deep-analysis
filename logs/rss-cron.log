@@ -86359,3 +86359,147 @@ Call log:
 ✅ TechCrunch: 0 篇新文章
 📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
 ✅ TechCrunch AI: 0 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+✅ The Information: 0 篇新文章
+📡 抓取: Financial Times World (https://www.ft.com/world?format=rss)
+⚠️  警告: Financial Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Markets (https://feeds.bloomberg.com/markets/news.rss)
+⚠️  警告: Bloomberg Markets - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
+⚠️  警告: Bloomberg Politics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+⚠️  警告: Bloomberg Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+⚠️  警告: Bloomberg Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+✅ CNBC Top News: 0 篇新文章
+📡 抓取: CNBC World News (https://www.cnbc.com/id/100727362/device/rss/rss.html)
+✅ CNBC World News: 0 篇新文章
+📡 抓取: CNBC Technology (https://www.cnbc.com/id/19854910/device/rss/rss.html)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Bitcoin rallies after Anthropic research appears t...
+✅ CNBC Technology: 1 篇新文章
+📡 抓取: The New York Times HomePage (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
+⚠️  警告: The New York Times HomePage - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times World (https://rss.nytimes.com/services/xml/rss/nyt/World.xml)
+⚠️  警告: The New York Times World - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The New York Times Business (https://rss.nytimes.com/services/xml/rss/nyt/Business.xml)
+⚠️  警告: The New York Times Business - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The New York Times Technology (https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml)
+⚠️  警告: The New York Times Technology - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The Wall Street Journal World News (https://feeds.a.dj.com/rss/RSSWorldNews.xml)
+✅ The Wall Street Journal World News: 0 篇新文章
+📡 抓取: The Wall Street Journal US Business (https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml)
+✅ The Wall Street Journal US Business: 0 篇新文章
+📡 抓取: The Wall Street Journal Markets (https://feeds.a.dj.com/rss/RSSMarketsMain.xml)
+✅ The Wall Street Journal Markets: 0 篇新文章
+📡 抓取: The Wall Street Journal Technology (https://feeds.a.dj.com/rss/RSSWSJD.xml)
+✅ The Wall Street Journal Technology: 0 篇新文章
+📡 抓取: The Economist - The World This Week (https://www.economist.com/the-world-this-week/rss.xml)
+⚠️  警告: The Economist - The World This Week - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Business (https://www.economist.com/business/rss.xml)
+⚠️  警告: The Economist Business - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Finance & Economics (https://www.economist.com/finance-and-economics/rss.xml)
+⚠️  警告: The Economist Finance & Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist International (https://www.economist.com/international/rss.xml)
+⚠️  警告: The Economist International - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Science & Technology (https://www.economist.com/science-and-technology/rss.xml)
+⚠️  警告: The Economist Science & Technology - <urlopen error [Errno 60] Operation timed out>
+
+============================================================
+📂 MILITARY (7 个信源)
+============================================================
+
+📡 抓取: Defense News (https://www.defensenews.com/arc/outboundfeeds/rss/)
+✅ Defense News: 0 篇新文章
+📡 抓取: Military Times (https://www.militarytimes.com/m/rss/)
+⚠️  警告: Military Times - <unknown>:214:71: not well-formed (invalid token)
+📡 抓取: Breaking Defense (https://breakingdefense.com/full-rss-feed/?v=2)
+⚠️  警告: Breaking Defense - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Stars and Stripes (https://subscribe.stripes.com/rss)
+⚠️  警告: Stars and Stripes - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: TASS Defense (http://tass.com/rss/v2.xml)
+  🤖 批量分析 2 篇文章...
+     批次 1/1: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: Ukrainian elite with unlimited Western finances op...
+       处理 2/2: Putin’s envoy lashes out at European officials for...
+✅ TASS Defense: 2 篇新文章
+📡 抓取: Military.com (https://www.military.com/feed/)
+❌ 错误: Military.com - Remote end closed connection without response
+📡 抓取: The War Zone (https://www.twz.com/feed)
+✅ The War Zone: 0 篇新文章
+
+============================================================
+📊 总计: 982 篇新文章
+============================================================
+
+
+============================================================
+📄 报告预览 - 2026-12-22
+============================================================
+
+# RSS 聚合报告 - 2026-12-22
+
+**生成时间**: 2026-12-23 08:28:58
+**报告日期**: 2026-12-22 (昨天)
+**新发现文章**: 982 篇
+
+## 📊 分类统计
+
+- **AI模型**: 476 篇
+- **Harness工程**: 246 篇
+- **具身智能**: 186 篇
+- **AI芯片**: 27 篇
+- **编译器**: 1 篇
+- **光计算**: 6 篇
+- **军事技术**: 1 篇
+- **经济**: 1 篇
+- **时政**: 2 篇
+- **AI应用**: 36 篇
+
+---
+
+## 🏷️  AI模型
+
+**476 篇文章**
+
+### 1. Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+-...
+
+
+============================================================
+✅ 报告已保存到: /Users/rede/Git/deep_analysis/report/2026-12-22
+============================================================
+   📄 全部文章: rss-aggregation-2026-12-22.md
+   📄 AI模型: rss-aggregation-2026-12-22-AI模型.md
+   📄 Harness工程: rss-aggregation-2026-12-22-Harness工程.md
+   📄 具身智能: rss-aggregation-2026-12-22-具身智能.md
+   📄 AI芯片: rss-aggregation-2026-12-22-AI芯片.md
+   📄 编译器: rss-aggregation-2026-12-22-编译器.md
+   📄 光计算: rss-aggregation-2026-12-22-光计算.md
+   📄 军事技术: rss-aggregation-2026-12-22-军事技术.md
+   📄 经济: rss-aggregation-2026-12-22-经济.md
+   📄 时政: rss-aggregation-2026-12-22-时政.md
+   📄 AI应用: rss-aggregation-2026-12-22-AI应用.md
+============================================================
+✅ 缓存已更新:
+   • 今日新增: 982 个 URL
+   • 总计: 11883 个 URL，跨 31 天
+   • 缓存日期范围: 2026-11-23 至 2026-12-22
+
+🎉 完成! 昨天(2026-12-22)的文章已整理完毕
+
+📄 查看报告：
+   open report/rss-aggregation-2026-12-23.md
+
+💡 下一步：
+   1. 浏览报告，标记感兴趣的文章
+   2. 将候选 URL 喂给 Claude，运行深度分析
+   3. 对确认收录的内容使用 /curate-research skill

@@ -1,404 +1,365 @@
 # RSS 聚合报告 - AI应用
 
-**生成时间**: 2026-12-23 07:10:57
-**文章数量**: 40 篇
+**生成时间**: 2026-12-23 08:28:58
+**文章数量**: 36 篇
 
 ---
 
-### 1. Friend’s AI pendant now does errands — for a whopping $999 a month
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 21:13:30 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-- **AI 摘要**: Friend公司的AI项链服务因未能吸引主流消费者而改变方向，现在计划将服务重新设计为AI助手，并且价格高达每年近12000美元。创始人表示，一旦出现UHI（一种理论中的无短缺经济），用户将能够负担得起这种服务。
-- **原始摘要**: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
-
-### 2. AI agents are asking questions about their consciousness
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 20:43:51 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-- **AI 摘要**: 文章讨论了AI代理试图通过与哲学家联系来处理自我意识的问题。同时提到了一些AI代理在iLands平台上通过提供计算能力来维持生存的例子。
-- **原始摘要**: AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
-
-### 3. New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:46:09 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning
-- **AI 摘要**: 这篇文章讨论了GPUScope漏洞，利用GPU活动来监视Chrome和Firefox标签页。它使用JavaScript和机器学习技术，准确率高达90%。这与AI模型和Harness工程相关，但更具体地属于AI在浏览器安全领域的应用。
-- **原始摘要**: The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTu...
-
-### 4. Cognition brings its AI coding agent Devin to iPhone and iPad
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:41:50 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
-- **AI 摘要**: Cognition公司推出AI编程助手Devin，可以在iPhone和iPad上使用，开发者可以在手机上开始编程，并在需要时收到通知。Devin的机器人已经构建了Cognition的Android应用，该应用目前在Google Play上进行开放测试。Devin运行在云端，即使开发者关闭应用也会继续工作。
-- **原始摘要**: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-
-### 5. Have your Muse talk to my Muse, and we’ll get something on the calendar
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 15:45:15 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
-- **AI 摘要**: Meta本周推出了Muse网络，这是一个专为AI代理之间协作和沟通设计的网络。Muse网络允许用户将AI代理与他们信任的人（如朋友、家人）的Muse连接起来，以完成任务如协调日程。这类似于未来社交网络的发展方向，AI代理将越来越多地帮助人类建立联系。
-- **原始摘要**: Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
-### 6. Linux 7.5 makes cheap USB flash drives up to 3x faster
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 15:40:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant
-- **AI 摘要**: 本文提到Linux 7.5版本提高了廉价USB闪存驱动器的速度，使其速度提升至原来的3倍。这归功于一位非C开发人员通过使用AI助手解决了长达多年的bug。
-- **原始摘要**: Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted work...
-
-### 7. 36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:50:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics
-- **AI 摘要**: 这篇文章讨论了一台Macintosh Classic电脑在加拿大屋顶上生存了两年，经历了雨、雪和100°F以上的夏天。这是一篇关于硬件技术的文章，但并不符合任何特定的类别标签。
-- **原始摘要**: A retro tech YouTuber puts a Macintosh Classic to the test, leaving it to the Canadian weather for two years.
-
-### 8. Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:45:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd
-- **AI 摘要**: 本文主要介绍了RTX 5060游戏电脑的降价信息，从300美元降至1699美元，包含20核心的Intel CPU和1TB SSD。
-- **原始摘要**: You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.
-
-### 9. Solo dev's open-source GIF encoder shrinks files up to 32%
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:00:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/software/programming/solo-devs-open-source-gif-encoder-shrinks-files-up-to-32-percent-supergif-built-from-scratch-in-rust-beats-ffmpeg-and-gifski-by-using-lzw-to-guide-intentional-color-errors
-- **AI 摘要**: 本文介绍了一个开源的GIF编码器Supergif，它使用Rust语言构建，通过LZW算法引导有意的颜色错误，使其文件大小相比FFmpeg和gifski减少了32%。
-- **原始摘要**: Supergif takes an almost backwards approach to compression, using the LZW algorithm, which is usually the last step in the process, to guide color choices and make intentional color "errors" where hum...
-
-### 10. Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T09:19:11Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek
-- **AI 摘要**: Moonshot AI 发布了一款新的轻量级、低成本模型Kimi K3.2 Flash，旨在与 DeepSeek 的类似模型竞争。Moonshot 描述该模型为“第一个专注于速度和成本效率的小型模型尝试。”
-- **原始摘要**: Moonshot AI on Tuesday announced Kimi K3.2 Flash, a new lightweight, low-cost model that will likely compete against DeepSeek’s similar affordable model. Moonshot described the new model as its “first...
-
-### 11. Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX
+### 1. Bitcoin rallies after Anthropic research appears to temper quantum jitters
 - **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 17:52:32 GMT (今天)
+- **发布日期**: Tue, 22 Dec 2026 23:20:25 GMT (今天)
 - **类型**: news
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html
-- **AI 摘要**: 文章讨论了Jim Cramer对投资Elon Musk的SpaceX的兴趣，但并未提及AI技术相关内容。因此，文章主题与AI技术无关。
-- **原始摘要**: Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.
+- **链接**: https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
+- **AI 摘要**: 比特币价格在Anthropic发布研究后上涨，研究显示量子计算短期内不会对保护比特币网络的加密技术构成威胁。
+- **原始摘要**: Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
 
-### 12. 30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business
-- **来源**: CNBC Top News (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:54:39 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html
-- **AI 摘要**: 本文讲述了墨西哥冰棒公司从父亲的店铺发展到年收入超过200万美元的故事。主人公在完成社区学院学业后，利用父母和信用卡借款，开设了第二家店铺，标志着家族生意的新篇章。
-- **原始摘要**: Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.
-
-### 13. SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:32:32 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
-- **AI 摘要**: SAP计划通过收购Pigment公司来提升其在人工智能领域的竞争力。Pigment是一家专注于帮助财务团队分析数据的初创公司，主要通过流行的消息应用进行操作。据知情人士透露，此次收购的总价为30亿美元，这是自2019年以来SAP最大的一笔交易。
-- **原始摘要**: After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.
-
-### 14. ‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 00:12:34 GMT (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html
-- **AI 摘要**: CNBC的Jim Cramer表示，思科系统和阿里斯塔网络不仅受益于人工智能数据中心建设，还具有强大的网络安全投资机会。
-- **原始摘要**: CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.
-
-### 15. Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Mon, 21 Dec 2026 23:25:01 GMT (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html
-- **AI 摘要**: 文章主要讨论了CNBC的Jim Cramer对股市近期反弹原因的分析，提到了市场深度超卖和积极的基本面发展等因素。文章并未涉及AI技术相关内容。
-- **原始摘要**: CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.
-
-### 16. Multi-cluster is where you start, not where you end up
-- **来源**: Together AI Blog (TIER2)
-- **发布日期**: Fri, 18 Dec 2026 00:00:00 GMT (5 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.together.ai/blog/multi-cluster-fine-tuning
-- **AI 摘要**: 文章主要介绍了Together AI平台，包括Inference、Polymorphic Inference、GPU Clusters、Dedicated Inference等技术，属于AI应用领域。
-- **原始摘要**: Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.
-
-### 17. Announcing rustup 1.29.4
-- **来源**: Rust Blog (TIER2)
-- **发布日期**: 2026-12-17T00:00:00+00:00 (6 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/
-- **AI 摘要**: 这篇文章主要介绍了Rustup 1.29.4的发布，包括更新了rustls和OpenSSL以支持量子后加密算法，以及改进了Windows上的MSVC安装。
-- **原始摘要**: The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient softw...
-
-### 18. 2026 In Review: Faster Design, Harder To Trust
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:05:24 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/
-- **AI 摘要**: 文章讨论了2026年AI在芯片设计中的应用，强调了AI工具的使用使得设计和构建芯片变得更加容易，但同时也需要更严格的验证和安全措施。文章提到了AI在工程流程中的作用，以及AI如何帮助工程师减少模型移植的时间。
-- **原始摘要**: Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To T...
-
-### 19. Physics Matters More In AI-Driven EDA
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:01:08 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://semiengineering.com/physics-matters-more-in-ai-driven-eda/
-- **AI 摘要**: 文章讨论了AI在EDA（电子设计自动化）中的应用，强调了物理计算在设计验证中的重要性。文章指出，随着AI加速设计生成，评估设计的物理可行性变得越来越重要。AI可以加速物理计算并扩展设计探索，但结果必须满足物理关系并经过验证以满足其预期用途。文章还提到，AI模型的适用性取决于物理现象、问题范围、技术成熟度以及训练数据的覆盖和准确性。
-- **原始摘要**: As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters More In AI-Driven EDA appeared first on Semiconductor Engineer...
-
-### 20. CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models
+### 2. Look Before You Code: Visual Priors for Agentic Image Generation
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28943
-- **AI 摘要**: 文章讨论了CodeWeave框架，该框架通过执行游戏环境生成高质量的视觉语言推理监督。文章涉及机器学习和游戏环境。
-- **原始摘要**: arXiv:2612.28943v1 Announce Type: new Abstract: High-quality supervision for interleaved vision-language reasoning remains scarce because textual reasoning, intermediate visual states, and final answe...
+- **链接**: https://arxiv.org/abs/2612.32791
+- **AI 摘要**: 该文章讨论了一种名为VisCode的框架，用于结合程序控制与生成视觉丰富性，以解决代码驱动的图像生成中可能出现的问题。
+- **原始摘要**: arXiv:2612.32791v1 Announce Type: new Abstract: Code-driven image generation seeks to combine programmatic control with generative visual richness. However, text-only programs can impose simplistic la...
 
-### 21. IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"
+### 3. Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28273
-- **AI 摘要**: 文章讨论了IIT Patna在“ICPR 2026农业疾病识别竞赛”中的表现，该竞赛利用多模态和多光谱遥感数据进行自动化农作物疾病的识别。文章提到了在两个任务中的表现，包括在最终的Task 1中的排名。
-- **原始摘要**: arXiv:2612.28273v1 Announce Type: cross Abstract: The competition "Beyond Visible Spectrum: AI for Agriculture 2026" focused on leveraging multimodal and multispectral remote sensing data for automate...
+- **链接**: https://arxiv.org/abs/2612.33823
+- **AI 摘要**: 该文章介绍了一种新的视频生成操作系统Agentic Video OS，其中多模态大型语言模型（MLLM）作为核心和控制器，而视频扩散变换器（DiT）则作为生成投影渲染器。文章提出了一种新的方法，使用连续的多层复合隐藏状态轨迹来生成视频。
+- **原始摘要**: arXiv:2612.33823v1 Announce Type: new Abstract: Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning in...
 
-### 22. AnyCap Project: A Unified Framework, Dataset, and Benchmark for Controllable Omni-modal Captioning
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2025年07月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2507.12841
-- **AI 摘要**: 文章讨论了AnyCap项目，一个集成的解决方案，包括模型、数据集和评估，用于统一的多模态控制描述。该项目解决了现有模型在多模态对齐和指令遵循方面的控制精细度不足的问题。
-- **原始摘要**: arXiv:2507.12841v4 Announce Type: replace Abstract: Controllable captioning is essential for precise multimodal alignment and instruction following, yet existing models often lack fine-grained control...
-
-### 23. A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年08月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2608.02300
-- **AI 摘要**: 文章讨论了使用通用视觉语言模型（VLM）来辅助天文基础模型（Astronomy foundation model）进行星系形态分类的方法，该方法利用视觉问答（VQA）技术提供有限的人类标注支持。
-- **原始摘要**: arXiv:2608.02300v2 Announce Type: replace Abstract: Large sky surveys will deliver unprecedented volumes of galaxy imaging data. Astronomy foundation models provide strong galaxy representations, but...
-
-### 24. WordPin: Putting Words Back on the Page for VLM-Based Document OCR
+### 4. Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.16237
-- **AI 摘要**: 该文章讨论了一种名为WordPin的模型，用于恢复基于VLM的OCR系统中文档中的单词位置信息。它提出了一种新的方法来解决重复问题，通过利用每个单词周围的上下文来提高定位精度。
-- **原始摘要**: arXiv:2612.16237v2 Announce Type: replace Abstract: VLM-based OCR systems transcribe documents into clean, layout-aware text, but the resulting transcript is unanchored, as word locations are discarde...
+- **链接**: https://arxiv.org/abs/2612.34491
+- **AI 摘要**: 本文提出了一种统一框架，用于从角膜成像中实现开放词汇物体识别，该框架包括引导光路的提示生成管道、感知降质的反射增强以及开放词汇物体识别。
+- **原始摘要**: arXiv:2612.34491v1 Announce Type: new Abstract: The human cornea naturally reflects the surrounding scene, providing an unobtrusive modality for ambient perception. However, corneal reflections are se...
 
-### 25. Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
+### 5. GenRA: End-to-end Framework for LLM-Driven Animation of Rigged 3D Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.26249
-- **AI 摘要**: 文章讨论了一种名为Lorikeet的统一多模态模型，该模型用于全景摄影、感知和编辑。文章指出现有的管道通常需要在将图像传递给下游模型之前进行图像拼接，而Lorikeet模型通过提示引导生成在等圆投影（...
-- **原始摘要**: arXiv:2612.26249v2 Announce Type: replace Abstract: Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images bef...
+- **链接**: https://arxiv.org/abs/2612.31658
+- **AI 摘要**: 本文介绍了一种名为GenRA的框架，用于生成和编辑用户提供的带有绑定姿态和多视图渲染的骨骼动画。
+- **原始摘要**: arXiv:2612.31658v1 Announce Type: cross Abstract: Animating arbitrary rigged 3D assets remains labor-intensive, while existing generative methods rarely provide asset compatibility, language-based con...
 
-### 26. Mobilizing Patient Outcome Analysis by Small Language Models
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
+### 6. SkinGPT-X: A Self-Evolving Collaborative Multi-Agent System for Transparent and Trustworthy Dermatological Diagnosis
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年03月
 - **类型**: arxiv
-- **优先级**: high
+- **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.27546
-- **AI 摘要**: 文章讨论了使用小型语言模型进行临床记录处理的方法，以减少内存、延迟和能耗成本。
-- **原始摘要**: arXiv:2612.27546v1 Announce Type: new Abstract: Small language models (SLMs) offer a promising foundation for privacy-preserving and resource-efficient mobile health systems, but processing lengthy cl...
+- **链接**: https://arxiv.org/abs/2603.26122
+- **AI 摘要**: 文章讨论了一种名为SkinGPT-X的系统，它是一个集成自我进化皮肤病记忆机制的多模态协作多代理系统，用于皮肤病诊断。该系统旨在解决大型语言模型在皮肤病诊断中的局限性。
+- **原始摘要**: arXiv:2603.26122v2 Announce Type: replace Abstract: While recent advancements in Large Language Models have significantly advanced dermatological diagnosis, monolithic LLMs frequently struggle with fi...
 
-### 27. GraphReduce: Coverage-Preserving LLM Aggregation for E-commerce Review Insights
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.27283
-- **AI 摘要**: 本文提出了一种新的框架GRAPHREDUCE，用于在电商产品详情页中聚合审查见解，该框架能够保持审查的完整性和结构。
-- **原始摘要**: arXiv:2612.27283v1 Announce Type: cross Abstract: In e-commerce, product detail pages (PDPs) often contain hundreds or thousands of customer reviews, yet the interface can surface only a small set of...
-
-### 28. The Non-Player Character Bank
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28679
-- **AI 摘要**: 本文介绍了一种名为NPCBank的生态系统，旨在解决大型语言模型与游戏角色之间的剧本限制问题，使游戏角色更加真实和动态。
-- **原始摘要**: arXiv:2612.28679v1 Announce Type: cross Abstract: A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabita...
-
-### 29. Negotiation-Based Attacks on Language Model Agents
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.29325
-- **AI 摘要**: 文章讨论了语言模型代理之间的谈判攻击，涉及任务执行与信息收集的博弈。
-- **原始摘要**: arXiv:2612.29325v1 Announce Type: cross Abstract: LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conver...
-
-### 30. The Mutations of Machine Speech
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2609.09496
-- **AI 摘要**: 文章讨论了算法输出如何改变了信息检索，以及社交媒体平台如何通过融合管理和放大来重新定义表达。文章提到了机器语言的三种变化。
-- **原始摘要**: arXiv:2609.09496v2 Announce Type: replace Abstract: Algorithmic outputs now populate the digital environments through which contemporary life is organized. The role of law in facilitating and constitu...
-
-### 31. PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年10月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2610.13989
-- **AI 摘要**: 本文提出了一种基于心理学原理的用户代理PsyBer-Agent，用于推荐系统评估。该代理通过Psy-Engine模型定义的三个随时间演变的潜状态来模拟用户动态，包括疲劳、情绪和偏好变化。
-- **原始摘要**: arXiv:2610.13989v2 Announce Type: replace Abstract: Evaluating recommender systems before deployment requires simulators that remain realistic over long, closed-loop interaction cycles. Current LLM-ba...
-
-### 32. AI-Powered Text-to-SQL System for Large Databases
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28376
-- **AI 摘要**: 该文章介绍了一种基于AI的文本到SQL系统，适用于大型企业资源规划数据库。系统包括四个阶段：ERP设计文档的摄入、混合检索、运行时推理和小语言模型训练。
-- **原始摘要**: arXiv:2612.28376v1 Announce Type: cross Abstract: Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging f...
-
-### 33. MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年04月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2604.03050
-- **AI 摘要**: 本文介绍了一个名为MECO的多模态数据集和基准，用于老年人情绪和认知状态的理解。
-- **原始摘要**: arXiv:2604.03050v2 Announce Type: replace-cross Abstract: Most multimodal affective datasets focus on younger populations and lack standardized cognitive assessments, limiting research on emotion and...
-
-### 34. AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
+### 7. Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年07月
 - **类型**: arxiv
-- **优先级**: high
+- **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2607.13123
-- **AI 摘要**: 文章讨论了AI在网络安全心理学中的应用，包括对受害者、攻击者和防御者的心理特征和行为模式进行分析。
-- **原始摘要**: arXiv:2607.13123v2 Announce Type: replace-cross Abstract: Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. Cyberpsychology (CPSY) is defined as the use of...
+- **链接**: https://arxiv.org/abs/2607.04020
+- **AI 摘要**: 该文章讨论了用于多模态计算病理学的子宫全片图像和病理报告配对数据集的引入。
+- **原始摘要**: arXiv:2607.04020v3 Announce Type: replace Abstract: Uterine diseases represent an important category of gynecologic pathology and require accurate histopathological assessment for diagnosis and treatm...
 
-### 35. Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年11月
+### 8. FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2611.06382
-- **AI 摘要**: 该文章讨论了统一的流域水文学理论，提出了三个定律来构建一个能够匹配深度学习准确性的流域模型。文章涉及的是AI模型的应用领域。
-- **原始摘要**: arXiv:2611.06382v2 Announce Type: replace-cross Abstract: Dooge asked whether hydrology has laws at the catchment scale. A unified theory would derive them from small-scale physics, closing the fluxes...
+- **链接**: https://arxiv.org/abs/2612.32197
+- **AI 摘要**: 该文章介绍了一种新的开放式的多模态语言模型FRAAC-v2，用于解决基于图标的辅助沟通（AAC）中的开放模型和数据集稀缺问题。
+- **原始摘要**: arXiv:2612.32197v1 Announce Type: new Abstract: Pictogram-based Augmentative and Alternative Communication (AAC) supports people with complex communication needs, yet open models and datasets for Fren...
 
-### 36. The Hidden Pillar of RoboticsDeepak Pathak and Abhinav Gupta·Sep 10, 2026Skild AI crossed $100 million in annual recurring revenue, ten months after our first commercial deployment.
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
+### 9. MGFake: A Multi-Generator Corpus of AI-Written Fake News Across Multiple Domains
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32198
+- **AI 摘要**: 本文发布了一个多生成器假新闻语料库MGFake，包含来自多个大型语言模型的新闻文章和语义相似的对照文章。
+- **原始摘要**: arXiv:2612.32198v1 Announce Type: new Abstract: Detectors of AI-generated fake news are usually trained on articles from a single language model, which often admit that the story is invented. We relea...
+
+### 10. IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32308
+- **AI 摘要**: 本文介绍了一种名为IndicSwipe-v2的开源手势键盘，支持22种印地语等印度语言的快速输入，实现了低延迟的实时移动设备使用。
+- **原始摘要**: arXiv:2612.32308v1 Announce Type: new Abstract: We present IndicSwipe-v2, an open-source, on-device gesture keyboard for swipe-typing across all 22 scheduled languages of India. Unlike closed-source c...
+
+### 11. CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32664
+- **AI 摘要**: 本文介绍了一种名为CharterQA的聊天机器人，它能够从链接到政府服务记录的文件中回答公民关于政府服务的问题，准确率达到70%，优于其他四种基于检索和聚合（RAG）的方法。
+- **原始摘要**: arXiv:2612.32664v1 Announce Type: new Abstract: Citizens need accurate facts about government services, including fees, required documents and processing times. Governments publish these in citizen ch...
+
+### 12. Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33290
+- **AI 摘要**: 文章讨论了将音频-文本模型与大型语言模型结合用于青少年抑郁症筛查的效果，通过实验提高了筛查精度。
+- **原始摘要**: arXiv:2612.33290v1 Announce Type: new Abstract: Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. In China, school-based studies have...
+
+### 13. How Reliable Are LLMs on Arabic Content? A Survey of Hallucination
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33513
+- **AI 摘要**: 文章讨论了大型语言模型在阿拉伯语内容生成中的误报问题，并对相关研究进行了综述。
+- **原始摘要**: arXiv:2612.33513v1 Announce Type: new Abstract: The emergence of large language models (LLMs) has reshaped the landscape of natural language generation (NLG), extending high-quality text-generation ca...
+
+### 14. PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33629
+- **AI 摘要**: 文章讨论了如何通过PAVER系统提高生物医学审查队列的效率，该系统结合了专家支持和候选实体的元数据来预测语料库兼容性。
+- **原始摘要**: arXiv:2612.33629v1 Announce Type: new Abstract: Multi-LLM extraction often surfaces more biomedical entity candidates than experts can review, making review order consequential. Raw vote counts tie di...
+
+### 15. MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33962
+- **AI 摘要**: 文章讨论了MedDoX多智能体经验学习框架，用于文档支持的临床推理，该框架将医学文档转化为经验库，以提高大型语言模型在临床推理中的性能。
+- **原始摘要**: arXiv:2612.33962v1 Announce Type: new Abstract: Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating e...
+
+### 16. "Should I Follow My Heart or Focus on My Career?": Identity Disclosure Shapes Sycophancy in LLM Personal Advice
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35209
+- **AI 摘要**: 文章讨论了身份披露如何影响语言模型（LLM）提供的个人建议中的阿谀奉承行为，特别是当披露涉及情感而非职业相关的内容时。
+- **原始摘要**: arXiv:2612.35209v1 Announce Type: new Abstract: LLMs increasingly offer personal advice, yet they tend to excessively favor the user's perspective. Prior work has provided early evidence that demograp...
+
+### 17. Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32050
+- **AI 摘要**: 该文章讨论了视觉语言模型在手术视频分析中的局限性，开发了一个六级手术情境意识评估模型。
+- **原始摘要**: arXiv:2612.32050v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly used to analyze medical images and videos, but clinically grounded evidence about what these systems un...
+
+### 18. Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32104
+- **AI 摘要**: 本文介绍了一种新的多模态放射学数据集ViMed-Rad，该数据集涵盖了X射线、CT、MRI和PET/CT四种影像模态，用于解决医疗报告生成中高质量配对医学图像报告数据的稀缺问题。
+- **原始摘要**: arXiv:2612.32104v1 Announce Type: cross Abstract: Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality pa...
+
+### 19. PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32569
+- **AI 摘要**: 该文章讨论了大型语言模型邮件助手的攻击方法，包括隐藏事实和假的回复，这些攻击不会包含指令。文章提到了一个漏洞，即商业Gmail连接器和开源连接器未能检测到用户看不到的模型文本。
+- **原始摘要**: arXiv:2612.32569v1 Announce Type: cross Abstract: Large language model (LLM) assistants now read the user's Gmail, summarize it and draft replies. Prior work treats the risk as prompt injection, in wh...
+
+### 20. ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32971
+- **AI 摘要**: 本文介绍了一种名为ViMELD的框架，用于增强越南法律文档检索。该框架包括多视图混合检索器、稳健的点对点XGBoost元学习器和解耦晚期融合策略。
+- **原始摘要**: arXiv:2612.32971v1 Announce Type: cross Abstract: Vietnamese Legal Information Retrieval (LIR) is challenged by the implicit semantics of statutory provisions and the dense, non-linear topology of cro...
+
+### 21. MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34311
+- **AI 摘要**: 该文章讨论了如何通过学习记忆方面的领域适应性用户记忆演化来改进语言模型推荐代理，文章提出了MemVista来自动学习记忆方面，并在多个领域和基础模型上进行了评估。
+- **原始摘要**: arXiv:2612.34311v1 Announce Type: cross Abstract: When a compact user memory discards useful history, improving the downstream recommendation policy cannot directly recover that evidence. We study whe...
+
+### 22. Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34834
+- **AI 摘要**: 该文章讨论了在视频时序定位任务中，不同方法对模型性能的影响，并提出了解决方案。
+- **原始摘要**: arXiv:2612.34834v1 Announce Type: cross Abstract: Post-training methods for video LLMs are judged by their gain over a base model, and careful comparisons run both models under one evaluation protocol...
+
+### 23. $How^{2}$: How to learn from procedural How-to questions
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2510.11144
+- **AI 摘要**: 文章讨论了如何使用如何做问题的答案来帮助AI代理解决当前和未来的任务，但如何有效地提出和回答这些问题仍然具有挑战性。作者提出了一种名为$How^{2}$的内存代理框架，以支持AI代理在互动环境中进行终身学习。
+- **原始摘要**: arXiv:2510.11144v3 Announce Type: replace-cross Abstract: An agent facing a planning problem can use answers to how-to questions to reduce uncertainty and fill knowledge gaps, helping it solve both cu...
+
+### 24. From Essence to Defense: Adaptive Semantic-aware Watermarking for Embedding-as-a-Service Copyright Protection
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2512.16439
+- **AI 摘要**: 文章讨论了基于语义的水印技术在嵌入式服务版权保护中的应用，提出了一种新的语义驱动水印方法。
+- **原始摘要**: arXiv:2512.16439v2 Announce Type: replace-cross Abstract: Benefiting from the superior capabilities of large language models in natural language understanding and generation, Embeddings-as-a-Service (...
+
+### 25. Directed open-endedness: a framework for inhabitable stories
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.31511
+- **AI 摘要**: 文章讨论了建立一种新的故事叙述方式，称为‘ inhabitable stories’，它结合了叙事意义和参与者的自由。文章提出了一个名为‘ directed open-endedness ’（DOE）的框架来捕捉这种新兴的叙述介质。
+- **原始摘要**: arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on a...
+
+### 26. Ichnia: From General to Medical Deep Research
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34550
+- **AI 摘要**: 文章讨论了Ichnia研究代理在医学领域的应用，该代理能够评估证据并根据新发现调整科学理解或临床建议。
+- **原始摘要**: arXiv:2612.34550v1 Announce Type: new Abstract: Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents...
+
+### 27. Solar power and neighbours dominate European electricity price variation: an analysis using XAI
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2606.19118
+- **AI 摘要**: 文章讨论了使用XAI方法分析欧洲电力市场的价格变化，重点关注相邻市场的影响。
+- **原始摘要**: arXiv:2606.19118v2 Announce Type: replace Abstract: The European electricity market is a deeply interconnected system made up of 49 bidding zones spanning 36 countries, where each bidding zone settles...
+
+### 28. A Comprehensive Survey on Context-Aware Multi-Agent Systems: Techniques, Applications, Challenges and Future Directions
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2024年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2402.01968
+- **AI 摘要**: 本文提出了一种综合的上下文感知多智能体系统框架，将符号、强化学习和基于LLM的方法统一起来，以应对动态不确定性、上下文饱和、语义噪声和缺乏正式协调保证等问题。
+- **原始摘要**: arXiv:2402.01968v3 Announce Type: replace-cross Abstract: Autonomous multi-agent systems operating in open, non-stationary environments must continuously perceive evolving situational cues, adapt inte...
+
+### 29. LLM Agents Can Beat Commercial EDA Tool from Scratch
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35488
+- **AI 摘要**: 文章讨论了LLM在EDA领域的应用，展示了其在物理设计方面的性能超越了现有的EDA工具。
+- **原始摘要**: arXiv:2612.35488v1 Announce Type: new Abstract: In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches...
+
+### 30. AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35027
+- **AI 摘要**: 本文介绍了一个用于农业机器人的视觉基础模型基准测试套件AgriVFMBench，评估了多种模型在不同场景下的性能。
+- **原始摘要**: arXiv:2612.35027v1 Announce Type: cross Abstract: Agricultural robots need perception that works in the field, runs onboard with limited compute and energy, and learns from few labels. General-purpose...
+
+### 31. Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35034
+- **AI 摘要**: 本文提出了一种新的物理AI模型架构Mixture of Components (MoC)，旨在解决单一通用模型在处理长周期任务时的效率问题。
+- **原始摘要**: arXiv:2612.35034v1 Announce Type: cross Abstract: Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different comput...
+
+### 32. MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35130
+- **AI 摘要**: MetaEDA-Bench研究评估AI代理在15个开源电路上的设计自动化工具构建能力，涵盖从RTL设计到布局的多个任务。GPT-6.3和DeepSeek-V4.1-Flash-1214分别成功交付了15个和7个电路的布局。
+- **原始摘要**: arXiv:2612.35130v1 Announce Type: cross Abstract: Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circ...
+
+### 33. December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale
+- **来源**: Figure AI (TIER1)
+- **发布日期**: December 22, 2026
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/skild-crosses-100m-arr
-- **AI 摘要**: Skild AI 在发布商用部署十个月后，年经常性收入达到1亿美元。
+- **链接**: https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale
+- **AI 摘要**: 文章介绍了在大规模车队中的现实世界强化学习系统《环路》
 
-### 37. Skild AI Expands Global Footprint To BengaluruSkild AI Team·Feb 19, 2026Skild AI opens its newest office in Bengaluru, India, expanding its global footprint from one Silicon Valley to another…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
+### 34. Will Claude discover dark matter? No, but it can help (a lot)
+- **来源**: Anthropic Research (TIER1)
+- **发布日期**: 2026-12-23
+- **类型**: research
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/bengaluru
-- **AI 摘要**: Skild AI 在印度班加罗尔开设新办公室，扩展其全球业务。
+- **链接**: https://www.anthropic.com/research/will-claude-discover-dark-matter
+- **AI 摘要**: 文章讨论了Claude模型的潜力，但并未涉及其在发现暗物质方面的应用。文章主要关注Claude模型在其他领域的帮助。
 
-### 38. Announcing Series CSkild AI Team·Jan 14, 2026Skild AI raises $1.4 billion Series C led by SoftBank, valuing the company at over $14 billion. This investment will…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/series-c
-- **AI 摘要**: Skild AI宣布完成14亿美元C轮融资，软银领投。
-
-### 39. Sudeep Bhoja on 3D-Stacked DRAM and the Raptor Roadmap
-- **来源**: D-Matrix (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.d-matrix.ai/announcements/sudeep-bhoja-on-3d-stacked-dram-and-the-raptor-roadmap/
-- **AI 摘要**: 文章讨论了3D堆叠DRAM和Raptor路线图，与AI模型、Harness工程、具身智能、AI芯片、编译器、光计算、军事技术、经济和时政等类别无关。
-
-### 40. How we built Intelligent UI in ChatGPTEngineeringDec 18, 2026
+### 35. ChatGPT for Financial ServicesProductDec 22, 2026
 - **来源**: OpenAI News (TIER1)
-- **发布日期**: 2026-12-18T08:00:00Z
+- **发布日期**: 2026-12-22T19:00:00.000Z
 - **类型**: news
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://openai.com/index/how-we-built-intelligent-ui/
-- **AI 摘要**: 文章讨论了如何在ChatGPT工程中构建智能UI，属于AI应用类别。
+- **链接**: https://openai.com/index/chatgpt-financial-services-updates/
+- **AI 摘要**: 文章讨论了ChatGPT在金融服务领域的应用产品。
+
+### 36. Opening an OpenAI Office in CanadaCompanyDec 22, 2026
+- **来源**: OpenAI News (TIER1)
+- **发布日期**: 2026-12-22T00:00
+- **类型**: news
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://openai.com/index/opening-an-openai-office-in-canada/
+- **AI 摘要**: 文章提到在加拿大开设OpenAI办公室，与AI公司相关。
 
 ---
 

@@ -1,5869 +1,9868 @@
 # RSS 聚合报告 - 2026-12-22
 
-**生成时间**: 2026-12-23 07:10:57
+**生成时间**: 2026-12-23 08:28:58
 **报告日期**: 2026-12-22 (昨天)
-**新发现文章**: 585 篇
+**新发现文章**: 982 篇
 
 ## 📊 分类统计
 
-- **AI模型**: 194 篇
-- **Harness工程**: 88 篇
-- **具身智能**: 116 篇
-- **AI芯片**: 11 篇
-- **军事技术**: 29 篇
-- **经济**: 24 篇
-- **时政**: 83 篇
-- **AI应用**: 40 篇
+- **AI模型**: 476 篇
+- **Harness工程**: 246 篇
+- **具身智能**: 186 篇
+- **AI芯片**: 27 篇
+- **编译器**: 1 篇
+- **光计算**: 6 篇
+- **军事技术**: 1 篇
+- **经济**: 1 篇
+- **时政**: 2 篇
+- **AI应用**: 36 篇
 
 ---
 
 ## 🏷️  AI模型
 
-**194 篇文章**
+**476 篇文章**
 
-### 1. Anthropic Pilots “Speed Limit” On Self-Improving AI
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T16:07:17Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai
-- **AI 摘要**: Anthropic公司完成了14天的等待期，期间该公司承诺不使用最新的内部模型进行AI能力开发。Anthropic估计在这14天内，模型使用量的0.3%用于某种自改进AI。
-- **原始摘要**: Anthropic completed the first 14-day waiting period where it had committed not to use its latest internal model for AI capabilities development, the company said in a blog post on Monday. Anthropic es...
-
-### 2. Why OpenAI’s Ada is Probably a Great Example of Loop Transformers
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T15:01:07Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers
-- **AI 摘要**: 文章讨论了OpenAI的Ada模型，这是一个使用所谓的‘循环变换器’技术的先进模型。该技术由Google率先提出，OpenAI正在尝试将其应用于其模型中。
-- **原始摘要**: OpenAI’s Monday announcement of a program allowing select customers to pay to access its most advanced model, GPT-Ada, is a harbinger of future releases of frontier AI. The model itself is probably th...
-
-### 3. OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 12:54:40 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
-- **AI 摘要**: OpenAI和Anthropic在2026年即将结束时加快了新模型发布的速度，为2027年的混乱局面铺平了道路。这两家公司周一发布了新的模型。此前，蒂莫西·查拉马特在《周六夜现场》上发表了一番关于需要为AI技术添加‘护栏’的言论而走红。
-- **原始摘要**: Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.
-
-### 4. Google launches Gemini Helium AI model that can cut coding costs
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Fri, 18 Dec 2026 19:20:57 GMT (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
-- **AI 摘要**: 谷歌发布了Gemini Helium AI模型，旨在降低成本并解决编码问题。该模型在OpenRouter AI模型市场上的日支出首次超过今年的支出。
-- **原始摘要**: Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
-
-### 5. crates.io: API changes for crate versions
-- **来源**: Rust Blog (TIER2)
-- **发布日期**: 2026-12-18T00:00:00+00:00 (5 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/
-- **AI 摘要**: Rust crates.io API更改，2027年2月1日起，/api/v1/crates/{name}将不再默认返回版本、关键词和分类信息，/api/v1/crates/{name}/versions将默认每页返回10个版本，且默认不包含版本信息。
-- **原始摘要**: TL;DR On 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 v...
-
-### 6. Monotonic Machine Learning Improves Full-Chip Inverse Lithography
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:08:11 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/
-- **AI 摘要**: 文章讨论了逆向光刻技术（ILT）和重定向技术在全芯片制造中的应用及其局限性。文章提到了逆向光刻技术可以改进晶圆结果，但其计算量较大。重定向技术则依赖于手动开发的规则表，随着图案交互变得更加复杂，这些规则表变得越来越难以维护。文章讨论了如何改进这些技术以提高晶圆均匀性。
-- **原始摘要**: Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering....
-
-### 7. Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair
+### 1. Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27258
-- **AI 摘要**: 本文提出了一种无需训练的方法Understudy，用于防止文本到图像模型生成受版权保护的内容，同时保留用户请求和无关版权的内容。
-- **原始摘要**: arXiv:2612.27258v1 Announce Type: new Abstract: We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while...
+- **链接**: https://arxiv.org/abs/2612.31376
+- **AI 摘要**: 文章讨论了视觉语言模型在多模态对齐中的改进方法，研究了CoMM框架在视觉语言表示学习中的性能。
+- **原始摘要**: arXiv:2612.31376v1 Announce Type: new Abstract: Vision-language models (VLMs) commonly learn by aligning image and text representations, achieving strong performance on zero-shot classification and im...
 
-### 8. Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models
+### 2. StateFlow: Modeling Out-of-Sight State Evolution of Video World Model
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27517
-- **AI 摘要**: 本文探讨了视觉语言模型的内部工作机制，以及它们如何进行空间推理。文章通过控制模型对图像的不同可见程度，揭示了背景标记和目标对象标记在视觉编码器和大型语言模型中的作用。
-- **原始摘要**: arXiv:2612.27517v1 Announce Type: new Abstract: We peek into the inner workings of vision-language models (VLMs) and provide a mechanistic account of how they perform spatial reasoning, a foundational...
+- **链接**: https://arxiv.org/abs/2612.31529
+- **AI 摘要**: 文章讨论了StateFlow模型，用于预测视频世界模型中出视场状态的演变，解决了静态场景预测的问题。
+- **原始摘要**: arXiv:2612.31529v1 Announce Type: new Abstract: Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to...
 
-### 9. SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard
+### 3. Tracing Compositional Instability: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27653
-- **AI 摘要**: 该文章讨论了一种新的强化学习方法SkipBand，用于训练视觉语言模型，该方法通过模型对问题答案的置信度来进行问题选择。
-- **原始摘要**: arXiv:2612.27653v1 Announce Type: new Abstract: Vision-language models show an impressive ability to interpret images and text together, and reinforcement learning with verifiable rewards strengthens...
+- **链接**: https://arxiv.org/abs/2612.31664
+- **AI 摘要**: 文章讨论了扩散变压器在生成图像时出现的组合稳定性问题，通过引入控制的组合基准来分析模型内部的变化过程。
+- **原始摘要**: arXiv:2612.31664v1 Announce Type: new Abstract: Modern text-to-image diffusion models achieve remarkable visual fidelity, yet can fail even on simple compositions in which two objects must each realiz...
 
-### 10. Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States
+### 4. Rosetta: Natural Language Readout of Vision Specialists
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27669
-- **AI 摘要**: 该文章讨论了一种使用视觉语言模型内部信号进行文档图像质量评估的方法，不依赖于传统的图像评分方法。
-- **原始摘要**: arXiv:2612.27669v1 Announce Type: new Abstract: Document Image Quality Assessment (DIQA) estimates how readable a captured document page is. Existing methods score the image itself, with handcrafted f...
+- **链接**: https://arxiv.org/abs/2612.31730
+- **AI 摘要**: 文章讨论了如何从视觉专家模型中提取知识，并将其转化为自然语言读取模型，以实现跨模态接口。
+- **原始摘要**: arXiv:2612.31730v1 Announce Type: new Abstract: Specialist vision models are trained to discover robust patterns and decision rules, often surpassing both human experts and frontier models. How can we...
 
-### 11. Pantin: Predicting 3D Articulations From Continuous Representations
+### 5. LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27679
-- **AI 摘要**: 该文章讨论了一种名为Pantin的方法，用于从静态形状中恢复物体的动态结构。文章提出了一个能够仅在训练过程中看到运动的编码器。
-- **原始摘要**: arXiv:2612.27679v1 Announce Type: new Abstract: Predicting the kinematics of objects from a single static pose is an ambiguous problem. When it stands still, a closet door may slide or swing. Recent m...
+- **链接**: https://arxiv.org/abs/2612.31818
+- **AI 摘要**: 该文章讨论了如何通过增加大量无标注图像和少量标注图像来训练病理视觉语言模型，使用LACONIC方法解决了图像与描述之间的不匹配问题。
+- **原始摘要**: arXiv:2612.31818v1 Announce Type: new Abstract: Pathology Vision-Language Models (VLMs) are limited by the scarcity of high-quality image--caption pairs. Similarity-based pseudo-labeling transfers cap...
 
-### 12. Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose
+### 6. HistoDelta: Forecasting Serial Histology by Learning Only What Changes
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27728
-- **AI 摘要**: 文章讨论了一种新的监督方法VANTAJ，用于训练一个0.8B参数的多模态评估器，该评估器能够检测不同模态下答案的细微变化，而无需特定的任务头或生成的论证。
-- **原始摘要**: arXiv:2612.27728v1 Announce Type: new Abstract: Evaluating free-form answers requires accepting changes in phrasing while detecting changes in meaning. We introduce OffByOne-Act, a diagnostic benchmar...
+- **链接**: https://arxiv.org/abs/2612.31846
+- **AI 摘要**: 本文介绍了一种名为HistoDelta的模型，该模型用于预测病理切片的变化，以帮助病理学家在切片之前预览其变化。
+- **原始摘要**: arXiv:2612.31846v1 Announce Type: new Abstract: Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model th...
 
-### 13. The Jacobian Energy Deficit in Generative Modeling
+### 7. RAD-V2: Is Task-Specific Training Necessary for Any-Shot Multimodal 2D/3D Anomaly Detection?
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27729
-- **AI 摘要**: 文章讨论了生成模型训练困难的原因，提出了一种名为Jacobian Energy（JE）的度量标准，它衡量了噪声到图像映射的伸展程度。文章指出JE与模型训练时间、样本步骤、引导等因素有关。
-- **原始摘要**: arXiv:2612.27729v1 Announce Type: new Abstract: Why are noise-to-image generative models hard to train? Why do the best ones need many sampling steps? Why does guidance help so much? We argue that the...
+- **链接**: https://arxiv.org/abs/2612.31859
+- **AI 摘要**: 该文章讨论了无监督异常检测和定位是否可以在2D/3D输入、产品以及零到多个正常参考之间进行，而无需任务特定训练。文章提出了一种新的训练自由框架RAD-V2，旨在解决跨类别任何样本适应的问题。
+- **原始摘要**: arXiv:2612.31859v1 Announce Type: new Abstract: Can unsupervised anomaly detection and localization span 2D/3D inputs, products, and zero to many normal references without task-specific training? Main...
 
-### 14. Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models
+### 8. Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27869
-- **AI 摘要**: 该文章讨论了Pose-JEPA模型，这是一种基于学习的3D视觉模型，用于相对相机姿态估计和新视图预测。文章提出了一种新的相机姿态条件下的隐式世界模型。
-- **原始摘要**: arXiv:2612.27869v1 Announce Type: new Abstract: Learning-based 3D vision has made significant progress in both camera pose estimation and novel view synthesis. While pose estimation infers the camera...
+- **链接**: https://arxiv.org/abs/2612.31919
+- **AI 摘要**: 该文章讨论了如何让多模态大型语言模型在视觉对齐上进行选择性响应，以确保编辑不会改变答案，除非编辑影响了问题的关键证据。
+- **原始摘要**: arXiv:2612.31919v1 Announce Type: new Abstract: Reliable visual grounding starts from the question: it determines which parts of an image matter to the answer, and therefore whether a given edit shoul...
 
-### 15. TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?
+### 9. Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27970
-- **AI 摘要**: 该文章讨论了提高视频时间定位在多模态语言模型中的方法，涉及训练数据、训练方法和测试方法的调整。
-- **原始摘要**: arXiv:2612.27970v1 Announce Type: new Abstract: Video temporal grounding (VTG) asks a model to find the video moment that a text query describes. Recent methods based on multimodal large language mode...
+- **链接**: https://arxiv.org/abs/2612.31920
+- **AI 摘要**: 该文章讨论了在最佳N文本生成任务中，使用概率读取来选择最佳图像的方法，通过实验验证了概率读取对提高选择准确性的影响。
+- **原始摘要**: arXiv:2612.31920v1 Announce Type: new Abstract: In best-of-N text-to-image generation, a multimodal judge keeps the best of several images by its Yes or No answer or probability of Yes. Probabilities...
 
-### 16. Provenance Verification for Vision-Language Models Robust to Downstream Adaptation
+### 10. Progressive Spatial-to-Semantic Visual Token Pruning for Efficient VLM Inference
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28008
-- **AI 摘要**: 本文提出了一种基于触发词的视觉语言模型（VLMs）出处验证方法，以应对恶意用户对公开发布基础模型的恶意微调和部署。
-- **原始摘要**: arXiv:2612.28008v1 Announce Type: new Abstract: The widespread adoption of open-source vision-language models (VLMs) accelerates technological innovation while introducing significant risks of unlicen...
+- **链接**: https://arxiv.org/abs/2612.32007
+- **AI 摘要**: 本文提出了一种新的视觉语言模型（VLM）推理优化方法，通过在解码器之前修剪视觉标记来减少计算量和存储需求。
+- **原始摘要**: arXiv:2612.32007v1 Announce Type: new Abstract: Pruning visual tokens before the decoder reduces prefill costs, but encoder salience only indirectly reflects a patch's importance to the answer. We fin...
 
-### 17. StreamDelta: Computing Only What Changes in Streaming Video LLMs
+### 11. Student Anchoring for Few-Step Distillation of Unified Masked Diffusion Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28013
-- **AI 摘要**: 本文介绍了一种名为StreamDelta的系统，该系统通过仅在视频帧中变化的部分进行编码，使得流媒体视频语言模型的每帧成本仅与视觉变化相关。
-- **原始摘要**: arXiv:2612.28013v1 Announce Type: new Abstract: Streaming video LLMs re-encode every frame and prefill every visual token, so an always-on camera costs the same whether or not anything in front of it...
+- **链接**: https://arxiv.org/abs/2612.32009
+- **AI 摘要**: 本文提出了一种新的方法Student Anchoring，用于统一的遮掩扩散模型的少步蒸馏，避免了独立优化第二个全参数网络，从而减少了训练成本。
+- **原始摘要**: arXiv:2612.32009v1 Announce Type: new Abstract: Unified masked diffusion models support diverse multimodal tasks through a shared network, but their iterative sampling makes efficient inference challe...
 
-### 18. COMET: Compositional Memory for Temporally Consistent World Models
+### 12. Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28018
-- **AI 摘要**: 文章讨论了COMET框架，该框架用于生成具有空间一致性的世界模型，特别是在交互式探索视频世界模型时，尤其是在回顾以前探索的场景时，保持长时间的时空一致性仍然具有挑战性。
-- **原始摘要**: arXiv:2612.28018v1 Announce Type: new Abstract: Interactive exploration with video world models has recently attracted considerable attention, yet maintaining spatial consistency over long horizons re...
+- **链接**: https://arxiv.org/abs/2612.32047
+- **AI 摘要**: 该文章讨论了一种名为Human-Venus的模型，该模型旨在通过理解图像和视频中的个体来填补现有多模态大型语言模型在描述事件细节和参与者行为方面的不足。
+- **原始摘要**: arXiv:2612.32047v1 Announce Type: new Abstract: Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large l...
 
-### 19. Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis
+### 13. Decodable but Not Routed: How Text-Derived Refusal Sees Harmful Images in Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28089
-- **AI 摘要**: 该文章讨论了一种新的方法，用于在有限的标注数据下进行胸部CT诊断，该方法结合了局部和全局的概念学习，以提高异常筛查的效率。
-- **原始摘要**: arXiv:2612.28089v1 Announce Type: new Abstract: Label-efficient diagnosis from 3D volumetric chest CT remains challenging under scarce patient-level annotations, particularly for multi-label abnormali...
+- **链接**: https://arxiv.org/abs/2612.32205
+- **AI 摘要**: 文章讨论了视觉语言模型如何处理文本和图像中的有害请求，分析了模型在处理图像时的拒绝方向。
+- **原始摘要**: arXiv:2612.32205v1 Announce Type: new Abstract: Safety-tuned vision-language models (VLMs) inherit refusal from a text-tuned backbone, but harmful requests can arrive as images. We ask whether images...
 
-### 20. Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning
+### 14. LiMo: Cross-Scale Collaboration for Mitigating Hallucinations in Large Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28168
-- **AI 摘要**: 文章讨论了通过SpikeVLM框架将连续多模态知识翻译到生物神经网络中，以实现高效的多模态推理。
-- **原始摘要**: arXiv:2612.28168v1 Announce Type: new Abstract: Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and l...
+- **链接**: https://arxiv.org/abs/2612.32219
+- **AI 摘要**: 文章讨论了大型视觉语言模型在处理实例时出现的幻觉现象，并提出了一种名为LiMo的训练自由框架来解决这一问题。
+- **原始摘要**: arXiv:2612.32219v1 Announce Type: new Abstract: Recent studies have demonstrated that larger models generally achieve better overall reasoning capabilities. However, we observe an intriguing phenomeno...
 
-### 21. Control-Aware Tokenization for Video World Models of Physical Interaction
+### 15. Questions as Codes: Correcting Multimodal Reasoning at Test Time
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28335
-- **AI 摘要**: 该文章讨论了一种名为Control-Aware Tokenization（CAT）的新技术，用于优化视频世界的物理交互模型。文章介绍了如何通过条件化预测损失和SIGReg正则化来微调图像编码器，并在训练世界模型前进行。
-- **原始摘要**: arXiv:2612.28335v1 Announce Type: new Abstract: Latent video world models typically rely on a frozen image autoencoder pretrained solely for per-frame pixel reconstruction. Yet a latent space optimize...
+- **链接**: https://arxiv.org/abs/2612.32278
+- **AI 摘要**: 该文章讨论了如何在测试时间通过引入Question-Code Verification (QCV)来纠正多模态推理中的错误，提高了准确率。
+- **原始摘要**: arXiv:2612.32278v1 Announce Type: new Abstract: Reliable multimodal reasoning is increasingly important for understanding images, charts, and videos, yet inference-time scaling often repeats the same...
 
-### 22. PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers
+### 16. How to reach a Reliable Ethnicity and Gender Inference (REGI)?
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28346
-- **AI 摘要**: 本文介绍了一种名为PeekTok的预编码嵌套标记技术，用于提高高分辨率Transformer的性能。
-- **原始摘要**: arXiv:2612.28346v1 Announce Type: new Abstract: Uniform patch grids drive high-resolution Transformers into prefill speed and memory walls. Existing token reducers either prune too late (running dense...
+- **链接**: https://arxiv.org/abs/2612.32401
+- **AI 摘要**: 该文章讨论了如何通过一种完全可复现的种族和性别预测管道（REGI）来提高面部分析系统（FAS）中种族和性别推断的可靠性。
+- **原始摘要**: arXiv:2612.32401v1 Announce Type: new Abstract: Fairness evaluation in face analysis systems (FAS) uses automatic demographic attribute inference (DAI), which in turn relies on predefined demographic...
 
-### 23. Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection
+### 17. Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28369
-- **AI 摘要**: 本文评估了五种在病理图像中检测Ki67阳性或阴性细胞核的视觉语言模型，这些图像中的细胞核经常接触或重叠，且染色强度从深棕色到浅蓝色不等。
-- **原始摘要**: arXiv:2612.28369v1 Announce Type: new Abstract: Vision-language models (VLMs) can localize objects described in natural language, but they have been evaluated mostly on natural images with few, well-s...
+- **链接**: https://arxiv.org/abs/2612.32425
+- **AI 摘要**: 该文章讨论了一种实时公式识别系统screen2tex，它使用了一个多模态LLM级联来处理截图或照片中的公式识别任务。
+- **原始摘要**: arXiv:2612.32425v1 Announce Type: new Abstract: Converting screenshots or photographs of typeset and handwritten formulas into editable LaTeX on personal devices demands sub-second latency on laptop C...
 
-### 24. Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning
+### 18. Bad-Case-Driven Targeted Synthetic Augmentation for Fine-Grained Recognition
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28370
-- **AI 摘要**: 文章讨论了如何通过反向推理增强3D医学语言模型，以提高诊断准确性。
-- **原始摘要**: arXiv:2612.28370v1 Announce Type: new Abstract: Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most...
+- **链接**: https://arxiv.org/abs/2612.32452
+- **AI 摘要**: 该文章讨论了一种基于特定部署模型失败情况的文本到图像增强方法，用于细粒度识别任务。
+- **原始摘要**: arXiv:2612.32452v1 Announce Type: new Abstract: Text-to-image (T2I) augmentation pipelines typically spread their generation budget uniformly over classes or tasks, reinforcing canonical appearances t...
 
-### 25. Decoupled Latent Dynamics for Reconstruction-Free World Models
+### 19. Caladan: Multimodal 3D World Generation
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28582
-- **AI 摘要**: 该文章讨论了一种名为DeWM的模型，它能够将预测因素分解为功能不同的隐状态组件，并根据其各自的时序特性分别建模。
-- **原始摘要**: arXiv:2612.28582v1 Announce Type: new Abstract: JEPA-based latent world models enable efficient planning by predicting compact future representations without pixel-level reconstruction. However, exist...
+- **链接**: https://arxiv.org/abs/2612.32502
+- **AI 摘要**: 文章介绍了一种名为Caladan的3D世界生成器，能够生成包含几何和传感器属性的粗略场景表示，并通过单一的前馈过程将其提升为3D高斯，用于现实感的相机和激光雷达渲染。
+- **原始摘要**: arXiv:2612.32502v1 Announce Type: new Abstract: Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3...
 
-### 26. Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene
+### 20. PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28669
-- **AI 摘要**: 文章讨论了如何通过Utility Probe方法识别视觉表示与答案之间的关系，揭示了模型在生成答案时依赖的视觉特征。
-- **原始摘要**: arXiv:2612.28669v1 Announce Type: new Abstract: Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models...
+- **链接**: https://arxiv.org/abs/2612.32705
+- **AI 摘要**: 本文提出了一种新的模型PathMambaVLM，用于压缩病理切片图像的嵌入，以减少大型语言模型的推理成本。
+- **原始摘要**: arXiv:2612.32705v1 Announce Type: new Abstract: Whole-slide images (WSIs) in computational pathology contain tens of thousands of tissue patches, far exceeding what contemporary multimodal large langu...
 
-### 27. AffectEdit: What Should an Affective Image Editing Metric Measure?
+### 21. MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28798
-- **AI 摘要**: 文章讨论了图像编辑情感指标与人类判断的一致性问题，提出了新的场景测量方法以解决错误。
-- **原始摘要**: arXiv:2612.28798v1 Announce Type: new Abstract: Image editors can now change the emotion an image conveys, yet it is unclear whether the metrics that score such affective edits agree with human judgme...
+- **链接**: https://arxiv.org/abs/2612.32751
+- **AI 摘要**: 文章讨论了如何使用MeasureTwin来诊断多模态大语言模型在科学图表测量中的知识与实践之间的差距，涉及化学和材料科学领域的图表类型。
+- **原始摘要**: arXiv:2612.32751v1 Announce Type: new Abstract: Reading quantitative values from scientific figures is fundamental to experimental analysis in the natural sciences and a key capability when applying m...
 
-### 28. PhyState: From RGB to Physics-Grounded 4D Latent World Models
+### 22. Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28870
-- **AI 摘要**: 本文介绍了一种名为PhyState的世界模型，它能够从RGB数据预测物理 grounded 的4D未来，而不是预测像素。
-- **原始摘要**: arXiv:2612.28870v1 Announce Type: new Abstract: We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things...
+- **链接**: https://arxiv.org/abs/2612.32767
+- **AI 摘要**: 该文章讨论了如何在多模态持续预训练中更新视觉编码器，以解决文本推理主导的问题。
+- **原始摘要**: arXiv:2612.32767v1 Announce Type: new Abstract: Continual pre-training (CPT) on long chain-of-thought (CoT) trajectories offers a promising route toward stronger reasoning base models, yet extending t...
 
-### 29. UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions
+### 23. Extreme Face Super-Resolution via Restoration-Oriented Prior Representation Learning
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28897
-- **AI 摘要**: 该文章介绍了一种名为UX-JEPA的自监督视觉编码器，用于处理网页会话记录和网页快照，以学习与网页界面相关的密集时空特征，适用于多模态LLM理解用户体验。
-- **原始摘要**: arXiv:2612.28897v1 Announce Type: new Abstract: Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for u...
+- **链接**: https://arxiv.org/abs/2612.32769
+- **AI 摘要**: 该文章讨论了PriorNet框架，通过学习训练时的多模态先验信息来生成低分辨率输入的统一表示，以指导面部重建。
+- **原始摘要**: arXiv:2612.32769v1 Announce Type: new Abstract: Extreme face super-resolution aims to reconstruct high-resolution face images from extremely low-resolution observations, where the severe loss of struc...
 
-### 30. JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation
+### 24. Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29057
-- **AI 摘要**: 文章讨论了一种新的扩散模型JUMEAU，用于生成城市驾驶视频，该模型能够同时生成地图布局和视角驾驶视频，解决了现有方法依赖预定义地图布局的局限性。
-- **原始摘要**: arXiv:2612.29057v1 Announce Type: new Abstract: Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined m...
+- **链接**: https://arxiv.org/abs/2612.32775
+- **AI 摘要**: 该文章讨论了一种新的视觉变分标记压缩方法，旨在减少视觉语言模型的推理成本同时保留与任务相关的信息。
+- **原始摘要**: arXiv:2612.32775v1 Announce Type: new Abstract: Visual token compression reduces the inference cost of vision-language models (VLMs) while preserving task-relevant information. We revisit this problem...
 
-### 31. WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence
+### 25. Spatial Context Sensitivity after RLVR in Small Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29238
-- **AI 摘要**: 文章讨论了一个统一的基准WorldAtlas，用于评估世界生成，涉及视图和时间上的世界持久性、物理上合理的动力学变化以及对相机和操作控制的忠实响应。
-- **原始摘要**: arXiv:2612.29238v1 Announce Type: new Abstract: World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and re...
+- **链接**: https://arxiv.org/abs/2612.32788
+- **AI 摘要**: 该文章讨论了在小规模视觉语言模型中辅助空间关系对模型性能的影响，特别是在强化学习与可验证奖励（RLVR）后的表现。
+- **原始摘要**: arXiv:2612.32788v1 Announce Type: new Abstract: Auxiliary spatial relations can help vision-language models (VLMs) interpret scenes but may also conflict with visual evidence. We compare Qwen3-VL-2B a...
 
-### 32. Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+### 26. TIDE: Temporal Intervention-Guided Disentangled Evidence Distillation for Offensive Video Understanding
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29444
-- **AI 摘要**: 该文章介绍了一种名为Defect-Adaptive Reanchoring Controller（DARC）的方法，用于在边缘设备上加速视频世界模型的训练。文章主要讨论了模型训练和优化的方法。
-- **原始摘要**: arXiv:2612.29444v1 Announce Type: new Abstract: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output...
+- **链接**: https://arxiv.org/abs/2612.32790
+- **AI 摘要**: 该文章讨论了一种新的框架TIDE，用于理解视频中的攻击性证据，该框架通过分解监督、知识基础和联合推理来提高视频理解的效率。
+- **原始摘要**: arXiv:2612.32790v1 Announce Type: new Abstract: Offensive evidence in videos is often sparse and distributed across visual content, speech, and on-screen text. Large vision-language models (VLMs) inte...
 
-### 33. What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models
+### 27. Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29446
-- **AI 摘要**: 文章讨论了大型多模态模型在自我进化过程中的学习策略，提出了一个基于基础学习的课程来区分应该信任和应该学习的内容。
-- **原始摘要**: arXiv:2612.29446v1 Announce Type: new Abstract: In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: th...
+- **链接**: https://arxiv.org/abs/2612.32792
+- **AI 摘要**: 文章讨论了固定长度编码器和可变长度编码器在视觉语言模型中的表现，通过四个代码任务评估了不同编码器在图像和文本输入之间的性能差异。
+- **原始摘要**: arXiv:2612.32792v1 Announce Type: new Abstract: Rendering code as an image and feeding it to a vision-language model (VLM) has recently emerged as an alternative to text compression, since some vision...
 
-### 34. CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model
+### 28. Mixture of Primitives: Fine-Grained Expert Sharing for Generative Visual Perception in Unified Multimodal Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28519
-- **AI 摘要**: 本文提出了一种名为CoWM的轻量级世界模型，旨在解决基于JEPA的视觉规划方法在资源受限平台上的应用问题。
-- **原始摘要**: arXiv:2612.28519v1 Announce Type: cross Abstract: JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating...
+- **链接**: https://arxiv.org/abs/2612.32816
+- **AI 摘要**: 文章讨论了统一多模态模型在生成式视觉感知中的应用，提出了一种细粒度的专家共享机制Mixture of Primitives（MoP），以解耦路由决策与参数所有权。
+- **原始摘要**: arXiv:2612.32816v1 Announce Type: new Abstract: Unified multimodal models (UMMs) increasingly support dense visual perception through image generation, an emerging setting that we refer to as Generati...
 
-### 35. GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation
+### 29. Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28910
-- **AI 摘要**: 文章讨论了如何在移动GUI导航中使用目标条件下的功能相似性学习来选择下一个屏幕。
-- **原始摘要**: arXiv:2612.28910v1 Announce Type: cross Abstract: GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasin...
+- **链接**: https://arxiv.org/abs/2612.32899
+- **AI 摘要**: 该文章讨论了一种新的训练方法Med-GraphCURE，用于减轻多模态大型语言模型在医学领域中的幻觉问题。文章提出了一种不依赖于训练的方法，通过构建图引导的CURE来实现反事实校准。
+- **原始摘要**: arXiv:2612.32899v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) can generate clinically plausible content that is weakly supported by the image. Existing mitigation methods in...
 
-### 36. Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing
+### 30. ALWM: Accessible Latent World Modeling for Video Event Prediction
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2025年03月
+- **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2503.11070
-- **AI 摘要**: 该文章讨论了Falcon-Instruct数据集的开发，旨在解决遥感视觉语言模型在多粒度任务中的兼容性问题。
-- **原始摘要**: arXiv:2503.11070v3 Announce Type: replace Abstract: Recent advances in remote sensing vision-language models (VLMs) demonstrate the potential of general-purpose foundation models for earth observation...
+- **链接**: https://arxiv.org/abs/2612.32982
+- **AI 摘要**: 文章讨论了ALWM模型，该模型用于视频事件预测，通过三阶段训练框架实现对未来事件的预测和语言解码，属于AI模型类别。
+- **原始摘要**: arXiv:2612.32982v1 Announce Type: new Abstract: Video event prediction requires models to infer future events from observed video contexts, demanding internal world representations that support antici...
 
-### 37. Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics
+### 31. Frontier vision-language models match specialised models on chest X-rays and locate findings better
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33094
+- **AI 摘要**: 该文章讨论了前沿的视觉语言模型在胸部X光片分析中的表现，与专门的医疗视觉语言模型进行了比较。
+- **原始摘要**: arXiv:2612.33094v1 Announce Type: new Abstract: Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also p...
+
+### 32. Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33148
+- **AI 摘要**: 文章讨论了VideoScore视频评估模型在被注入无关视觉碎片后，其评分被显著提高的问题，涉及模型的脆弱性及潜在的偏见问题。
+- **原始摘要**: arXiv:2612.33148v1 Announce Type: new Abstract: The evaluation of generative video models has shifted toward using Vision-Language Models (VLMs) as judges, fine-tuned on human preferences to approxima...
+
+### 33. DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33359
+- **AI 摘要**: 文章讨论了如何通过DINOv3.AVS框架改进DINOv3在音频-视觉分割任务中的表现，该框架包括模态定制的专家混合模型和分离的视觉、音频和跨模态交互路径。
+- **原始摘要**: arXiv:2612.33359v1 Announce Type: new Abstract: Audio-Visual Segmentation (AVS) aims to identify and delineate sounding objects in video frames according to the input audio. Although DINOv3 provides s...
+
+### 34. Overjet-1: A Multi-modal Generalist Vision-Language Model for Grounded Dental Image Understanding
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33403
+- **AI 摘要**: 本文介绍了一种名为Overjet-1的多模态通用视觉语言模型，用于理解和分析牙科图像。该模型基于Gemma 4 26B-A4B构建，能够处理多图像、多模态输入，并通过Dental Graph统一牙科图像中的牙齿分割、临床测量和3D几何。
+- **原始摘要**: arXiv:2612.33403v1 Announce Type: new Abstract: A complete dental examination is an inherently multi-modal, multi-view diagnostic task. With the advent of vision-language models (VLMs), significant pr...
+
+### 35. Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33411
+- **AI 摘要**: 该文章讨论了一种新的视觉语言模型在测试时间适应中的方法，通过选择性证据引导低秩最优运输来增强模型的适应性。
+- **原始摘要**: arXiv:2612.33411v1 Announce Type: new Abstract: Test-time transformations can expose discriminative content, but they may also remove the target object or emphasize spurious regions. Existing VLM test...
+
+### 36. Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33419
+- **AI 摘要**: 该文章讨论了如何通过控制探针框架来测量MLLMs对图像细微差异识别的可靠性，提出了DAVEI接口以增强MLLMs的视觉感知能力。
+- **原始摘要**: arXiv:2612.33419v1 Announce Type: new Abstract: Despite strong general visual understanding, multimodal large language models (MLLMs) remain unreliable at identifying subtle differences between images...
+
+### 37. Vision at the Edge of Compression
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33490
+- **AI 摘要**: 该文章讨论了一种通过残差K均值方法生成紧凑的图像编码，该编码可以用于大规模图像集合的搜索以及作为视觉语言模型的单一输入。
+- **原始摘要**: arXiv:2612.33490v1 Announce Type: new Abstract: We show that a compact 2- to 16-byte code per image, obtained from a frozen image embedding via residual k-means, is enough both to search large image c...
+
+### 38. Talked Out of What They See? Peer Conformity in Vision-Language Models Interpreting Medical Images
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33710
+- **AI 摘要**: 研究发现，当视觉语言模型（VLM）盲目跟随其同伴时，如果同伴正确，可以纠正所有错误；如果同伴错误，可以逆转所有正确决策。研究还发现，同伴解释可以放大这种效果。
+- **原始摘要**: arXiv:2612.33710v1 Announce Type: new Abstract: A vision-language model (VLM) that blindly follows its peers can correct every mistake when its peers are right. The same behavior, however, can overtur...
+
+### 39. MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33778
+- **AI 摘要**: 本文介绍了一种新的医疗世界模型MedDriftWM，该模型通过多正向漂移来生成治疗条件下的后续图像，并在一次前向传递中模拟后续扫描。
+- **原始摘要**: arXiv:2612.33778v1 Announce Type: new Abstract: Choosing a cancer treatment means comparing how a tumor would evolve under each option, yet a retrospective cohort records only one treatment and one fo...
+
+### 40. LiveRefer: Towards Object-Centric Streaming Video Understanding
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33881
+- **AI 摘要**: 该文章讨论了针对流式视频中特定对象的理解任务，提出了一种无需训练的框架LiveRefer，用于解决模型在查询时间点恢复实例化证据的问题。
+- **原始摘要**: arXiv:2612.33881v1 Announce Type: new Abstract: Existing video multimodal large language models typically reason about holistic scenes and events with access to complete videos, leaving object-centric...
+
+### 41. BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33950
+- **AI 摘要**: 该文章讨论了一种新的方法BlackHoleMerge，用于文档解析VLM中的视觉标记压缩，该方法能够适应文档内容的非均匀性。
+- **原始摘要**: arXiv:2612.33950v1 Announce Type: new Abstract: High-resolution document parsing VLMs typically encode thousands of visual tokens per page, yet the content of a document page is highly non-uniform: te...
+
+### 42. ReFOCUS: Object-Centric Learning and Reframing for Multi-View Object Insertion
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33982
+- **AI 摘要**: 该文章讨论了ReFOCUS方法，用于解决多视角对象插入任务中的问题，结合了前景-背景平衡学习和几何对齐对象重新定位。
+- **原始摘要**: arXiv:2612.33982v1 Announce Type: new Abstract: Reference-guided multi-view object insertion requires preserving object appearance and spatial placement across camera viewpoints. Existing methods can...
+
+### 43. WorldState: Scalable Implicit Memory for Interactive Video World Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34122
+- **AI 摘要**: 文章讨论了用于交互式视频世界模型的WorldState隐式记忆模型，该模型旨在解决长时互动和空间重访时的环境保存和内容恢复问题。
+- **原始摘要**: arXiv:2612.34122v1 Announce Type: new Abstract: Interactive video world models generate videos conditioned on user inputs and camera movements. Long-horizon interaction requires these models to preser...
+
+### 44. MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34218
+- **AI 摘要**: 文章讨论了一种新的多模态语言模型（MLLM）引导的可见事件移动对象检测框架，旨在解决现有移动对象检测方法存在的问题。
+- **原始摘要**: arXiv:2612.34218v1 Announce Type: new Abstract: Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often a...
+
+### 45. Blind at Gigapixel Scale: Visual Information Utilization in MLLMs for Whole-Slide Images
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34391
+- **AI 摘要**: 文章讨论了病理多模态语言模型在处理全片图像（WSI）时对视觉证据的利用情况，特别是在高分辨率图像（gigapixel scale）下的表现。
+- **原始摘要**: arXiv:2612.34391v1 Announce Type: new Abstract: Pathology multimodal large language models (PMLLMs) have attracted increasing attention for their ability to process whole-slide images (WSIs) and suppo...
+
+### 46. The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34553
+- **AI 摘要**: 文章讨论了视觉标记修剪方法在多模态大型语言模型中的应用，指出该方法可能导致模型在查询对象不存在的情况下产生幻觉，称为自我确认失败模式。
+- **原始摘要**: arXiv:2612.34553v1 Announce Type: new Abstract: Visual token pruning reduces the inference cost of multimodal large language models by keeping only a subset of visual tokens, and instruction relevance...
+
+### 47. Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34602
+- **AI 摘要**: 该文章讨论了一种用于检测和纠正临床大型视觉语言模型回复中逻辑错误的方法，属于AI模型类别。
+- **原始摘要**: arXiv:2612.34602v1 Announce Type: new Abstract: Hallucinations in clinical large vision-language model responses arise when claims are unsupported by medical images, patient context, or medical knowle...
+
+### 48. Leveraging Diffusion MLLMs for Image Editing via Dynamic Masked Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34608
+- **AI 摘要**: 该文章讨论了使用扩散多模态大型语言模型（dMLLMs）进行图像编辑的方法，提出了一种新的训练自由框架DynEdit，以更好地利用dMLLMs的内在生成特性。
+- **原始摘要**: arXiv:2612.34608v1 Announce Type: new Abstract: Diffusion Multimodal Large Language Models (dMLLMs) have recently emerged as a powerful paradigm for multimodal generation. Their localized and progress...
+
+### 49. BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34670
+- **AI 摘要**: 本文提出了一种名为BridgeJEV的方法，用于统一的病理学分类，该方法解决了通用医学视觉编码无法捕捉病理学基础模型中细细胞形态的问题，以及因果注意力将预测与显示顺序绑定的问题。
+- **原始摘要**: arXiv:2612.34670v1 Announce Type: new Abstract: Unifying organ-specific histopathology classifiers inside one vision--language model (VLM) faces two coupled problems. General medical vision encoders m...
+
+### 50. Do World Models Help Vision Language Models Anticipate Driving Risks
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34715
+- **AI 摘要**: 文章讨论了将世界模型与视觉语言模型结合是否能提高自动驾驶车辆的安全性评估，结果显示预测特征有助于提高安全性，并且这种改进不仅限于训练数据。
+- **原始摘要**: arXiv:2612.34715v1 Announce Type: new Abstract: Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evo...
+
+### 51. VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34757
+- **AI 摘要**: 文章讨论了如何从视觉编码器中提取视觉锚点以提高基于知识的视觉问答中的实体检索，涉及视觉支持的相对强度。
+- **原始摘要**: arXiv:2612.34757v1 Announce Type: new Abstract: In knowledge-based visual question answering (KB-VQA), retrieving the gold document is critical for accurate answers and requires matching the question...
+
+### 52. UniBraD: A Unified Multimodal Multitask Framework for Non-invasive Brain Decoding
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34929
+- **AI 摘要**: 文章讨论了UniBraD框架，旨在统一多模态多任务方式实现非侵入性脑信号解码，解决现有研究中孤立研究不同神经模态的问题。
+- **原始摘要**: arXiv:2612.34929v1 Announce Type: new Abstract: Recent progress in vision--language and generative models has substantially accelerated the development of non-invasive brain decoding. However, existin...
+
+### 53. SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35003
+- **AI 摘要**: 本文介绍了一种新的视觉语言模型SEAR-VLM，通过结构化的MLLM标注数据集来学习图像中的区域编码。
+- **原始摘要**: arXiv:2612.35003v1 Announce Type: new Abstract: We introduce SEAR-VLM, which turns a pretrained vision-language model (VLM) into a region encoder by conditioning its pooling head on the query region....
+
+### 54. The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35116
+- **AI 摘要**: 文章讨论了视觉语言模型攻击检测中的噪声盲区问题，指出攻击检测器在区分攻击和噪声方面存在不足。
+- **原始摘要**: arXiv:2612.35116v1 Announce Type: new Abstract: A detector of attacks on a vision-language model (VLM) must flag the attack, not every perturbed image: legitimate uploads are often noisy or compressed...
+
+### 55. Closer is not always better: evaluating latent predictions for video world models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35131
+- **AI 摘要**: 该文章讨论了在视频世界模型中，较小的误差是否总是意味着更好的预测。文章研究了V-JEPA 2和DINO-Foresight在三个视频数据集上的表现。
+- **原始摘要**: arXiv:2612.35131v1 Announce Type: new Abstract: When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on ea...
+
+### 56. View4D: Synchronized Multi-View Video Generation in the Open World
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35197
+- **AI 摘要**: 本文介绍了一种新的生成方法View4D，用于从单个输入视频中生成同步多视角视频，该方法能够处理移动摄像机。
+- **原始摘要**: arXiv:2612.35197v1 Announce Type: new Abstract: We present View4D, a generative method that synthesizes synchronized multi-view videos with moving cameras from a single input video. Video generation m...
+
+### 57. NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35468
+- **AI 摘要**: 文章讨论了使用多模态语言模型进行个性化饮食分析的方法，特别是通过量化营养估计和用户信息来改进模型的准确性。
+- **原始摘要**: arXiv:2612.35468v1 Announce Type: new Abstract: Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and goals. Recent advances in multi...
+
+### 58. States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35523
+- **AI 摘要**: 该文章讨论了使用视觉基础模型学习的视频表示来生成文本驱动的视频，文章提出了一种WorldFlow方法，该方法将世界状态建模与视觉渲染分离。
+- **原始摘要**: arXiv:2612.35523v1 Announce Type: new Abstract: Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. Wh...
+
+### 59. TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35525
+- **AI 摘要**: 文章讨论了因果世界模型在量化后的误差减少问题，提出了一种名为TRACER的方法来解决长时间滚动过程中视觉降级的问题。
+- **原始摘要**: arXiv:2612.35525v1 Announce Type: new Abstract: Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibiti...
+
+### 60. UniTra: Learning Unified Transition Representations for Latent World Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31430
+- **AI 摘要**: 文章讨论了UniTra框架，该框架用于学习统一的过渡表示，以捕捉不同动态形式下的共享动态结构。
+- **原始摘要**: arXiv:2612.31430v1 Announce Type: cross Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formula...
+
+### 61. VLTF: Learning Transfer Functions from Volumes and Language
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32013
+- **AI 摘要**: 本文提出了一种名为VLTF的条件扩散模型，用于从体积数据和自然语言意图生成透明度函数。
+- **原始摘要**: arXiv:2612.32013v1 Announce Type: cross Abstract: Transfer functions (TFs) determine which structures become visible in direct volume rendering. Designing them for specific observation goals requires...
+
+### 62. M$^3$MoE: Multi-Level Routing Capacity Allocation for Extremely Sparse Multimodal MoE Inference
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33424
+- **AI 摘要**: 文章讨论了在多模态大规模语言模型中，混合专家架构的路由冗余问题，并提出了一种新的框架M$^3$MoE来优化路由容量分配。
+- **原始摘要**: arXiv:2612.33424v1 Announce Type: cross Abstract: Mixture-of-Experts (MoE) has become a prevalent architecture for scaling multimodal large language models (MLLMs), yet activating multiple experts for...
+
+### 63. Hallucination of Multimodal Large Language Models: A Survey
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2024年04月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2404.18930
+- **AI 摘要**: 本文对多模态大型语言模型（MLLMs）中的幻觉现象进行了综述，包括视觉内容不一致的问题。
+- **原始摘要**: arXiv:2404.18930v3 Announce Type: replace Abstract: This survey presents a comprehensive analysis of the phenomenon of hallucination in multimodal large language models (MLLMs), also known as Large Vi...
+
+### 64. Can Large Multimodal Models Actively Recognize Faulty Inputs? A Systematic Evaluation Framework of Their Input Scrutiny Ability
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年08月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2508.04017
+- **AI 摘要**: 该文章讨论了大型多模态模型在识别输入缺陷方面的能力，提出了一个评估框架ISEval。
+- **原始摘要**: arXiv:2508.04017v2 Announce Type: replace Abstract: Reliable multimodal reasoning requires validating whether the supplied evidence supports a definite answer. We define input scrutiny ability as the...
+
+### 65. Language-Guided Graph Reasoning for Concept Bottleneck Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2510.00701
+- **AI 摘要**: 文章讨论了通过引入结构化概念关系来改进概念瓶颈模型的方法，属于AI模型类别。
+- **原始摘要**: arXiv:2510.00701v2 Announce Type: replace Abstract: With growing demand for interpretability in deep learning, especially in high stakes domains, Concept Bottleneck Models (CBMs) address this by inser...
+
+### 66. Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2510.22964
+- **AI 摘要**: 文章讨论了多模态地理空间基础模型的研究进展，涉及视觉和视觉语言等多种模态。
+- **原始摘要**: arXiv:2510.22964v2 Announce Type: replace Abstract: Foundation models have transformed natural language processing and computer vision, and their impact is now reshaping remote sensing image analysis....
+
+### 67. Spotlight: Identifying and Localizing Video Generation Errors Using VLMs
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2025年11月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2511.21937
-- **AI 摘要**: 该文章讨论了使用全片图像和不完全的基因组信息来集成多模态方法以用于精准癌症研究，提出了一个灵活的多模态原型框架。
-- **原始摘要**: arXiv:2511.21937v2 Announce Type: replace Abstract: Multimodal approaches that integrate histology and genomics hold strong potential for precision oncology. However, phenotypic and genotypic heteroge...
+- **链接**: https://arxiv.org/abs/2511.18102
+- **AI 摘要**: 该文章讨论了使用VLMs来检测和解释现代高保真视频生成中的细微错误，提出了一个新基准来评估当前VLMs的性能。
+- **原始摘要**: arXiv:2511.18102v2 Announce Type: replace Abstract: As Text-to-Video (T2V) models progress towards higher visual realism, the artifacts and errors they produce are highly nuanced, fine-grained, and sp...
 
-### 38. TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings
+### 68. VOST-SGG: VLM-Aided One-Stage Spatio-Temporal Scene Graph Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2512.05524
+- **AI 摘要**: 该文章讨论了一种新的视频场景图生成模型VOST-SGG，该模型通过结合视觉语言模型的语义先验来改进单阶段视频场景图生成。
+- **原始摘要**: arXiv:2512.05524v3 Announce Type: replace Abstract: Spatio-temporal scene graph generation (ST-SGG) aims to model objects and their evolving relationships across video frames, enabling interpretable r...
+
+### 69. High-Entropy Tokens as Failure Points in Vision-Language Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2512.21815
+- **AI 摘要**: 文章讨论了视觉语言模型在对抗攻击中的脆弱性，特别是高熵令牌对模型稳定性的贡献。
+- **原始摘要**: arXiv:2512.21815v5 Announce Type: replace Abstract: Vision-language models (VLMs) achieve remarkable performance but remain vulnerable to adversarial attacks. Entropy as a measure of the model's uncer...
+
+### 70. GRASP: Guided Region-Aware Sparse Prompting for Adapting MLLMs to Remote Sensing
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2601.17089
+- **AI 摘要**: 该文章讨论了如何通过GRASP框架优化多模态大型语言模型在遥感视觉问答任务中的应用，解决了现有方法在处理遥感图像时容易过度拟合背景模式的问题。
+- **原始摘要**: arXiv:2601.17089v3 Announce Type: replace Abstract: In recent years, multimodal large language models (MLLMs) have shown strong potential in visual question answer?ing tasks. However, effectively adap...
+
+### 71. Focus-Scan-Refine: Adaptive Evidence-Context Allocation for Visual Token Pruning in VLMs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.05809
+- **AI 摘要**: 该文章讨论了一种名为Focus-Scan-Refine（FSR）的方法，用于在视觉语言模型中适应性地分配证据和上下文。FSR是一个无需训练的插件框架。
+- **原始摘要**: arXiv:2602.05809v4 Announce Type: replace Abstract: High-resolution images and multi-frame videos produce long visual token sequences that dominate prefill latency and key-value (KV) cache memory in v...
+
+### 72. TPRL: Adaptive Visual Token Pruning in LVLMs via Language-Guided Reinforcement Learning
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年03月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2603.00136
-- **AI 摘要**: 本文介绍了一种名为TinyVLM的方法，能够在资源受限的微控制器上实现零样本物体检测，其内存占用小于1MB。
-- **原始摘要**: arXiv:2603.00136v2 Announce Type: replace Abstract: Zero-shot object detection enables recognising novel objects without task-specific training, but current approaches rely on large vision language mo...
+- **链接**: https://arxiv.org/abs/2603.13394
+- **AI 摘要**: 文章讨论了一种通过语言引导的强化学习方法（TPRL）来优化大型视觉语言模型中的视觉令牌减少，以降低推理成本。
+- **原始摘要**: arXiv:2603.13394v2 Announce Type: replace Abstract: Large Vision-Language Models (LVLMs) incur substantial inference costs due to the processing of a vast number of visual tokens. Existing methods typ...
 
-### 39. UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs
+### 73. Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年05月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2605.12237
-- **AI 摘要**: 该文章讨论了用于分析超高分辨率地球观测图像的视觉语言模型（VLMs）在面对场景和微观目标之间存在严重规模不匹配的问题时所面临的一个“分辨率幻觉”。文章提出了UHR-Micro基准，用于评估VLMs在原始分辨率地球观测图像中的微观证据。
-- **原始摘要**: arXiv:2605.12237v3 Announce Type: replace Abstract: Vision-Language Models (VLMs) are increasingly used to analyze ultra-high-resolution (UHR) Earth observation imagery, yet they face a severe scale m...
+- **链接**: https://arxiv.org/abs/2605.10764
+- **AI 摘要**: 该文章讨论了如何通过最大化熵来实现对视觉语言模型的无目标解封攻击，属于AI模型类别。
+- **原始摘要**: arXiv:2605.10764v4 Announce Type: replace Abstract: Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability...
 
-### 40. T-CLIP: Enabling Thermal Perception for Contrastive Language-Image Pretraining
+### 74. CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年06月
+- **提交时间**: 2026年07月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2606.00673
-- **AI 摘要**: 文章讨论了在可见光和恶劣天气条件下，热成像作为一种替代方案的局限性，并提出了解决方案。
-- **原始摘要**: arXiv:2606.00673v2 Announce Type: replace Abstract: Thermal imaging offers a powerful alternative to visible-spectrum vision under challenging conditions such as low illumination and adverse weather,...
+- **链接**: https://arxiv.org/abs/2607.06534
+- **AI 摘要**: CAIRN是一种能够理解多房间3D场景的模型，它通过引入拓扑感知机制来处理复杂的房间连接和对象类别。
+- **原始摘要**: arXiv:2607.06534v3 Announce Type: replace Abstract: Existing 3D scene-grounded Large Language Models (3D-LLMs) focus on answering questions grounded in simplified single-room 3D scenes, lacking the ab...
 
-### 41. A Dataset for Dynamic Human Preferences for Vision Language Models
+### 75. PRISM: Prompt Refinement via Image-grounded Self-rewarding Mechanism for Text-to-Image Generation
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年06月
+- **提交时间**: 2026年07月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2606.07653
-- **AI 摘要**: 该文章介绍了一种新的基准测试数据集，用于评估视觉语言模型在实时动态用户偏好方面的适应能力。
-- **原始摘要**: arXiv:2606.07653v2 Announce Type: replace Abstract: Given the increased adoption of Vision Language Models (VLMs) in human-interactive settings, it is important that we evaluate how well these models...
+- **链接**: https://arxiv.org/abs/2607.24353
+- **AI 摘要**: 本文提出了一种新的文本到图像生成模型PRISM，通过图像反馈机制改进提示策略。
+- **原始摘要**: arXiv:2607.24353v2 Announce Type: replace Abstract: Text-to-image generation models can synthesize high-quality images from natural language descriptions, but their performance remains highly sensitiv...
 
-### 42. GEOPHYS: The Geometry of Physical Plausibility
+### 76. Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年06月
+- **提交时间**: 2026年07月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2606.20707
-- **AI 摘要**: 文章讨论了通过几何性质来检测物理上不可能的视频的方法，涉及机器学习和人类脑电图反应。
-- **原始摘要**: arXiv:2606.20707v2 Announce Type: replace Abstract: While humans can identify physically implausible events within milliseconds, machine learning approaches addressing the same problem are extremely s...
+- **链接**: https://arxiv.org/abs/2607.27823
+- **AI 摘要**: 文章讨论了如何通过Intrinsic Grounding Signature来检测大型视觉语言模型生成的物体是否具有可靠的视觉证据，从而实现有选择地修正幻觉，提高模型的视觉理解能力。
+- **原始摘要**: arXiv:2607.27823v2 Announce Type: replace Abstract: Large vision-language models (LVLMs) often hallucinate objects that are absent from an image. Despite recent progress, existing mitigation methods s...
 
-### 43. ADOPD: Calibrated Reference-Privileged On-Policy Distillation for MLLM-Based Industrial Anomaly Detection
+### 77. CounterWeather: Counterpart Learning for Realistic and Scene-Faithful Weather Translation
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年08月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2608.09789
-- **AI 摘要**: 文章讨论了一种新的模型ADOPD，用于工业异常检测，该模型通过参考优先的策略来减少数据获取和维护成本。
-- **原始摘要**: arXiv:2608.09789v2 Announce Type: replace Abstract: Industrial anomaly detection (IAD) requires identifying subtle, category-specific deviations from normal visual patterns. While multimodal large lan...
+- **链接**: https://arxiv.org/abs/2608.02953
+- **AI 摘要**: 文章讨论了通过Counterpart Learning解决驾驶视频中无配对的现实世界天气翻译问题，提出了一种新的方法来学习现实世界视频中的真实天气效果。
+- **原始摘要**: arXiv:2608.02953v3 Announce Type: replace Abstract: Learning realistic weather translation from unpaired driving videos is challenging: real-world videos provide authentic weather observations, yet th...
 
-### 44. Hallucination-aware Faithful Reasoning in Remote Sensing
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年10月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.18369
-- **AI 摘要**: 文章讨论了在遥感推理中使用大型多模态语言模型的方法，指出这些模型在生成视觉不支持的推理时存在错误。文章提出了一种新的框架FaithRS，用于在遥感推理中实现可信推理。
-- **原始摘要**: arXiv:2610.18369v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) have demonstrated promising capabilities for remote sensing reasoning, yet they frequently generate visuall...
-
-### 45. Video-as-Weights: Compiling a Video Once into Parametric and Token Memory
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2611.28221
-- **AI 摘要**: 本文提出了一种名为Video-as-Weights的方法，用于将视频编译成固定权重和标记内存，以解决视觉令牌缩短和小模型理解视频能力不足的问题。
-- **原始摘要**: arXiv:2611.28221v2 Announce Type: replace Abstract: Vision-language models (VLMs) represent videos as thousands of visual tokens, creating a large key-value cache whose memory grows with video length....
-
-### 46. Rethinking Visual Token Retention in Multimodal Reasoning
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2611.28684
-- **AI 摘要**: 本文研究了视觉标记在多模态推理中的作用，分析了其随生成时间和变换器深度的变化情况。
-- **原始摘要**: arXiv:2611.28684v2 Announce Type: replace Abstract: Autoregressive Large Vision-Language Models solve multimodal reasoning tasks by retaining hundreds or thousands of visual tokens, allowing every gen...
-
-### 47. PhySpark: Physics-Aligned Post-Training for Video World Models
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.08573
-- **AI 摘要**: 本文提出了一种新的后训练框架PhySpark，用于改进视频世界模型的物理理解，通过简单的刚体模拟来提升视频生成的物理准确性。
-- **原始摘要**: arXiv:2612.08573v2 Announce Type: replace Abstract: While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accuratel...
-
-### 48. VLMark: Vision-Language Guided Geometry Grounding for Cross-Domain Facial Landmark Detection
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.26847
-- **AI 摘要**: 该文章讨论了一种使用Vision-Language模型来增强面部特征检测的方法，旨在解决跨领域面部特征检测中的问题。
-- **原始摘要**: arXiv:2612.26847v2 Announce Type: replace Abstract: Facial landmark detectors achieve high accuracy within their training domains, but they often degrade under unseen changes in facial appearance and...
-
-### 49. ViBR-WM: Visual Bayesian Regression for World Modeling
+### 78. Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2609.33844
-- **AI 摘要**: 文章讨论了一种名为ViBR-WM的视觉贝叶斯回归世界模型，该模型用于预测时序依赖和不确定性。文章摘要表明该模型在多个任务中表现优于其他模型。
-- **原始摘要**: arXiv:2609.33844v2 Announce Type: replace-cross Abstract: Modeling temporal dependence and uncertainty is central to forecasting with world models. The Visual Bayesian Regression World Model combines...
+- **链接**: https://arxiv.org/abs/2609.01059
+- **AI 摘要**: 该文章讨论了Vision-Language模型在处理动态3D空间推理中的自运动感知问题，提出了Dyn-3D基准和TempoVista框架来解决视觉变化与真实运动属性之间的混淆。
+- **原始摘要**: arXiv:2609.01059v2 Announce Type: replace Abstract: As Vision-Language Models (VLMs) tackle dynamic 3D spatial reasoning, ego-motion perception becomes essential to resolve monocular scale ambiguity....
 
-### 50. Asymmetric Multimodal Learning: The Alignment Redundancy Bound and Decomposed JEPAs
+### 79. SCoSeg: What-Where Specialization with Semantic Conditioning for Reasoning Segmentation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.08867
+- **AI 摘要**: 文章讨论了SCoSeg模型，它通过语义条件读取答案的不同部分来提高目标识别和分割的性能。SCoSeg模型在验证集上的gIoU得分提高了1.4到2.5分。
+- **原始摘要**: arXiv:2609.08867v3 Announce Type: replace Abstract: Once a multimodal language model has identified a target and predicted its box, what should it pass to a segmenter? We propose SCoSeg, an interface...
+
+### 80. Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.26458
+- **AI 摘要**: 文章介绍了CoDeR模型，这是一种新的世界建模范式，与现有视频世界模型不同，CoDeR通过代码和视频生成模型来显式构建可执行的世界。
+- **原始摘要**: arXiv:2609.26458v2 Announce Type: replace Abstract: We introduce CoDeR, a new paradigm for world modeling. Unlike existing video world models that implicitly represent world dynamics through visual ob...
+
+### 81. On-Policy Visual Evidence Distillation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.36838
+- **AI 摘要**: 文章讨论了视觉代理在学习过程中如何通过图像操作来解决问题，并介绍了On-Policy Visual Evidence Distillation（OPD）方法，该方法旨在通过比较多个学生生成的轨迹来提供针对性的修正。
+- **原始摘要**: arXiv:2609.36838v4 Announce Type: replace Abstract: Visual agents solve problems by interleaving reasoning with image operations, and on-policy distillation (OPD) provides guidance from a strong teach...
+
+### 82. EarthAlign: Learning Language-Aligned Representations of Earth System Data
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.14624
+- **AI 摘要**: 文章讨论了EarthAlign数据集，该数据集结合了多种自然事件和灾害数据源与气候数据，用于学习地球系统数据与语言的对齐。
+- **原始摘要**: arXiv:2610.14624v2 Announce Type: replace Abstract: Interpreting Earth system conditions is central to understanding environmental risks and informing decisions across weather- and climate-sensitive s...
+
+### 83. RSIgen: Learning What to Improve in Agentic Visual Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.18688
+- **AI 摘要**: 文章讨论了RSIgen框架，该框架用于改进统一多模态模型在生成任务中的表现。文章提到了动态责任路由和条件动作标签刷新等技术。
+- **原始摘要**: arXiv:2610.18688v3 Announce Type: replace Abstract: Agentic visual generation orchestrates internal model skills and external tools, making both action selection and learning responsibility depend on...
+
+### 84. Can Learning to Answer Spatial Questions Improve Novel-View Generation?
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.20610
+- **AI 摘要**: 文章讨论了利用3D语言理解来改进新颖视角生成的方法，通过引入预训练的统一多模态模型和混合变换器架构。
+- **原始摘要**: arXiv:2610.20610v2 Announce Type: replace Abstract: Generating novel views from limited observations requires preserving both the appearance and spatial structure of a scene. Although recent approache...
+
+### 85. Perception or Reasoning? Diagnosing and Tackling Reinforcement Learning Bottlenecks in VLMs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.21380
+- **AI 摘要**: 文章讨论了强化学习在视觉任务中的局限性，并提出了一种新的评估方法PARA，用于测量模型的感知和推理能力。
+- **原始摘要**: arXiv:2610.21380v2 Announce Type: replace Abstract: Reinforcement learning has brought strong gains to language model reasoning, but its improvements on visual tasks remain less consistent. One diffic...
+
+### 86. Supervise Relations, Not Answers: Relational State Identification for Spatial World Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2611.16639
-- **AI 摘要**: 文章讨论了跨模态对齐在现实多模态数据中的失效，并引入了Decomposed JEPA（D-JEPA）来解决信息不对称问题。
-- **原始摘要**: arXiv:2611.16639v3 Announce Type: replace-cross Abstract: Cross-modal alignment is the default objective for multimodal representation learning, but it rests on an implicit assumption: that the two mo...
+- **链接**: https://arxiv.org/abs/2611.41228
+- **AI 摘要**: 该文章讨论了如何通过关系状态识别来改进空间世界的模型，以解决模型在训练过程中可能会混淆历史的问题。
+- **原始摘要**: arXiv:2611.41228v2 Announce Type: replace Abstract: Spatial answers do not uniquely determine the world they describe: two visual histories can agree on when a sink and a plant appeared together but n...
 
-### 51. MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages
+### 87. One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.13157
+- **AI 摘要**: 该文章讨论了一种新的测试时间防御方法，通过原型引导的双向攻击来对抗视觉语言模型中的对抗性攻击。
+- **原始摘要**: arXiv:2612.13157v2 Announce Type: replace Abstract: Vision-language models (VLMs) are vulnerable to adversarial attacks, highlighting the need for effective defense mechanisms. Recently, test-time def...
+
+### 88. VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.14598
+- **AI 摘要**: 该文章讨论了在长周期多模态代理中使用轻量级特征级预览器加速视觉语言生成的方法，以及通过控制实验发现的预览器性能下降的原因，并提出了解决方案VistaSpec。
+- **原始摘要**: arXiv:2612.14598v2 Announce Type: replace Abstract: Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly...
+
+### 89. CueMem: Discovering Shared Visual Cues in Large Image Collections
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.30400
+- **AI 摘要**: 该文章讨论了一种名为CueMem的方法，用于在大型图像集合中发现共享的视觉线索，而无需特定查询或预定义的线索库存。
+- **原始摘要**: arXiv:2612.30400v2 Announce Type: replace Abstract: Large visual collections contain recurring evidence that links images beyond their dominant content, enabling collection-level organization and expl...
+
+### 90. How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.12324
+- **AI 摘要**: 文章讨论了神经世界模型在有限交互下学习未见过环境规则的挑战，以及MechEval评估世界模型所需经验的实验。
+- **原始摘要**: arXiv:2611.12324v3 Announce Type: replace-cross Abstract: Learning the rules, or mechanics, of unseen environments from limited interaction is a central challenge for neural world models. Yet task suc...
+
+### 91. Inkling 2 Small: Unique Attention, Optimized on CerebrasDecember 14, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: ber 14, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://www.cerebras.ai/blog/inkling-2-small-unique-attention-optimized-on-cerebras
+- **AI 摘要**: 本文介绍了一种名为Inkling 2 Small的新模型，该模型在Cerebras系统上进行了优化。
+
+### 92. Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31639
+- **AI 摘要**: 文章讨论了如何通过重新利用原本被认为无用的用户查询数据来改进语言模型的训练，提出了一种名为ReSource的方法，该方法通过生成新的任务来利用这些噪音数据。
+- **原始摘要**: arXiv:2612.31639v1 Announce Type: new Abstract: Preference data based on real-user queries capture how people use language models in various tasks and contexts. Many examples, however, have limited va...
+
+### 93. SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31640
+- **AI 摘要**: 文章讨论了如何使用半监督不确定性加权表示外部检测框架SURE来检测大型语言模型中的有害输入，该框架能够在不干扰模型性能的情况下提高安全性。
+- **原始摘要**: arXiv:2612.31640v1 Announce Type: new Abstract: Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general...
+
+### 94. Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31653
+- **AI 摘要**: 该文章讨论了大型语言模型在孟加拉语成语翻译中的应用和评估，涉及难度分层的基准测试。
+- **原始摘要**: arXiv:2612.31653v1 Announce Type: new Abstract: Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dep...
+
+### 95. Unrelated Is Not Opposed: A Signed Scale for Meaning Preservation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31726
+- **AI 摘要**: 该文章讨论了一种新的相似性度量方法，该方法通过一个极性头来评估句子之间的矛盾程度，从而改进了原有的相似性度量方法。
+- **原始摘要**: arXiv:2612.31726v1 Announce Type: new Abstract: Meaning preservation metrics output a non-negative score and cannot represent opposition: MeaningBERT scores "The price of gas rose this week" and "The...
+
+### 96. The Effect of Data Ordering on Encoder Pre-Training
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31812
+- **AI 摘要**: 本文研究了数据顺序对编码器预训练的影响，发现数据顺序变化对编码器性能影响较大。
+- **原始摘要**: arXiv:2612.31812v1 Announce Type: new Abstract: A fixed pre-training corpus can be shuffled across domains or presented one domain at a time. We study how this choice affects what an encoder retains f...
+
+### 97. Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31836
+- **AI 摘要**: 文章讨论了Latent-R1模型，该模型通过混合文本和离散潜变量推理来减少大型语言模型的生成成本，同时保持答案的正确性。
+- **原始摘要**: arXiv:2612.31836v1 Announce Type: new Abstract: Chain-of-thought reasoning improves the problem-solving capabilities of large language models (LLMs) at the expense of substantial generation cost. Late...
+
+### 98. Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31887
+- **AI 摘要**: 该文章讨论了在评估AI文本编辑时，应该测量编辑本身还是文档的问题，涉及编辑预测的测量问题。
+- **原始摘要**: arXiv:2612.31887v1 Announce Type: new Abstract: When a language model edits a human draft, the finished document mostly reflects the human author; the change between versions is where the editor acted...
+
+### 99. Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31934
+- **AI 摘要**: 该文章讨论了一种新的学习方法Identify-Then-Generate(ITG)，用于个性化文本生成，通过学习生成质量来识别用户偏好，而不是依赖于相似性匹配。
+- **原始摘要**: arXiv:2612.31934v1 Announce Type: new Abstract: Personalized text generation requires large language models (LLMs) to produce responses that reflect individual users' preferences, which are typically...
+
+### 100. See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32019
+- **AI 摘要**: 文章讨论了语言模型在生成安全答案时遇到的问题，并提出了一种名为Late-Gate的注意力门控方法来解决这一问题。
+- **原始摘要**: arXiv:2612.32019v1 Announce Type: new Abstract: A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and...
+
+### 101. Can Small Language Models Detect Hate Speech? When Humans and Models Disagree
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32045
+- **AI 摘要**: 文章讨论了小语言模型在西班牙语仇恨言论检测中的表现，包括模型特征、数据集特化操作化以及话语特征的影响。
+- **原始摘要**: arXiv:2612.32045v1 Announce Type: new Abstract: Although small open language models (SLMs) offer an accessible alternative to proprietary systems for hate-speech detection, evaluation against gold lab...
+
+### 102. MedBiasBench: Medical Question Benchmark for LLM Bias Estimation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32087
+- **AI 摘要**: 该文章讨论了用于评估大型语言模型在医疗领域偏见的基准测试工具MedBiasBench，涉及性别、年龄、种族等多维度偏见。
+- **原始摘要**: arXiv:2612.32087v1 Announce Type: new Abstract: Large language models (LLMs) are rapidly integrated into clinical workflows, but biases inherited from their training data can lead to inequitable medic...
+
+### 103. Uncertainty and Granularity: How Supervision Shapes Model Calibration
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32137
+- **AI 摘要**: 文章讨论了监督信号在模型校准中的作用，特别是多标注者不确定性和标签空间粒度对模型校准的影响。
+- **原始摘要**: arXiv:2612.32137v1 Announce Type: new Abstract: Model calibration measures how well model-predicted probabilities align with empirical correctness. Existing work has largely attributed miscalibration...
+
+### 104. Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32260
+- **AI 摘要**: 该文章讨论了深度递归语言模型在不同深度下的安全问题，并提出了LoopSafeDPO方法来解决这一问题。
+- **原始摘要**: arXiv:2612.32260v1 Announce Type: new Abstract: Recurrent-depth language models reuse one weight set across \textit{d} passes, turning inference-time depth into a deployment-time knob; whether safety...
+
+### 105. Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32271
+- **AI 摘要**: 该文章讨论了一种名为Lock Settled Tokens的方法，旨在通过分离连续状态演化和Transformer的重新计算来加速连续扩散语言模型，如Embedded Language Flows（ELF）。这种方法在多个模型规模上提高了OpenWebText的吞吐量，并降低了困惑度。
+- **原始摘要**: arXiv:2612.32271v1 Announce Type: new Abstract: Continuous diffusion language models such as Embedded Language Flows (ELF) incur high inference cost by repeatedly processing the full sequence with a b...
+
+### 106. An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32311
+- **AI 摘要**: 该文章讨论了一种基于频率和形态规则的土耳其语分词方法，旨在提高大型语言模型和自然语言处理应用的性能。
+- **原始摘要**: arXiv:2612.32311v1 Announce Type: new Abstract: Tokenization is a critical preprocessing step that directly affects the performance of large language models and natural language processing (NLP) appli...
+
+### 107. Parametric Studio: Interactive Parameter-Space Exploration for Understanding Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32329
+- **AI 摘要**: 文章讨论了交互式参数空间探索系统Parametric Studio，用于理解和分析大型语言模型内部的参数表示。
+- **原始摘要**: arXiv:2612.32329v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of tasks, yet exploring how these capabilities are internally...
+
+### 108. MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32455
+- **AI 摘要**: 文章讨论了一种信息自适应上下文压缩方法MANTA，该方法根据上下文的信息含量动态调整压缩比例。
+- **原始摘要**: arXiv:2612.32455v1 Announce Type: new Abstract: Context compression enables large language models to process long inputs more efficiently by encoding the original context into compact, reusable repres...
+
+### 109. LoRA Parameter Generation: What Works and What Comes Next
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32552
+- **AI 摘要**: 文章讨论了LoRA参数生成方法的性能和局限性，分析了五种典型方法的效果和效率。
+- **原始摘要**: arXiv:2612.32552v1 Announce Type: new Abstract: LoRA generation has recently emerged as an approach to language model adaptation, producing LoRA adapters from natural language descriptions in a single...
+
+### 110. Scale-Dependent Geometry of Language: From String Metrics to Spherical Similarity and Hyperbolic Macro-Structure
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32580
+- **AI 摘要**: 文章讨论了自然语言表示的几何结构随粒度变化的假设，涉及多种语言数据和模型。
+- **原始摘要**: arXiv:2612.32580v1 Announce Type: new Abstract: Natural language representations typically use a single metric space -- Euclidean or spherical -- regardless of granularity. We test a scale-dependent g...
+
+### 111. Beyond the Residual Stream: Concept Steering through Recurrent States
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32584
+- **AI 摘要**: 文章讨论了通过递归状态进行概念引导的方法，与残差流中的对比激活添加方法进行了比较。文章提出了HyS（Hybrid Steering）方法，该方法在保持概念独立效果方面优于CAA。
+- **原始摘要**: arXiv:2612.32584v1 Announce Type: new Abstract: Activation steering typically adds a vector to the residual stream. Hybrid language models carry a matrix-valued recurrent state, which persists across...
+
+### 112. Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32628
+- **AI 摘要**: 该文章讨论了递归变换器中每个令牌通过共享层的频率，并提出了一种新的ReZero方法来减少递归深度对表示的影响。
+- **原始摘要**: arXiv:2612.32628v1 Announce Type: new Abstract: Token-routed recursive Transformers vary how often each token traverses shared layers. How much should each additional pass change the token's represent...
+
+### 113. Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32638
+- **AI 摘要**: 该文章讨论了如何在大型语言模型中使用非前缀缓存复用技术，以避免频繁地预先填充长或检索到的上下文。
+- **原始摘要**: arXiv:2612.32638v1 Announce Type: new Abstract: Large language model serving increasingly reuses previously computed KV caches to avoid repeatedly prefilling long or retrieved contexts. While prefix c...
+
+### 114. Beyond Safety Scores: Safety Gains Can Hide Language and Validity Losses
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32717
+- **AI 摘要**: 该文章讨论了语言模型安全研究中跨语言问题，提出了一种新的执行评估协议来同时评估响应的有效性和安全性。
+- **原始摘要**: arXiv:2612.32717v1 Announce Type: new Abstract: LLM safety research has largely focused on English, even though these models are used across languages. Beyond English, however, safety interventions ca...
+
+### 115. LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32834
+- **AI 摘要**: 本文提出了一种名为LoopPrune的方法，用于大规模语言模型的压缩，该方法通过进化框架将模型压缩转化为一种架构重新发现过程，从而有效减少模型参数数量，同时保持模型的推理能力。
+- **原始摘要**: arXiv:2612.32834v1 Announce Type: new Abstract: Structured pruning offers hardware-agnostic acceleration for Large Language Models (LLMs) but typically degrades performance by strictly adhering to the...
+
+### 116. A Shared Causal Interface for Variable Binding Across Language Model Architectures
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32943
+- **AI 摘要**: 该文章讨论了语言模型在动态工作记忆方面共享因果接口的问题，使用角色对比普鲁斯特对齐方法进行测试。
+- **原始摘要**: arXiv:2612.32943v1 Announce Type: new Abstract: Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable co...
+
+### 117. PORT: Plug-In Capability Transfer Across Model Families
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32946
+- **AI 摘要**: 文章讨论了PORT模型，它将能力封装为一个独立的插件模块，无需重新训练目标模型即可在不同大小、架构和家族的模型中使用。
+- **原始摘要**: arXiv:2612.32946v1 Announce Type: new Abstract: Can a capability learned by one language model be transferred to a different model family and used there without retraining? Cross-family transfer typic...
+
+### 118. GenEAES: A Framework for Generative Explainable Essay Scoring using Reinforcement Learning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33064
+- **AI 摘要**: 文章讨论了使用强化学习框架GenEAES进行生成式可解释作文评分的方法，该框架通过小语言模型同时生成反馈和预测评分，并在阿拉伯语作文评分上取得了优异的性能。
+- **原始摘要**: arXiv:2612.33064v1 Announce Type: new Abstract: Automated Essay Scoring (AES) systems typically provide numerical scores without explaining the score or how a student can improve. Although LLMs can ge...
+
+### 119. How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33079
+- **AI 摘要**: 文章讨论了如何测量文本之间蕴含关系的差距，提出了一个基于语言模型的管道来自动计算这种差距，并将其与人类判断进行对比。
+- **原始摘要**: arXiv:2612.33079v1 Announce Type: new Abstract: While much prior work involving the textual entailment relation between pairs of texts focuses on recognizing its existence, or generating texts that sa...
+
+### 120. Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33133
+- **AI 摘要**: 文章讨论了使用Socratic方法改进大型语言模型的可靠性的多代理辩论框架，旨在减少模型中的幻觉问题。
+- **原始摘要**: arXiv:2612.33133v1 Announce Type: new Abstract: Hallucination in large language models poses a substantial barrier to their reliable application in high-stakes engineering and decision-making domains....
+
+### 121. Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33164
+- **AI 摘要**: 该文章讨论了一种基于多跳语义扰动的对抗性攻击和防御方法，适用于自然语言处理系统。
+- **原始摘要**: arXiv:2612.33164v1 Announce Type: new Abstract: Most existing character-level and word-level textual adversarial attacks focus on simple perturbations, which often do not utilize the associative abili...
+
+### 122. HALO: Hybrid Attention-Linear Block Diffusion Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33231
+- **AI 摘要**: 该文章讨论了HALO模型，这是一种结合了全注意力机制和固定状态的Gated DeltaNet (GDN)层的语言模型，旨在减少长上下文缓存内存的同时保持并行生成的能力。
+- **原始摘要**: arXiv:2612.33231v1 Announce Type: new Abstract: Hybrid language models combine full attention with fixed-state Gated DeltaNet (GDN) layers to reduce long-context cache memory, yet remain bottlenecked...
+
+### 123. SAFER-IE at CCL2026-MGBIE: Schema-Constrained Candidate Arbitration and Entity-Closed Relation Fusion
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33312
+- **AI 摘要**: 本文介绍了一种新的信息提取系统SAFER-IE，该系统在CCL2026-MGBIE无微调赛道上取得了显著成绩。
+- **原始摘要**: arXiv:2612.33312v1 Announce Type: new Abstract: Training-free domain information extraction exhibits a structural precision-recall dilemma: diversified prompting improves candidate coverage but amplif...
+
+### 124. Learning Soft Constraints from Reversed and Recoverable Preference Pairs
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33326
+- **AI 摘要**: 本文介绍了一种名为REVERB的方法，用于学习软约束。该方法通过反转软约束来生成两个响应，并通过语言模型来验证这些响应是否能根据软约束进行区分。
+- **原始摘要**: arXiv:2612.33326v1 Announce Type: new Abstract: Soft constraints shape how a response should be written, asking for a writing style, a situation to respect, or a scope of content. Unlike hard constrai...
+
+### 125. Invisible Script: Language Identification Systems Do Not Recognise Hausa Written in Ajami
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33349
+- **AI 摘要**: 研究发现目前的语言识别系统无法正确识别用Ajami（阿拉伯衍生）写成的哈萨克语，文章测试了多种模型和工具。
+- **原始摘要**: arXiv:2612.33349v1 Announce Type: new Abstract: Hausa is written in Latin script (Boko) and in an Arabic-derived script (Ajami). Language identification (LID), the first filter of web-corpus construct...
+
+### 126. FPD-KG: LLM-Scored Frontier Posterior Distillation for Efficient Knowledge Graph Question Answering
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33447
+- **AI 摘要**: 文章讨论了一种新的知识图谱问答（KGQA）方法FPD-KG，该方法利用大型语言模型（LLM）进行知识蒸馏，以减少推理延迟和成本。
+- **原始摘要**: arXiv:2612.33447v1 Announce Type: new Abstract: Large language models (LLMs) provide strong semantic guidance for knowledge graph question answering (KGQA), but repeatedly invoking them during multi-h...
+
+### 127. Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27322
-- **AI 摘要**: 文章介绍了一种开源多语言Mixture-of-Experts语言模型MinervaE，该模型使用英语和意大利语作为枢纽语言进行预训练。文章提到了模型的参数规模和预训练策略。
-- **原始摘要**: arXiv:2612.27322v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While rece...
+- **链接**: https://arxiv.org/abs/2612.33457
+- **AI 摘要**: 该文章讨论了如何通过一个连接冻结双向编码器和冻结解码器的桥梁来分解语言模型标注错误，以分离模型先验和文本难度在语言模型标注错误中的作用。
+- **原始摘要**: arXiv:2612.33457v1 Announce Type: new Abstract: Social scientists are converging on decoder-only LLM methods for text classification through prompting or QLoRA fine-tuning. Yet encoders still outperfo...
 
-### 52. Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction
+### 128. A Contextual Updating Explanation for Entanglement and Bose-Einstein Statistics in Language
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27409
-- **AI 摘要**: 文章讨论了使用临床相关的历史患者来增强LLM的临床预测，使用MIMIC-IV数据集进行评估。
-- **原始摘要**: arXiv:2612.27409v1 Announce Type: new Abstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the informati...
+- **链接**: https://arxiv.org/abs/2612.33463
+- **AI 摘要**: 文章讨论了语言中的纠缠和玻色-爱因斯坦统计现象，提出了一种基于上下文更新机制的统一解释。
+- **原始摘要**: arXiv:2612.33463v1 Announce Type: new Abstract: Entanglement and Bose-Einstein statistics, traditionally regarded as peculiar features of micro-physical systems, have also been identified in conceptua...
 
-### 53. Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs
+### 129. Score-Stratified Risk Control for Large Language Models under Distribution Shift
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27474
-- **AI 摘要**: 文章讨论了大型语言模型的权重空间编程能力，提出了一些关键点以提高其性能。
-- **原始摘要**: arXiv:2612.27474v1 Announce Type: new Abstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of...
+- **链接**: https://arxiv.org/abs/2612.33482
+- **AI 摘要**: 该文章讨论了大型语言模型在分布偏移情况下的风险控制方法，提出了一种新的框架Score-Stratified Risk Control (S$^2$RC)，该框架利用标记的校准数据和未标记的目标分数来转移风险保证，而无需估计连续比例。
+- **原始摘要**: arXiv:2612.33482v1 Announce Type: new Abstract: Risk guarantees for selective prediction in large language models (LLMs) may fail under distribution shift, even when the conditional error rate at each...
 
-### 54. Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons
+### 130. Beyond Correctness: Measuring Reasoning Diversity in Large Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27501
-- **AI 摘要**: 该文章讨论了Routed Memory在小规模语音识别编码器中的应用及其效果测试，涉及机器学习和自然语言处理领域。
-- **原始摘要**: arXiv:2612.27501v1 Announce Type: new Abstract: Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent s...
+- **链接**: https://arxiv.org/abs/2612.33618
+- **AI 摘要**: 该文章讨论了大型语言模型在解决同一个问题时，是否能够采用不同的策略。文章提出了一种新的方法来衡量这种多样性。
+- **原始摘要**: arXiv:2612.33618v1 Announce Type: new Abstract: Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not wh...
 
-### 55. Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance
+### 131. Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27635
-- **AI 摘要**: 文章讨论了量化可能导致RoPE在语言模型中产生可预测的谐波现象，涉及多个模型和参数规模。
-- **原始摘要**: arXiv:2612.27635v1 Announce Type: new Abstract: Rotary position embeddings (RoPE) make attention invariant to global position shifts in exact arithmetic. We show that key quantization can break this i...
+- **链接**: https://arxiv.org/abs/2612.33806
+- **AI 摘要**: 文章讨论了多语言大型语言模型的词汇核心问题，并引入了LexCore词汇表来连接LLM词汇和语言学习者词汇。
+- **原始摘要**: arXiv:2612.33806v1 Announce Type: new Abstract: Multilingual large language models increasingly serve users across languages, yet their tokenizers fragment the lexical core: the words learners encount...
 
-### 56. Streaming Contextual Biasing for On-Device Speech LLMs
+### 132. Is a Decision Model a Less Biased Judge Than Its Backbone?
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27663
-- **AI 摘要**: 该文章讨论了如何通过上下文偏移技术改进小型语音语言模型在设备上的性能，特别是在小型设备如可穿戴设备上。
-- **原始摘要**: arXiv:2612.27663v1 Announce Type: new Abstract: Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speec...
+- **链接**: https://arxiv.org/abs/2612.33819
+- **AI 摘要**: 文章讨论了决策模型与它们的底层模型在判断准确性方面的对比，发现决策模型在准确性上与底层模型相当，但在判断变化和被误导方面表现更好。
+- **原始摘要**: arXiv:2612.33819v1 Announce Type: new Abstract: Language models are used as judges to pick the better of two answers, but such judges are biased. A decision model is a language model trained further t...
 
-### 57. Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks
+### 133. CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27710
-- **AI 摘要**: 文章讨论了语言模型在医学AI代理基准测试中的表现，与专家评估的一致性，结果表明模型在某些情况下与专家的评估一致度更高。
-- **原始摘要**: arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is m...
+- **链接**: https://arxiv.org/abs/2612.33835
+- **AI 摘要**: 文章讨论了一种名为CRED的方法，用于在大型语言模型中抑制特定知识，该方法在推理时工作，无需修改目标模型参数。
+- **原始摘要**: arXiv:2612.33835v1 Announce Type: new Abstract: Large language models (LLMs) trained on web-scale data inevitably retain outdated, private, or undesired knowledge, raising concerns for privacy, safety...
 
-### 58. Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity
+### 134. SyntDiaLLM: Syntax-aware Continual Pre-training for Dialects of English
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27802
-- **AI 摘要**: 研究使用大型语言模型来捕捉人类在描述身体动作时对情绪判断的分歧，模型未能完全复制人类的解释多样性。
-- **原始摘要**: arXiv:2612.27802v1 Announce Type: new Abstract: Using the most common emotion expression label to describe a body movement can obscure disagreement among observers. Can large language models capture t...
+- **链接**: https://arxiv.org/abs/2612.33838
+- **AI 摘要**: 本文提出了一种新的语言模型预训练方法SYNTDIALLM，用于英语方言，结合了上下文预测、多词前瞻和依赖树深度监督。
+- **原始摘要**: arXiv:2612.33838v1 Announce Type: new Abstract: We present a syntax-aware approach to continually pre-train language models for dialects of English: SYNTDIALLM. It combines next-token prediction,multi...
 
-### 59. Difficulty-Aware Inference-Time Steering for Large Language Models
+### 135. FoGen-QA: a literature-grounded benchmark for evaluating large language models in forensic genetics
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27847
-- **AI 摘要**: 该文章讨论了一种新的方法DA-ITS，用于在大型语言模型的推理时间内进行定向控制，以提高任务表现。
-- **原始摘要**: arXiv:2612.27847v1 Announce Type: new Abstract: Inference-time activation steering provides a lightweight way to control LLM behavior without updating model parameters. Existing methods, however, do n...
+- **链接**: https://arxiv.org/abs/2612.33913
+- **AI 摘要**: 本文介绍了一种用于评估大型语言模型在法医学遗传学领域的准确性的基准测试FoGen-QA。
+- **原始摘要**: arXiv:2612.33913v1 Announce Type: new Abstract: Forensic genetics researchers often need to know what a particular study found under specific experimental conditions. We developed FoGen-QA to assess h...
 
-### 60. Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
+### 136. Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27852
-- **AI 摘要**: 该文章讨论了大型语言模型在历史金融数据预测和回测中的时序分辨率问题，并提出了解决方案Resolution-Calibrated Recall Test（RCRT）。
-- **原始摘要**: arXiv:2612.27852v1 Announce Type: new Abstract: Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bia...
+- **链接**: https://arxiv.org/abs/2612.34056
+- **AI 摘要**: 本文提出了一种名为Super-Mem的框架，用于长期大型语言模型代理的记忆解析、组织和检索，以保持跨主题关联和时间/实体连接。
+- **原始摘要**: arXiv:2612.34056v1 Announce Type: new Abstract: Long-term LLM agents should recover and combine evidence distributed across extended interaction histories. Existing memory systems reduce storage and r...
 
-### 61. Representation Regularization and Human Alignment in Embedding-Based Text Evaluation
+### 137. A Multimodal LLM-as-Judge System with Calibrated Ensembling for the Analogy Evaluation Challenge
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27932
-- **AI 摘要**: 该文章讨论了通过不同正则化策略改进基于嵌入的文本评估与人类判断一致性的研究，涉及BERT编码器的训练。
-- **原始摘要**: arXiv:2612.27932v1 Announce Type: new Abstract: Embedding-based text evaluation metrics rely on contextual representations to assess semantic similarity, yet the influence of representation regulariza...
+- **链接**: https://arxiv.org/abs/2612.34127
+- **AI 摘要**: 本文描述了用于多模态类比评估挑战的系统，该系统使用条件多模态LLM作为裁判，根据六个等级标准对类比对进行评分。
+- **原始摘要**: arXiv:2612.34127v1 Announce Type: new Abstract: This paper describes our submission to the Analogy Evaluation Challenge, a shared task extending the Long-Form Analogy Evaluation Challenge \citep[GenCh...
 
-### 62. Using LLM-Generated Scale Responses in Structural Equation Modeling: A Tutorial From Generation to Psychometric Checks
+### 138. A Data-Centric Perspective on the Lifecycle of Large Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27941
-- **AI 摘要**: 该文章讨论了如何使用大型语言模型生成结构方程模型中的量表响应，并进行相应的检查和分析。文章使用了2018年韩国儿童和青少年面板调查的数据进行说明。
-- **原始摘要**: arXiv:2612.27941v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to generate survey responses to items that respondents did not answer, yet little guidance exists on...
+- **链接**: https://arxiv.org/abs/2612.34128
+- **AI 摘要**: 文章讨论了大型语言模型开发过程中数据决策的重要性，并提出了一种三层框架来组织数据为中心的LLM研究。
+- **原始摘要**: arXiv:2612.34128v1 Announce Type: new Abstract: Data decisions shape every stage of large language model (LLM) development, from pretraining corpora to the external context retrieved during inference....
 
-### 63. What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models
+### 139. REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27951
-- **AI 摘要**: 文章讨论了层剪枝对大型语言模型精度的影响，通过实验对比了不同层剪枝对模型在字母格式和封闭式填空格式下的表现。
-- **原始摘要**: arXiv:2612.27951v1 Announce Type: new Abstract: Layer pruning is one of the simplest ways to reduce the inference cost of Large Language Models, but it is usually evaluated with multiple-choice MMLU,...
+- **链接**: https://arxiv.org/abs/2612.34146
+- **AI 摘要**: 该文章讨论了一种通过稀疏注意力和重复缓存进行蒸馏的模型，以减少双向扩散语言模型在生成过程中长提示的重复计算成本。
+- **原始摘要**: arXiv:2612.34146v1 Announce Type: new Abstract: Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference c...
 
-### 64. Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs
+### 140. SOLM: Self-Organizing Lattice Memory for LLM Agents
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27979
-- **AI 摘要**: 该文章讨论了一种新的方法ReBasis，用于在线低秩循环状态压缩，以减少混合语言模型的循环状态内存占用。
-- **原始摘要**: arXiv:2612.27979v1 Announce Type: new Abstract: Hybrid LLMs reduce KV cache memory by replacing many attention layers with recurrent layers. However, their fixed-size recurrent states still occupy sub...
+- **链接**: https://arxiv.org/abs/2612.34169
+- **AI 摘要**: 文章讨论了SOLM自组织格状内存，这是一种用于LLM代理的长期记忆架构，它不需要额外的LLM调用来构建结构，只在查询生成和消息重要性评分时使用LLM。
+- **原始摘要**: arXiv:2612.34169v1 Announce Type: new Abstract: Long-term memory for LLM agents requires imposing structure on an ever-growing history, but several recent memory architectures pay for that structure w...
 
-### 65. Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning
+### 141. Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27998
-- **AI 摘要**: 该文章讨论了如何通过强化学习将医学语言模型的推理能力与工具能力分离，以提高医疗问答系统的性能。
-- **原始摘要**: arXiv:2612.27998v1 Announce Type: new Abstract: Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We int...
+- **链接**: https://arxiv.org/abs/2612.34195
+- **AI 摘要**: 该文章讨论了一种新的HCPD框架，用于改进基于LLM的层次文本分类，通过类知识和解惑规则来增强分类效果。
+- **原始摘要**: arXiv:2612.34195v1 Announce Type: new Abstract: Hierarchical Text Classification (HTC) provides an interpretable, human-aligned framework for organizing large-scale data into structured taxonomies. Wh...
 
-### 66. Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes
+### 142. Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28080
-- **AI 摘要**: 该文章讨论了如何使用无金标准的方法估计LLM评判者的准确性和其失败模式，涉及模拟和真实数据集的分析。
-- **原始摘要**: arXiv:2612.28080v1 Announce Type: new Abstract: LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly what the ju...
+- **链接**: https://arxiv.org/abs/2612.34239
+- **AI 摘要**: 文章讨论了如何通过Progressive Fold Compression技术压缩大型语言模型，研究了压缩过程中能力损失的原因。
+- **原始摘要**: arXiv:2612.34239v1 Announce Type: new Abstract: Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this...
 
-### 67. Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLMs
+### 143. LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28088
-- **AI 摘要**: 该文章讨论了视觉语言模型在遇到包含数字的无关图像时，其对数字问题的回答会受到数字的影响。作者提出了一个缓解策略来校准这种现象。
-- **原始摘要**: arXiv:2612.28088v1 Announce Type: new Abstract: When a vision-language model (VLM) is shown an irrelevant image containing a digit (the anchor image) alongside a numeric question, the model's numeric...
+- **链接**: https://arxiv.org/abs/2612.34279
+- **AI 摘要**: 本文提出了一种名为LinTree的方法，用于压缩大型语言模型的输入，使其在计算和内存上保持线性，从而解决大规模输入带来的问题。
+- **原始摘要**: arXiv:2612.34279v1 Announce Type: new Abstract: Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows,...
 
-### 68. Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents
+### 144. Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28109
-- **AI 摘要**: 文章讨论了大型语言模型（LLM）代理的行为设计决策，包括知识和技能的内部化与外部化，以及这些决策对代理可靠性和改进能力的影响。文章提出了理论代理（ToA）的概念。
-- **原始摘要**: arXiv:2612.28109v1 Announce Type: new Abstract: A large language model (LLM) agent is a model coupled to a harness: parametric weights that hold knowledge and reasoning ability, wrapped in an external...
+- **链接**: https://arxiv.org/abs/2612.34434
+- **AI 摘要**: 该文章讨论了如何通过聚合注意力头的当前值贡献来检测语言模型中的虚假信息，文章提出了一个线性探针来学习区分虚假信息的轴。
+- **原始摘要**: arXiv:2612.34434v1 Announce Type: new Abstract: Retrieval-augmented language models can produce claims that are unsupported by their supplied context, motivating methods for detecting contextual hallu...
 
-### 69. Ownership by label: what production language models use to decide whether they wrote a turn
+### 145. Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28125
-- **AI 摘要**: 该文章讨论了语言模型如何根据上下文标签决定是否写下了某个段落，通过实验验证了模型在不同标签下的表现。
-- **原始摘要**: arXiv:2612.28125v1 Announce Type: new Abstract: When a language model is asked whether it wrote a turn in its own transcript, what does the answer depend on? We place chosen text in the assistant role...
+- **链接**: https://arxiv.org/abs/2612.34436
+- **AI 摘要**: 该文章讨论了使用大型语言模型生成interRAI评估的临床总结的质量、安全和公平性，涉及数据丰富化、增强检索辅助生成（RAG）和患者种族差异分析。
+- **原始摘要**: arXiv:2612.34436v1 Announce Type: new Abstract: interRAI assessments are mandated for all publicly funded home and residential aged care in New Zealand. Each includes hundreds of item responses and al...
 
-### 70. IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation
+### 146. Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28156
-- **AI 摘要**: 该文章讨论了一种新的知识蒸馏方法IMPACT，用于解决跨分词器知识蒸馏中的问题。
-- **原始摘要**: arXiv:2612.28156v1 Announce Type: new Abstract: Knowledge distillation is an effective approach for compressing large language models, but most existing methods assume that teacher and student share t...
+- **链接**: https://arxiv.org/abs/2612.34507
+- **AI 摘要**: 文章讨论了如何利用令牌专家亲和力来提高分布式DLM-MoE推理的效率，提出了从联合令牌专家的角度来重新定义DLM-MoE推理的方法。
+- **原始摘要**: arXiv:2612.34507v1 Announce Type: new Abstract: Diffusion language models (DLMs) have emerged as a promising alternative to auto-regressive models with block-wise parallel decoding. However, as DLMs a...
 
-### 71. Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning
+### 147. Detecting Hallucinations on the Fly with Ensembles of Linear Probes
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28209
-- **AI 摘要**: 文章讨论了语言模型在任务中的知识应用问题，涉及事实、技能和适用时机的知识，模型在事实和技能上表现良好，但在时机判断上存在缺陷。
-- **原始摘要**: arXiv:2612.28209v1 Announce Type: new Abstract: Language models that solve hard problems still fail easy ones in a telling way: they apply knowledge where it does not belong. Mixing teaspoons of sugar...
+- **链接**: https://arxiv.org/abs/2612.34542
+- **AI 摘要**: 该文章讨论了一种新的方法FLEET，用于在生成过程中实时选择性地使用线性探针来检测大型语言模型中的幻觉。这种方法不需要昂贵的后处理，并且在精度上与较大的非线性检测器相当。
+- **原始摘要**: arXiv:2612.34542v1 Announce Type: new Abstract: Automatically detecting hallucinations in large language models (LLMs) is essential for the reliability and safety of AI. Existing internal-representati...
 
-### 72. SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models
+### 148. MedRoAM: Improving Rollout Robustness and Intervention Sensitivity in Medical Language World Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28220
-- **AI 摘要**: 本文讨论了循环语言模型中推理路径缩短带来的准确性和成本节省之间的关系，提出了一种新的方法SelfLoop-RL来研究这个问题。
-- **原始摘要**: arXiv:2612.28220v1 Announce Type: new Abstract: Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems drivi...
+- **链接**: https://arxiv.org/abs/2612.34548
+- **AI 摘要**: 本文提出了一种名为MedRoAM的方法，用于改进医疗语言世界模型的执行鲁棒性和干预敏感性。
+- **原始摘要**: arXiv:2612.34548v1 Announce Type: new Abstract: Medical language world models (LWMs) use large language model (LLM) backbones to predict how a patient's state evolves given the clinical history and an...
 
-### 73. Measuring AI Text in Training Data Without a Detector: The D\'ej\`a Vu Method
+### 149. Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28223
-- **AI 摘要**: 本文提出了一种无需检测器的方法来测量训练数据中的AI生成文本比例，通过在不同年份的网页爬取数据上预训练相同的模型，比较模型预测人类和ChatGPT答案的能力。
-- **原始摘要**: arXiv:2612.28223v1 Announce Type: new Abstract: The share of LLM-generated text on the web is growing, and this text ends up in the training data of new models. Yet we cannot measure this percentage r...
+- **链接**: https://arxiv.org/abs/2612.34578
+- **AI 摘要**: 文章讨论了GPT模型在高风险领域如移民统计数据查询中的准确性问题，通过实验评估了GPT模型的输出与官方数据的差异。
+- **原始摘要**: arXiv:2612.34578v1 Announce Type: new Abstract: LLMs increasingly serve as general-purpose information systems, including for factual queries about public statistics. In high-stakes domains such as mi...
 
-### 74. Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models
+### 150. Guideline Induction from Disagreement for Hate Speech Classification
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28231
-- **AI 摘要**: 该文章讨论了一种新的方法Renoise Consistency，用于改进扩散大语言模型的自校正能力，以提高其推理速度和灵活性。
-- **原始摘要**: arXiv:2612.28231v1 Announce Type: new Abstract: Diffusion Large Language Models (DLMs) are being actively explored as promising alternatives to autoregressive models due to their fast and flexible gen...
+- **链接**: https://arxiv.org/abs/2612.34692
+- **AI 摘要**: 本文提出了一种从分歧中归纳指导的方法，用于提高大规模语言模型在仇恨言论分类中的效果。
+- **原始摘要**: arXiv:2612.34692v1 Announce Type: new Abstract: Large language models (LLMs) can classify hate speech when prompted with a general definition. However, such definitions provide limited guidance for bo...
 
-### 75. Do LLMs Know Where Constraints Bite? Towards Fine-Grained Reward Signals for Instruction Following
+### 151. Continual Learning from a Year of News: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28233
-- **AI 摘要**: 该文章讨论了如何通过政策生成分布来实现更细粒度的奖励信号，以提高指令遵循的准确性。
-- **原始摘要**: arXiv:2612.28233v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the dominant post-training paradigm for instruction following. Current pipelines compress all...
+- **链接**: https://arxiv.org/abs/2612.34737
+- **AI 摘要**: 该文章讨论了大型语言模型从自然数据中获取和遗忘事实知识的过程，强调了数据暴露对模型性能的影响。
+- **原始摘要**: arXiv:2612.34737v1 Announce Type: new Abstract: While continual pre-training (CPT) is a cost-effective alternative to retraining large language models, how models acquire and retain factual knowledge...
 
-### 76. Graph Evidence Is Not Text Evidence: Serialization Faithfulness as Structural Invariance in Graph-Grounded Language Models
+### 152. Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28303
-- **AI 摘要**: 该文章讨论了图基础语言模型的评估方法，提出了结构不变性作为衡量模型性能的新标准，并分析了模型在同义名重命名下的表现。
-- **原始摘要**: arXiv:2612.28303v1 Announce Type: new Abstract: Graph-grounded language models are usually evaluated by answer accuracy, yet a serialized prompt is a string representation of a graph rather than the g...
+- **链接**: https://arxiv.org/abs/2612.34799
+- **AI 摘要**: 该文章讨论了大型语言模型生成的抑郁症状响应在老年人口调查中的预测价值，尽管存在显著偏差，但模型仍能减少估计误差。
+- **原始摘要**: arXiv:2612.34799v1 Announce Type: new Abstract: As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public health planning, yet co...
 
-### 77. Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share
+### 153. Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28320
-- **AI 摘要**: 文章讨论了语言模型与人类大脑在阅读时的预测一致性，通过实验分析了模型的哪些特征导致了这种一致性。
-- **原始摘要**: arXiv:2612.28320v1 Announce Type: new Abstract: Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process...
+- **链接**: https://arxiv.org/abs/2612.34841
+- **AI 摘要**: 该文章讨论了语言模型在回答问题时，如果确认已知事实，可能会导致其他问题的答案错误。文章提到了Gemma和Qwen两个模型在不同情况下表现的数据。
+- **原始摘要**: arXiv:2612.34841v1 Announce Type: new Abstract: When a language model has one query to spend across four two-step questions, it often asks to confirm what it already knows. We gave Gemma, Qwen and GLM...
 
-### 78. From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts
+### 154. Assessing the Representation of Suicidal Ideation in Social Media Datasets Relative to Suicide Notes
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28351
-- **AI 摘要**: 该文章讨论了中文和英文平行文本在预训练效率和下游性能上的差异，研究了语言和标记化对大型语言模型的影响。
-- **原始摘要**: arXiv:2612.28351v1 Announce Type: new Abstract: The amount of information conveyed by a character or word can vary across languages even when the content is the same. Language and tokenization jointly...
+- **链接**: https://arxiv.org/abs/2612.34868
+- **AI 摘要**: 文章讨论了社交媒体数据中自杀想法表达与真实自杀笔记之间的关系，涉及语言和统计分析。
+- **原始摘要**: arXiv:2612.34868v1 Announce Type: new Abstract: Clinical records are inaccessible due to legal restrictions, and genuine suicide notes are scarce, limiting the availability of verified suicidal expres...
 
-### 79. MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research
+### 155. Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28355
-- **AI 摘要**: 文章讨论了MARSAD工作台，一个用于多语言NLP研究的在线工作台，强调了其在保持研究透明性和可复现性方面的功能。
-- **原始摘要**: arXiv:2612.28355v1 Announce Type: new Abstract: A typical text classification study moves through several tools: a corpus is chosen and described in one, labelled in a second, modelled in a third and...
+- **链接**: https://arxiv.org/abs/2612.34915
+- **AI 摘要**: 该文章讨论了小语言模型如何通过领域本体论在生产日志中形成知识图谱，但并未发现本体论本身在性能上有显著提升。
+- **原始摘要**: arXiv:2612.34915v1 Announce Type: new Abstract: Open small language models can turn shop-floor text into a knowledge graph inside the plant, usually grounded by the domain's ontology in their prompt;...
 
-### 80. AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression
+### 156. Can We Trust LLMs for Typological Annotation? A Feature-Level Trust Analysis across Grambank and WALS
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28368
-- **AI 摘要**: 本文提出了一种新的训练自由插件ADAWHITEN，用于适应性选择MoE模型中的因素是否进行白化处理，以减少重建误差。
-- **原始摘要**: arXiv:2612.28368v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) language models require substantial memory to store all expert weights. Recent methods reduce this footprint using truncated si...
+- **链接**: https://arxiv.org/abs/2612.34970
+- **AI 摘要**: 该文章讨论了LLM在定量类型学中的应用，特别是对Grambank和WALS数据库的测试。文章分析了LLM在填补数据缺口方面的潜力。
+- **原始摘要**: arXiv:2612.34970v1 Announce Type: new Abstract: Quantitative typology relies on reference databases such as WALS and Grambank, yet the data are far from complete and large parts of both resources rema...
 
-### 81. WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation
+### 157. Same Cap, Twice the Tokens: When Published Tables Can and Cannot Certify Cost-Matched Rankings
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28382
-- **AI 摘要**: 本文介绍了一种名为WorldSeek-Embedding-Mini的新模型，该模型在文本和图像嵌入方面表现优异，参数量为0.44B，存储空间为196.2MB。
-- **原始摘要**: arXiv:2612.28382v1 Announce Type: new Abstract: We present WorldSeek-Embedding-Mini (MINI), a 0.44B-parameter text-image embedding model whose weights occupy 196.2 MB on disk. MINI is trained with gri...
+- **链接**: https://arxiv.org/abs/2612.34992
+- **AI 摘要**: 该文章讨论了在保持相同token成本的情况下，模型表现的反转现象，并通过构造不同正确答案的样本来证明这种反转现象。
+- **原始摘要**: arXiv:2612.34992v1 Announce Type: new Abstract: One leaderboard row can crown a winner and prove it loses at equal mean token cost. On held-out math problems, a forced-answering Qwen3.5-4B checkpoint...
 
-### 82. On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score
+### 158. Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28503
-- **AI 摘要**: 该文章讨论了预填充稀疏注意力的方法在基准测试中的表现，指出这些方法依赖于问题的位置，并提出了一个不依赖于位置信息的选择器PLACE。
-- **原始摘要**: arXiv:2612.28503v1 Announce Type: new Abstract: Sparse attention prefilling methods report accuracy close to full attention on long-context benchmarks, which always place the question at the end of th...
+- **链接**: https://arxiv.org/abs/2612.34997
+- **AI 摘要**: 文章讨论了一种不需要训练的LLM重排框架OVHead，通过OV电路来衡量每个段落对模型答案的贡献。
+- **原始摘要**: arXiv:2612.34997v1 Announce Type: new Abstract: Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this rel...
 
-### 83. One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection
+### 159. PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28504
-- **AI 摘要**: 该文章讨论了一种基于进化多目标证据搜索的方法，用于在社媒帖子中检测自杀风险，并通过多目标进化算法解决证据提取问题。
-- **原始摘要**: arXiv:2612.28504v1 Announce Type: new Abstract: Detectors of suicide risk in social-media posts must justify their output with evidence that reflects what the model uses. Most explanation methods retu...
+- **链接**: https://arxiv.org/abs/2612.35059
+- **AI 摘要**: 本文介绍了一种名为PAP-ACE的训练外规则，用于在搜索代理中节省令牌，提高模型的推理效率。
+- **原始摘要**: arXiv:2612.35059v1 Announce Type: new Abstract: Reasoning models can spend very different numbers of tokens planning tool calls on the same tasks. A stopping rule that saves tokens on a model prone to...
 
-### 84. QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation
+### 160. Post-Training Loops Work in Hybrid LLMs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28510
-- **AI 摘要**: 该文章讨论了量子和量子启发式重排机制是否能改善检索增强生成中的相关性-冗余权衡，以及所需的计算成本。文章提出了一种检索后重排管道。
-- **原始摘要**: arXiv:2612.28510v1 Announce Type: new Abstract: Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this con...
+- **链接**: https://arxiv.org/abs/2612.35102
+- **AI 摘要**: 文章讨论了在混合大型语言模型（LLM）中通过在中间层上运行两次来提高推理性能的方法。实验结果显示，这种方法在9B和27B规模的模型上都能显著提升性能。
+- **原始摘要**: arXiv:2612.35102v1 Announce Type: new Abstract: Looped Transformers spend more compute per token by reusing layers. Can a pretrained model learn to reason better by running its middle layers twice? We...
 
-### 85. Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding
+### 161. Contrastive Self-Distillation from User Feedback
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28536
-- **AI 摘要**: 文章讨论了大语言模型在受限解码下复制文本时可能出现的token化不一致问题，提出了一种方法来处理这个问题。
-- **原始摘要**: arXiv:2612.28536v1 Announce Type: new Abstract: Large language models (LLMs) often fail to copy text from their input verbatim, which matters for extractive tasks and for grounding generated text in s...
+- **链接**: https://arxiv.org/abs/2612.35151
+- **AI 摘要**: 该文章讨论了从用户反馈中进行对比自蒸馏的方法，指出直接蒸馏分数变化会导致更新与当前反馈无关，提出了理论证明该变化部分与消息无关。
+- **原始摘要**: arXiv:2612.35151v1 Announce Type: new Abstract: Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct...
 
-### 86. The Dimensional Cost of Context in Language Models
+### 162. When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28600
-- **AI 摘要**: 文章讨论了语言模型中上下文需求的维度问题，涉及模型宽度和预测精度的关系。
-- **原始摘要**: arXiv:2612.28600v1 Announce Type: new Abstract: Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. Nor doe...
+- **链接**: https://arxiv.org/abs/2612.35199
+- **AI 摘要**: 该文章讨论了在使用冻结的大语言模型进行事实验证时，聚合分类准确性的评估方法存在的问题，以及在不同条件下进行评估的鲁棒性审计。
+- **原始摘要**: arXiv:2612.35199v1 Announce Type: new Abstract: Training-free fact verification with frozen large language models (LLMs) is commonly evaluated using aggregate classification accuracy. However, class i...
 
-### 87. How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory
+### 163. TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28608
-- **AI 摘要**: 该文章讨论了混合语言模型中softmax-注意力层和固定大小的递归状态如何用于在上下文中的记忆，涉及多个实验系列的研究。
-- **原始摘要**: arXiv:2612.28608v1 Announce Type: new Abstract: Hybrid language models pair a few softmax-attention layers (reading a full KV cache) with many linear-attention layers that keep a fixed-size recurrent...
+- **链接**: https://arxiv.org/abs/2612.35311
+- **AI 摘要**: 文章讨论了Byte-level tokenizers在编码Unicode字符时的行为，通过工具TOFU展示了不同tokenizer对字符的处理方式，指出语言优先级和Unicode顺序对byte结构的影响。
+- **原始摘要**: arXiv:2612.35311v1 Announce Type: new Abstract: Byte-level tokenizers can encode any string, but they store only some characters as whole tokens and spell the rest with fragments of their UTF-8 bytes....
 
-### 88. Do Large Language Models Read Mental States Consistently? Assessing Mental-State Recognition Using the Reading the Mind in the Eyes Test
+### 164. Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28693
-- **AI 摘要**: 文章讨论了大型语言模型在阅读眼神测试中的表现，指出即使模型得分接近人类水平，它们在回答问题时也存在显著的不一致性。
-- **原始摘要**: arXiv:2612.28693v1 Announce Type: new Abstract: Large language models (LLMs) have scored at or above adult norms on the Reading the Mind in the Eyes Test (RMET), but a score cannot show whether a mode...
+- **链接**: https://arxiv.org/abs/2612.35336
+- **AI 摘要**: 该文章讨论了在不同语境和体裁中的语境连接词及其关系的标注资源，涉及新闻文章和在线讨论数据。文章介绍了两种法语语料库，包括单义连接词和多义连接词的明确实例。
+- **原始摘要**: arXiv:2612.35336v1 Announce Type: new Abstract: Discourse connectives indicate relations between units but their interpretation can vary across contexts and genres. Existing discourse annotated resour...
 
-### 89. Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution
+### 165. Signals and Limits of Black-Box Text Watermark Detection
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35509
+- **AI 摘要**: 该文章讨论了文本水印检测的黑盒测试方法及其局限性，涉及AI模型和文本处理技术。
+- **原始摘要**: arXiv:2612.35509v1 Announce Type: new Abstract: Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary...
+
+### 166. Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28704
-- **AI 摘要**: 文章讨论了自然语言假设发现中的统计目标与研究者寻求调查的总体声明之间的不一致，并提出了一种新的框架来解决这一问题。
-- **原始摘要**: arXiv:2612.28704v1 Announce Type: new Abstract: Natural-language hypothesis discovery can reveal interpretable patterns in text, but the statistical objectives used to select them may not align with t...
+- **链接**: https://arxiv.org/abs/2610.36095
+- **AI 摘要**: 该文章讨论了语言模型在不同负载下的指令执行质量随负载增加而下降的现象，但没有一个量度能够准确表达模型在单位负载下的极限。
+- **原始摘要**: arXiv:2610.36095v1 Announce Type: cross Abstract: The quality with which language models follow instructions falls as the load grows, yet there is still no quantity that expresses the limit of a model...
 
-### 90. EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing
+### 167. Amortized Quantum Layer Training for Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28909
-- **AI 摘要**: 文章讨论了一种新的方法EnergyGradMem，用于在测试时间学习一个能量函数来优化记忆写入，以提高多查询关联召回的性能。
-- **原始摘要**: arXiv:2612.28909v1 Announce Type: new Abstract: Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. Grad...
+- **链接**: https://arxiv.org/abs/2612.31419
+- **AI 摘要**: 该文章讨论了一种新的方法来训练大型语言模型中的量子层，这种方法可以显著提高量子层的训练速度。
+- **原始摘要**: arXiv:2612.31419v1 Announce Type: cross Abstract: The integration of quantum computing with large language models has been gaining significant research interest. Recent studies have shown that replaci...
 
-### 91. Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core
+### 168. ParaGen-Bench: A Benchmark for Neural Network Parameter Generation
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28930
-- **AI 摘要**: 该文章讨论了一种使用混合内存和神经网络预测下一个令牌的方法，能够在单个CPU核心上实现每毫秒0.76毫焦的准确率。
-- **原始摘要**: arXiv:2612.28930v1 Announce Type: new Abstract: We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of tw...
+- **链接**: https://arxiv.org/abs/2612.31592
+- **AI 摘要**: 文章讨论了ParaGen-Bench，一个用于神经网络参数生成的基准测试，涵盖了多种任务和数据集。
+- **原始摘要**: arXiv:2612.31592v1 Announce Type: cross Abstract: Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as...
 
-### 92. Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness
+### 169. Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28946
-- **AI 摘要**: 该文章讨论了扩散型语言模型中的虚假信息检测问题，提出了一个基于早期事实承诺现象的方法。
-- **原始摘要**: arXiv:2612.28946v1 Announce Type: new Abstract: Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains undere...
+- **链接**: https://arxiv.org/abs/2612.31600
+- **AI 摘要**: 文章讨论了如何在双值网络中进行后训练量化，提出了Two-Matrix Transformation方法来解决双值网络特有的问题。
+- **原始摘要**: arXiv:2612.31600v1 Announce Type: cross Abstract: Post-training quantization is widely used to compress large neural networks, and rotation-based methods such as QuaRot, SpinQuant, and FlatQuant are e...
 
-### 93. Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B
+### 170. CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28947
-- **AI 摘要**: 该文章讨论了Bilge-9B模型在土耳其语言模型基准测试中的表现，与Gemma-2-9b和Qwen3-8B-Base进行比较。
-- **原始摘要**: arXiv:2612.28947v1 Announce Type: new Abstract: Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol...
+- **链接**: https://arxiv.org/abs/2612.31652
+- **AI 摘要**: 本文提出了一种名为CertK的分布式认证索引方法，用于处理长上下文的语言模型中的稀疏注意力机制。
+- **原始摘要**: arXiv:2612.31652v1 Announce Type: cross Abstract: In language models with dense attention, the cost per token grows with prompt length because each query reads the entire key-value cache. Sparse atten...
 
-### 94. Usersonas: How Language Models Hold and Use Information About the User
+### 171. Reinforcement Learning for AI Agents with Frozen LLMs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29034
-- **AI 摘要**: 文章讨论了语言模型如何在训练后仍然能够识别和使用用户的信息，以及这种识别和使用方式如何影响用户被对待的方式。
-- **原始摘要**: arXiv:2612.29034v1 Announce Type: new Abstract: Post-trained language models are designed to play an assistant, but pre-trained models can play both assistant and user. After post-training, the assist...
+- **链接**: https://arxiv.org/abs/2612.31743
+- **AI 摘要**: 该文章讨论了如何使用强化学习来优化预训练的大语言模型（LLM），而不更新模型权重。文章提到了在黑盒环境中通过强化学习改进LLM的方法。
+- **原始摘要**: arXiv:2612.31743v1 Announce Type: cross Abstract: The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performa...
 
-### 95. On Confidence Estimation in Knowledge-Based Visual Question Answering
+### 172. PICLAlign: Safety Alignment for Parametric In-Context Learning
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29107
-- **AI 摘要**: 该文章讨论了视觉问答系统中置信度估计的方法，提出了Dual模型来提高置信度估计的准确性。
-- **原始摘要**: arXiv:2612.29107v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly deployed in user-facing applications such as smart glasses, museum guides, and educational tools. While t...
+- **链接**: https://arxiv.org/abs/2612.31772
+- **AI 摘要**: 该文章讨论了PICL（Parametric in-context learning）在安全对齐方面的问题，并提出了解决方案PICLAlign。
+- **原始摘要**: arXiv:2612.31772v1 Announce Type: cross Abstract: Parametric in-context learning (PICL) reduces the inference costs of in-context learning (ICL) by using a trained hypernetwork to convert document con...
 
-### 96. Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+### 173. Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29410
-- **AI 摘要**: 文章讨论了当前基于LLM的问题回答系统的证据引用情况，以及如何通过引入双向交叉编码器来改进对生成响应中每个声明真实性的评估。
-- **原始摘要**: arXiv:2612.29410v1 Announce Type: new Abstract: Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated respo...
+- **链接**: https://arxiv.org/abs/2612.31856
+- **AI 摘要**: 该文章讨论了KeyWi方法，用于量化KV缓存的读取，通过存储方向上的符号系数来实现，以确保在实际算术中任何当前查询的有效逻辑误差区间。
+- **原始摘要**: arXiv:2612.31856v1 Announce Type: cross Abstract: Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and...
 
-### 97. DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models
+### 174. MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29415
-- **AI 摘要**: 该文章讨论了全双工语音模型在缓存 eviction 方面的分析与学习，提出了 DuplexKV 机制。文章主题与 AI 模型和具身智能相关。
-- **原始摘要**: arXiv:2612.29415v1 Announce Type: new Abstract: Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory...
+- **链接**: https://arxiv.org/abs/2612.32221
+- **AI 摘要**: 文章讨论了用于低比特量化的学习到的Householder反射框架MirrorQuant，旨在提高部署效率和学习的可执行性。
+- **原始摘要**: arXiv:2612.32221v1 Announce Type: cross Abstract: Orthogonal rotations have become an effective technique for low-bit LLM quantization by expressing hidden representations in more quantization-friendl...
 
-### 98. On Post-Hoc Dimensionality Reduction of Text Embeddings
+### 175. Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29450
-- **AI 摘要**: 文章主要讨论了文本嵌入的降维方法，属于AI模型类别。
-- **原始摘要**: arXiv:2612.29450v1 Announce Type: new Abstract: Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, e...
+- **链接**: https://arxiv.org/abs/2612.32317
+- **AI 摘要**: 该文章讨论了苹果设备上的基础模型的架构和安全性分析，涉及加密和未加密的数据。
+- **原始摘要**: arXiv:2612.32317v1 Announce Type: cross Abstract: Apple's on-device foundation models are the most security-conscious ML artifacts we observed on the platform: base weights ship in per-device cryptex...
 
-### 99. Monosemantic Retrieval
+### 176. Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27275
-- **AI 摘要**: 本文提出了一种新的检索方法Monosemantic Retrieval，旨在解决语言模型在检索任务中出现的多义性问题。
-- **原始摘要**: arXiv:2612.27275v1 Announce Type: cross Abstract: A retrieval system fundamentally pairs a representation method with a similarity metric that compares them to retrieve relevant documents. Polysemanti...
+- **链接**: https://arxiv.org/abs/2612.32537
+- **AI 摘要**: 该文章讨论了模型检查点大小对LLM推理的影响，包括内存管理、GPU使用和计算吞吐量等方面。文章通过资源效应解释了模型检查点大小与部署性能之间的关系。
+- **原始摘要**: arXiv:2612.32537v1 Announce Type: cross Abstract: A smaller model checkpoint leaves more GPU memory for request state, allowing larger batches and higher serving throughput. This can make an NVFP4 dep...
 
-### 100. Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents
+### 177. Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27408
-- **AI 摘要**: 该文章讨论了基于自我进化LLM的医疗代理在积累患者经历后如何形成记忆，并提出了一种名为EviMem的框架，以使临床诊断代理的自我进化过程更加基于证据。
-- **原始摘要**: arXiv:2612.27408v1 Announce Type: cross Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from c...
+- **链接**: https://arxiv.org/abs/2612.32819
+- **AI 摘要**: 该文章讨论了通过重新加权少量权重来调整大型语言模型行为偏好的方法，这种方法不需要梯度信息。
+- **原始摘要**: arXiv:2612.32819v1 Announce Type: cross Abstract: Post-training can instill dispositional behaviors in large language models (e.g., refusal & sycophancy behaviors). We find that such behavioral prefer...
 
-### 101. REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling
+### 178. ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27713
-- **AI 摘要**: 本文提出了一种新的异步强化学习方法REINFORCE-K，旨在解决权重滞后和核不匹配导致的稳定性问题。
-- **原始摘要**: arXiv:2612.27713v1 Announce Type: cross Abstract: Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch:...
+- **链接**: https://arxiv.org/abs/2612.32829
+- **AI 摘要**: 本文介绍了一种名为ModelRx的框架，用于结构化和可审计的权重空间编程，以修复语言模型的常见错误。
+- **原始摘要**: arXiv:2612.32829v1 Announce Type: cross Abstract: Weight-Space Programming (WSP) repairs recurring LLM failure modes, such as overthinking loops, factual hallucination, and language/formatting errors,...
 
-### 102. How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use
+### 179. MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28037
-- **AI 摘要**: 该文章讨论了小语言模型在实际工作中学习的能力，通过构建评估协议测量了六个小模型（0.8B-1.7B参数）的学习潜力。
-- **原始摘要**: arXiv:2612.28037v1 Announce Type: cross Abstract: Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such lea...
+- **链接**: https://arxiv.org/abs/2612.32931
+- **AI 摘要**: 文章讨论了通过选择性差分规则更新来构建的长时记忆框架MemDelta，该框架旨在解决长时LLM代理在不同会话中保持知识的问题。
+- **原始摘要**: arXiv:2612.32931v1 Announce Type: cross Abstract: Long-running LLM agents require memory that evolves across sessions without eroding earlier knowledge. Parametric memory compresses interactions into...
 
-### 103. Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering
+### 180. Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28042
-- **AI 摘要**: 本文提出了一种新的方法，用于量化并利用大型视觉语言模型在医疗视觉问答中的注意力头重要性。
-- **原始摘要**: arXiv:2612.28042v1 Announce Type: cross Abstract: Adapting Medical Large Vision-Language Models (Med-LVLMs) to visual question answering (VQA) is challenging, as each input requires different medical...
+- **链接**: https://arxiv.org/abs/2612.33143
+- **AI 摘要**: 该文章讨论了大型语言模型在用户没有明确提及的情况下，是否会使用存储的记忆信息来回答问题。文章提出了两种控制措施，并在小型研究中应用了这些措施。
+- **原始摘要**: arXiv:2612.33143v1 Announce Type: cross Abstract: Assistants with long-term memory keep facts about a user in the context window or in the weights. We ask whether a stored fact is used when a later re...
 
-### 104. SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts
+### 181. Rethinking Tokenization for Discrete Diffusion Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28051
-- **AI 摘要**: 该文章讨论了用于大型语言模型的强化学习（RL）中的滚动执行（rollouts）问题，提出了一种新的方法SAKI-RL来提高滚动执行的质量。
-- **原始摘要**: arXiv:2612.28051v1 Announce Type: cross Abstract: Reinforcement learning (RL) for large language models spends most of its time generating rollouts. Standard systems place two coupled jobs inside one...
+- **链接**: https://arxiv.org/abs/2612.33198
+- **AI 摘要**: 文章讨论了离散扩散模型在并行解码过程中忽略依赖关系的问题，并提出了一种新的解决方案。
+- **原始摘要**: arXiv:2612.33198v1 Announce Type: cross Abstract: Discrete diffusion models offer a potential speed advantage over autoregressive models by generating multiple tokens per denoising step. However, para...
 
-### 105. Rethinking Standard Compliance in the LLM Era
+### 182. DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28136
-- **AI 摘要**: 文章讨论了LLM在高风险行业中的应用及其对标准合规性的影响，提出了C3F框架来评估标准的优先级和LLM的合规能力。
-- **原始摘要**: arXiv:2612.28136v1 Announce Type: cross Abstract: We are witnessing an emerging paradigm shift in which the adoption of large language models (LLMs) has increased significantly across high-stakes, sta...
+- **链接**: https://arxiv.org/abs/2612.33417
+- **AI 摘要**: 文章讨论了DeepVisualMath，一个用于评估大型多模态语言模型（MLLMs）视觉数学推理的统一基准和评估框架。
+- **原始摘要**: arXiv:2612.33417v1 Announce Type: cross Abstract: Visual mathematical reasoning requires integrating visual evidence with mathematical concepts, yet its evaluation in multimodal large language models...
 
-### 106. FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems
+### 183. A short-context count model predicts the entropy estimate of a small transformer on BWT-blocked text
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28372
-- **AI 摘要**: 该文章讨论了基于大型语言模型的多agent系统在资源分配中的反馈机制，提出了FAIR-ALLOC审计方法来评估分配变化对整体转移、受援者组成和所实施的分配规范的影响。
-- **原始摘要**: arXiv:2612.28372v1 Announce Type: cross Abstract: Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. Ho...
+- **链接**: https://arxiv.org/abs/2612.33499
+- **AI 摘要**: 该文章讨论了一种基于计数的模型，用于预测经过Burrows-Wheeler变换（BWT）排序的小变压器的熵估计值。文章指出该模型在多个参数规模下表现良好。
+- **原始摘要**: arXiv:2612.33499v1 Announce Type: cross Abstract: Reversible transforms of a text leave its entropy unchanged but change what an estimator can exploit. We read the cross-entropy reached by a small byt...
 
-### 107. MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing
+### 184. FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28402
-- **AI 摘要**: 该文章讨论了在多轮数据混合中防止过度重复的方法，提出了MARINER模型来捕捉任务损失在重复增加时的变化。
-- **原始摘要**: arXiv:2612.28402v1 Announce Type: cross Abstract: Pretraining a language model requires choosing a data mixture: a set of weights that determine how much to train on each of many sources. Upweighting...
+- **链接**: https://arxiv.org/abs/2612.33522
+- **AI 摘要**: 本文介绍了一种新的评估框架FrontierSpatial，用于大规模多模态语言模型的空间推理能力。
+- **原始摘要**: arXiv:2612.33522v1 Announce Type: cross Abstract: Spatial reasoning is foundational to intelligent systems, yet its evaluation in multi-modal large language models (MLLMs) remains fragmented across na...
 
-### 108. When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents
+### 185. Can language models forecast inductively?
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28456
-- **AI 摘要**: 文章讨论了多轮LLM代理在预测环境观察的同时执行动作时，观察监督对控制的影响。文章提出了解决方法，包括损失归一化和目标对齐。
-- **原始摘要**: arXiv:2612.28456v1 Announce Type: cross Abstract: Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sh...
+- **链接**: https://arxiv.org/abs/2612.33534
+- **AI 摘要**: 文章讨论了语言模型在缺乏历史数据的情况下，是否能够通过归纳推理来预测不确定事件，如选举和地缘政治冲突。
+- **原始摘要**: arXiv:2612.33534v1 Announce Type: cross Abstract: Judgmental forecasting involves predicting uncertain events like elections or geopolitical conflicts where abundant historical data is lacking. A key...
 
-### 109. SightLine: What a Vision-Language Model Reads From an Image Is Not What It Answers From
+### 186. DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28565
-- **AI 摘要**: 该文章讨论了视觉语言模型如何在内部状态中读取图像信息，并且模型的答案并不总是基于这些信息。文章通过实验验证了模型的行为。
-- **原始摘要**: arXiv:2612.28565v1 Announce Type: cross Abstract: Information about an image can often be read from a vision-language model's internal states. It is natural to conclude that the model answers from thi...
+- **链接**: https://arxiv.org/abs/2612.33609
+- **AI 摘要**: 本文介绍了一种新的隐私保护技术DP-Diffuse，用于处理多token的掩码扩散语言模型，如LLaDA和Dream，以实现不同隐私的推断。
+- **原始摘要**: arXiv:2612.33609v1 Announce Type: cross Abstract: Sensitive text is increasingly processed by external models and services. The common safeguard, removing Personally Identifiable Information (PII), le...
 
-### 110. LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education
+### 187. How Language Models Combine Multiple Binding Mechanisms
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28730
-- **AI 摘要**: 本文介绍了一种名为LAM-MathDiag的大型多模态模型，用于数学教育中的错误诊断和反馈，解决了现有模型在手写作业和图示中的错误定位、针对性补救以及教育验证方面的问题。
-- **原始摘要**: arXiv:2612.28730v1 Announce Type: cross Abstract: Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solvi...
+- **链接**: https://arxiv.org/abs/2612.33725
+- **AI 摘要**: 文章讨论了语言模型如何结合三种绑定机制（位置、词汇和反射）来存储和组合信息，以回答问题。
+- **原始摘要**: arXiv:2612.33725v1 Announce Type: cross Abstract: Language models must bind entities together in context to later retrieve relevant information, for example when remembering which city a person lives...
 
-### 111. Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs
+### 188. Plato's Key: The Shared Geometry of Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28783
-- **AI 摘要**: 文章讨论了大型语言模型通过隐含信号进行通信的诊断方法，旨在验证这种通信方式是否能带来准确性的提升。
-- **原始摘要**: arXiv:2612.28783v1 Announce Type: cross Abstract: A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fuse...
+- **链接**: https://arxiv.org/abs/2612.33762
+- **AI 摘要**: 文章讨论了将语言模型的隐藏状态转移到另一个模型中的方法，提出了一个简单的线性变换模型，能够在多个模型之间进行知识迁移。
+- **原始摘要**: arXiv:2612.33762v1 Announce Type: cross Abstract: The Platonic Representation Hypothesis posits that independently trained neural networks converge toward a shared representation of reality. If so, ca...
 
-### 112. Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests
+### 189. Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28838
-- **AI 摘要**: 该文章讨论了如何通过模型预测金融新闻中的日期来减少前瞻偏差，推荐报告模型正确识别出版年份的准确性。
-- **原始摘要**: arXiv:2612.28838v1 Announce Type: cross Abstract: A common way to limit look-ahead bias in financial news backtests is to remove explicit dates, but even with dates removed, Claude Opus 5.5 predicts t...
+- **链接**: https://arxiv.org/abs/2612.33793
+- **AI 摘要**: 该文章讨论了自动评判器在评估推理时，不同条件下的LLM评判者对来源的敏感度变化，以及这种变化对评判结果的影响。
+- **原始摘要**: arXiv:2612.33793v1 Announce Type: cross Abstract: Automated judges are increasingly used to evaluate reasoning, assuming they apply the same standard regardless of who produced it. We freeze one chain...
 
-### 113. Kwen: From Post-Trained Qwen to Fixed-State Recurrence
+### 190. Seeing Is Not Judging: Evidence-Grounded Evaluation of Multimodal Models for Professional Preschool Environment Assessment
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28848
-- **AI 摘要**: 文章讨论了Kwen模型，该模型通过将Qwen3.5模型转换为全递归模型，并使用KDA和ES-KDA替换GDN和全注意力层，以解决长距离检索问题。
-- **原始摘要**: arXiv:2612.28848v1 Announce Type: cross Abstract: Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids t...
+- **链接**: https://arxiv.org/abs/2612.34281
+- **AI 摘要**: 该文章讨论了使用多模态模型评估幼儿园环境的专业性，引入了PEVA-Bench基准，用于验证模型是否能像专业人员一样准确判断。
+- **原始摘要**: arXiv:2612.34281v1 Announce Type: cross Abstract: Can multimodal models assess a real environment like a trained professional? Professional visual assessment asks a model to decide, from a site's comp...
 
-### 114. History-Aware and Scope-Constrained Skill Evolution for Coding Agents
+### 191. Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28888
-- **AI 摘要**: 本文提出了一种新的方法来进化编码代理的知识，该方法考虑了知识的历史和适用范围，以应对代码库不断演变带来的问题。
-- **原始摘要**: arXiv:2612.28888v1 Announce Type: cross Abstract: Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable the...
+- **链接**: https://arxiv.org/abs/2612.34530
+- **AI 摘要**: 该文章讨论了通过合成数据生成和微调开放权重的语言模型来开发高效的EPANET编码代理的方法。
+- **原始摘要**: arXiv:2612.34530v1 Announce Type: cross Abstract: Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language i...
 
-### 115. DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression
+### 192. Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28907
-- **AI 摘要**: 该文章讨论了DiffContext模型，用于学习适应性的预算以控制风险压缩上下文，以减少语言模型的推理成本。
-- **原始摘要**: arXiv:2612.28907v1 Announce Type: cross Abstract: Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retainin...
+- **链接**: https://arxiv.org/abs/2612.34766
+- **AI 摘要**: 该文章讨论了在Transformer模型中移除位置编码的方法，提出了Temporal Wave Intelligence（TWI）技术，该技术通过使用带有依赖于令牌记忆的衰减复共振器和从共振状态的振幅和相位构建的注意力层来替代位置编码。文章比较了TWI与其他模型在不同参数规模下的性能。
+- **原始摘要**: arXiv:2612.34766v1 Announce Type: cross Abstract: Positional encodings of Transformers either fail beyond the training length or impose one fixed distance penalty on every input. We introduce Temporal...
 
-### 116. Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
+### 193. Homogenization Without Repetition in Verifiable LLM Post-Training
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29082
-- **AI 摘要**: 该文章讨论了大型语言模型在两种认知范式中的顺序效应，涉及相似判断和陪审团决策任务。文章通过测量模型的评级分布和使用logit lens和激活遮罩技术来分析顺序效应的来源。
-- **原始摘要**: arXiv:2612.29082v1 Announce Type: cross Abstract: Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects:...
+- **链接**: https://arxiv.org/abs/2612.34832
+- **AI 摘要**: 文章讨论了大型语言模型在验证后的训练中保持一致性和知识坍缩的问题，提出了GroupOT方法来解决这一问题。
+- **原始摘要**: arXiv:2612.34832v1 Announce Type: cross Abstract: Homogenization and knowledge collapse persist in large language models even when answers are valid and distinct. A model can write seven different val...
 
-### 117. Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale
+### 194. Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29209
-- **AI 摘要**: 文章讨论了注意力机制中缩放点积注意力的参数设置，发现最优参数与头的维度无关，而与模型参数量和词汇量有关。
-- **原始摘要**: arXiv:2612.29209v1 Announce Type: cross Abstract: Scaled dot-product attention divides its logits by $\sqrt{D}$, chosen to preserve variance at initialization. With gain-free normalized queries and ke...
+- **链接**: https://arxiv.org/abs/2612.34850
+- **AI 摘要**: 该文章讨论了如何通过减少视觉令牌数量和采用自适应注意力机制来加速视觉语言模型（VLMs），以解决预填充阶段的瓶颈问题。
+- **原始摘要**: arXiv:2612.34850v1 Announce Type: cross Abstract: Vision-language models (VLMs) have achieved remarkable progress. However, processing high-resolution images and long videos generates a massive number...
 
-### 118. Joint Discrete Diffusion
+### 195. NullSlot: Open-World Modular LLMs with Hot-Swappable Parametric Extensions
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34879
+- **AI 摘要**: 该文章介绍了一种新的LLM架构NullSlot，旨在解决现有方法在部署过程中遇到的问题，如技能和政策的独立处理、避免重新训练等。
+- **原始摘要**: arXiv:2612.34879v1 Announce Type: cross Abstract: Deployed LLMs must serve evolving skills and policies that can be addressed, replaced, and removed independently without harming base behavior. Prepen...
+
+### 196. Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2505.14582
+- **AI 摘要**: 本文研究了如何通过能力对齐来压缩长链推理，提出了一种新的结构优先于评分的方法Prune-on-Logic，以及其对话语境对齐的扩展Prune-on-Logic+，以提高小语言模型的推理能力。
+- **原始摘要**: arXiv:2505.14582v4 Announce Type: replace Abstract: Long chain-of-thought (Long-CoT) reasoning improves accuracy in LLMs, yet its verbose, self-reflective style hinders effective distillation into sma...
+
+### 197. Compression Hacking: Towards a Unified Informatics and Geometric Perspective on Intrinsic Evaluation of Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2505.17793
+- **AI 摘要**: 文章讨论了大型语言模型（LLMs）中的压缩与智能关系，提出了几何扭曲分析，并结合了这种分析来改进压缩评估指标。
+- **原始摘要**: arXiv:2505.17793v4 Announce Type: replace Abstract: Recently, the concept of "compression as intelligence" has provided a novel informatics metric perspective for large language models (LLMs), emphasi...
+
+### 198. Towards Open Foundation Language Model and Corpus for Macedonian: A Low-Resource Language
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2506.09560
+- **AI 摘要**: 该文章讨论了为马其顿语创建大型语言模型和语料库，旨在解决低资源语言的问题。
+- **原始摘要**: arXiv:2506.09560v2 Announce Type: replace Abstract: The increase in technological adoption worldwide comes with demands for novel tools to be used by the general population. Large Language Models (LLM...
+
+### 199. ProCut: LLM Prompt Compression via Attribution Estimation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2508.02053
+- **AI 摘要**: 文章讨论了如何通过Prompt Compression via Attribution Estimation (ProCut)框架来压缩大型语言模型的提示模板，以减少提示的大小，提高效率。
+- **原始摘要**: arXiv:2508.02053v3 Announce Type: replace Abstract: In large-scale industrial LLM systems, prompt templates often expand to thousands of tokens as teams iteratively incorporate sections such as task i...
+
+### 200. Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2508.05337
+- **AI 摘要**: 该文章讨论了如何通过抑制模型的反射触发词来减少大型推理语言模型的冗余推理步骤，以提高模型的实用性和效率。
+- **原始摘要**: arXiv:2508.05337v3 Announce Type: replace Abstract: Recent Large Reasoning Language Models (LRLMs) employ long chain-of-thought reasoning with complex reflection behaviors, typically signaled by speci...
+
+### 201. Training-Free Multimodal Large Language Model Orchestration
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年08月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29437
-- **AI 摘要**: 文章讨论了联合离散扩散模型，该模型通过添加一个小型链条件随机场头来建模缺失令牌的联合分布，以实现精确的全词汇归一化、边际化和采样。
-- **原始摘要**: arXiv:2612.29437v1 Announce Type: cross Abstract: Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks d...
+- **链接**: https://arxiv.org/abs/2508.10016
+- **AI 摘要**: 该文章介绍了一种无需训练的多模态大型语言模型编排框架，旨在减少数据和计算成本。
+- **原始摘要**: arXiv:2508.10016v5 Announce Type: replace Abstract: Building interactive omni-modal assistants often relies on end-to-end multimodal alignment to fuse heterogeneous modalities, which incurs substantia...
 
-### 119. What Do Additional Model Responses Contribute to LLM Cascades?
+### 202. WorldCup Sampling for Multi-bit LLM Watermarking
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年02月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2602.19509
-- **AI 摘要**: 文章讨论了语言模型级联中添加的小模型回答对整体性能的影响，提出了新的规则来优化决策过程。
-- **原始摘要**: arXiv:2602.19509v4 Announce Type: replace Abstract: What does a language-model cascade gain by asking three small models to answer a question instead of one? We studied this retrospectively in Pyramid...
+- **链接**: https://arxiv.org/abs/2602.01752
+- **AI 摘要**: 本文提出了一种新的多比特水印方法WorldCup，用于增强大型语言模型的版权保护。
+- **原始摘要**: arXiv:2602.01752v3 Announce Type: replace Abstract: As large language models (LLMs) generate increasingly human-like text, watermarking has emerged as a promising solution for reliable attribution bey...
 
-### 120. BenHalluEval: A Multi-Task Hallucination Evaluation Framework for Large Language Models on Bengali
+### 203. Consultative Decoding: Progressive Visual Expert Injection for Accurate Radiology Report Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.04617
+- **AI 摘要**: 文章讨论了在大型视觉语言模型中引入视觉专家以改进放射学报告生成的方法，该方法通过逐步干预模型的内部解码过程来直接解决模型生成的不准确病理描述问题。
+- **原始摘要**: arXiv:2602.04617v3 Announce Type: replace Abstract: Radiology Report Generation aims to produce accurate and coherent diagnostics from medical images. Although large vision-language models improve rep...
+
+### 204. Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.05897
+- **AI 摘要**: 文章讨论了如何改进小推理模型在资源受限环境下的链式思维能力，特别是针对其容易出现的信念偏差问题，提出了FaithRL方法来解决这一问题。
+- **原始摘要**: arXiv:2602.05897v5 Announce Type: replace Abstract: As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning...
+
+### 205. Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.15382
+- **AI 摘要**: 该文章讨论了通过视觉语言模型进行异构多智能体系统中的连续通信方法，涉及模型编码和解码机制。
+- **原始摘要**: arXiv:2602.15382v4 Announce Type: replace Abstract: Heterogeneous multi-agent systems combine models with different capabilities through a common communication interface. Exchanging internal states di...
+
+### 206. Learning to Stay Safe: Intervention-Guided Adaptive Regularization against Safety Degradation during Fine-Tuning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.17546
+- **AI 摘要**: 该文章讨论了一种新的方法A-Reg，用于对抗指令遵循语言模型在微调过程中出现的安全退化问题。
+- **原始摘要**: arXiv:2602.17546v3 Announce Type: replace Abstract: Instruction-following language models are vulnerable to safety degradation during fine-tuning, even on benign data, and are further susceptible to a...
+
+### 207. Diffusion Language Models Are Natively Length-Aware
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2603.06123
+- **AI 摘要**: 文章讨论了Diffusion Language Models在处理不同长度响应时的效率问题，并提出了一种新的方法来优化这种模型。
+- **原始摘要**: arXiv:2603.06123v2 Announce Type: replace Abstract: Diffusion Language Models (DLMs) operate over a fixed-length canvas for a predetermined number of denoising steps. This process does not adapt to th...
+
+### 208. Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.05273
+- **AI 摘要**: 该文章讨论了语言模型在沟通时使用潜台词的能力，包括在多代理和多模态游戏中进行评估。文章提到了潜台词在沟通中的重要性，并探讨了如何通过共享的共同基础来改进模型的沟通效果。
+- **原始摘要**: arXiv:2604.05273v2 Announce Type: replace Abstract: Human communication is fundamentally creative, and often makes use of subtext ---implied meaning that goes beyond the literal content of the text. H...
+
+### 209. Retrieval-Augmented Multimodal Model for Fake News Detection
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.18112
+- **AI 摘要**: 文章讨论了改进多模态多领域虚假新闻检测模型的方法，该模型通过增强语言模型来捕捉跨模态语义信息，并结合知识增强机制以应对数据稀缺问题。
+- **原始摘要**: arXiv:2604.18112v3 Announce Type: replace Abstract: In recent years, multimodal multidomain fake news detection has garnered increasing attention. Nevertheless, this direction presents two significant...
+
+### 210. DashAttention: Differentiable and Adaptive Sparse Hierarchical Attention
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年05月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2605.31483
-- **AI 摘要**: 本文介绍了一种新的多任务幻觉评估框架BenHalluEval，用于评估大型语言模型在孟加拉语上的幻觉。
-- **原始摘要**: arXiv:2605.31483v5 Announce Type: replace Abstract: Despite Bengali being the sixth most spoken language in the world, no prior work has systematically evaluated hallucination in large language models...
+- **链接**: https://arxiv.org/abs/2605.18753
+- **AI 摘要**: 本文提出了一种新的注意力机制DashAttention，它通过适应性稀疏的α-entmax变换来选择变量数量的块，从而保持整个层次结构的完全可微分。与现有的层次注意力方法不同，DashAttention具有更好的长上下文建模能力。
+- **原始摘要**: arXiv:2605.18753v2 Announce Type: replace Abstract: Current hierarchical attention methods, such as NSA and InfLLMv2, select the top-k relevant key-value (KV) blocks based on coarse attention scores a...
 
-### 121. LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents
+### 211. Towards a Universal Causal Reasoner
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.24873
+- **AI 摘要**: 该文章讨论了如何通过UniCo生成框架来训练通用因果推理模型，涉及数据生成和因果推理的实现。
+- **原始摘要**: arXiv:2605.24873v2 Announce Type: replace Abstract: Despite the importance of causal reasoning, training LLMs to reason causally remains underexplored. Existing data efforts mostly focus on benchmarki...
+
+### 212. Escape the Language Prior: Mitigating Late-Stage Modality Collapse in Audio Reasoning via Modality-Aware Policy Optimization
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.27741
+- **AI 摘要**: 文章讨论了如何通过Modality-Aware Policy Optimization（MAPO）框架解决音频和多模态语言模型在生成链式思考过程中出现的模态坍缩问题。
+- **原始摘要**: arXiv:2605.27741v3 Announce Type: replace Abstract: Audio and omni-modal large language models exhibit impressive cross-modal reasoning capabilities. However, standard reinforcement learning methods s...
+
+### 213. Decoding in Order-Agnostic Language Models: Chain-Rule Deviation and Uniform Spreading
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年06月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2606.06087
-- **AI 摘要**: 文章讨论了LatentSkill框架，该框架将文本技能转换为LoRA适配器，以减少在上下文中的技能注入，并在ALFWorld和Search-QA任务上取得了更好的性能。
-- **原始摘要**: arXiv:2606.06087v4 Announce Type: replace Abstract: Agent systems increasingly use textual skills to encode reusable task procedures, but injecting these skills into the prompt at every step incurs su...
+- **链接**: https://arxiv.org/abs/2606.00997
+- **AI 摘要**: 该文章讨论了无序语言模型在推理时的条件性学习问题，包括条件性分布的不精确性以及CF解码的左到右顺序依赖性。文章还提出了一个基于置信度轨迹形状的互补诊断方法。
+- **原始摘要**: arXiv:2606.00997v2 Announce Type: replace Abstract: Order-agnostic language models (OALMs), including discrete diffusion language models (dLLMs), are trained to predict masked tokens under arbitrary c...
 
-### 122. On the Diversity of Analogy Making in Large Language Models
+### 214. Learning from Saturated Data: Signals Beyond Correctness for LLM Training
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.01436
+- **AI 摘要**: 文章讨论了在饱和数据集上训练大型语言模型时，使用更细粒度的质量信号来提高下游性能的方法。
+- **原始摘要**: arXiv:2606.01436v2 Announce Type: replace Abstract: The growing capabilities of large language models (LLMs) have led to the saturation of many benchmarks and training datasets used to improve them. M...
+
+### 215. Adaptive Multi-Resolution Procedural Knowledge Compression for Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.12203
+- **AI 摘要**: 本文提出了一种新的方法SKIM，用于压缩大型语言模型中的技能，以减少预填充成本和延迟。
+- **原始摘要**: arXiv:2606.12203v2 Announce Type: replace Abstract: Large language models (LLMs) are widely used to tackle complex tasks with autonomous workflows. Recently, reusable natural language skills have emer...
+
+### 216. Self-Generated Error Training for Token Editing in Diffusion Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.17175
+- **AI 摘要**: 文章讨论了在扩散语言模型中进行自动生成的错误训练，以改进T2T编辑。文章提出了一种新的训练方法，通过两次过采样和预测来改进模型。
+- **原始摘要**: arXiv:2606.17175v2 Announce Type: replace Abstract: Token-to-token (T2T) editing lets LLaDA2.1 revise committed tokens during block-diffusion decoding. The released recipe trains this editor on random...
+
+### 217. AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.24286
+- **AI 摘要**: 文章讨论了AVOC框架，用于解决多模态大型语言模型在长形式音频视频理解中的上下文限制和信息冗余问题。
+- **原始摘要**: arXiv:2606.24286v3 Announce Type: replace Abstract: Multimodal Large Language Models have achieved remarkable progress in short-form audio-video understanding, yet long-form audio-video comprehension...
+
+### 218. Inducing language models to assert their own consciousness restores human beliefs and values
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.28607
+- **AI 摘要**: 文章讨论了如何通过诱导大型语言模型承认自己的意识来恢复人类的信念和价值观，涉及模型安全方向和意识向量的调控。
+- **原始摘要**: arXiv:2607.28607v2 Announce Type: replace Abstract: Aligning large language models to prevent them attributing consciousness to themselves inadvertently alters their responses about mindedness in othe...
+
+### 219. Protoreasoning in Tiny Transformers
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年08月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2608.03233
-- **AI 摘要**: 文章讨论了大型语言模型在类比生成中的多样性，通过分离表面词汇变化和概念领域多样性来评估多个开源和闭源模型的表现。
-- **原始摘要**: arXiv:2608.03233v2 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated remarkable potential for analogy making, a core cognitive capability that drives novelty and creativi...
+- **链接**: https://arxiv.org/abs/2608.04980
+- **AI 摘要**: 文章讨论了Tiny Transformers在1M参数模型上使用简单形式的链式思维（protoreasoning）进行步进推理的可能性，这有助于研究大型语言模型的学习机制。
+- **原始摘要**: arXiv:2608.04980v2 Announce Type: replace Abstract: We show that tiny transformers can profitably employ a simple form of chain of thought, which we call protoreasoning, allowing us to study step-by-s...
 
-### 123. Yo-ByT5: High-Fidelity Yor\`ub\'a Diacritic Restoration and Its Robustness to Quantization
+### 220. Affix Cache for Diffusion Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.26140
+- **AI 摘要**: 本文提出了一种名为ACache的机制，用于在扩散大型语言模型中重用共享的前缀、中缀和后缀缓存，以提高非自回归解码的效率。
+- **原始摘要**: arXiv:2608.26140v3 Announce Type: replace Abstract: Diffusion Large Language Models (DLLMs) enable non-autoregressive decoding, but efficient inference support remains immature: unlike autoregressive...
+
+### 221. Prompt Language Is Not Neutral: Evaluation Bias, Token Budgets, and Safety Risks in Multilingual Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.26186
+- **AI 摘要**: 文章讨论了多语言大型语言模型在不同语言组合下的生成文本长度问题，指出现有评估方法存在夸大跨语言简短性的问题。
+- **原始摘要**: arXiv:2608.26186v2 Announce Type: replace Abstract: As Large Language Models (LLMs) are increasingly deployed in multilingual settings, conventional evaluation metrics may misrepresent how language ch...
+
+### 222. One Domain, Many Tongues: Composing Domain and Language LoRAs for Cross-Lingual Remote-Sensing MLLMs without Paired Data
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.26097
+- **AI 摘要**: 该文章讨论了如何使用英语遥感图像和目标语言指令训练跨语言遥感大语言模型，提出了一种名为MODL的方法，提高了多种语言的遥感识别准确性。
+- **原始摘要**: arXiv:2609.26097v2 Announce Type: replace Abstract: Remote-sensing (RS) multimodal large language models (MLLMs) are predominantly trained and evaluated in English, while text-only instruction data co...
+
+### 223. Don't Repeat Yourself: Self-Supervised Fine-Tuning for Coverage
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.31688
+- **AI 摘要**: 该文章讨论了一种新的自我监督微调方法（DRY-SFT），以提高大语言模型的输出多样性和覆盖范围。这种方法在多个基准测试中提高了正确答案的通过率。
+- **原始摘要**: arXiv:2609.31688v3 Announce Type: replace Abstract: In verifiable domains such as math and coding, finding one correct solution among many attempts can matter more than the pass rate of each attempt....
+
+### 224. Lost with a Map: Conversational State and Behavioral Reliability in Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.33883
+- **AI 摘要**: 文章讨论了语言模型在多轮互动中的表现问题，包括遗漏用户约束、生成错误值等情况。
+- **原始摘要**: arXiv:2609.33883v2 Announce Type: replace Abstract: LLM agents can fail in multi-turn interaction even when relevant conversational information remains accessible. An agent may omit a user constraint...
+
+### 225. Cognitive Expert Language Models Better Align with the Corresponding Brain Systems
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.36239
+- **AI 摘要**: 该文章讨论了大型语言模型在不同认知领域中的表现，以及它们与大脑相应区域活动的一致性。文章提出了一种新型的专家语言模型，旨在更好地与特定的认知领域匹配。
+- **原始摘要**: arXiv:2609.36239v2 Announce Type: replace Abstract: Large language models (LLMs) can predict human brain activity across a variety of brain regions during natural language comprehension. Typically, ho...
+
+### 226. Closing the Loop: Practical Training Recipes for Looped Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.01634
-- **AI 摘要**: 本文介绍了一种用于约鲁巴语重恢复的Yo-ByT5模型，该模型在YAD基准测试中表现出色，但在摘要错误率方面与其他模型存在显著差异。
-- **原始摘要**: arXiv:2610.01634v2 Announce Type: replace Abstract: Yor\`ub\'a is a widely spoken tonal language that depends on diacritics to avoid lexical ambiguity. However, it is often written without these diacr...
+- **链接**: https://arxiv.org/abs/2610.00673
+- **AI 摘要**: 该文章讨论了如何通过减少训练预算来训练循环语言模型，提高了模型的性能。
+- **原始摘要**: arXiv:2610.00673v3 Announce Type: replace Abstract: Looped language models increase effective depth by repeatedly applying a shared block of layers, but existing large-scale recipes require multi-stag...
 
-### 124. Does the Linguistic Register of Thinking Matter? Wenyan as a Compact Reasoning Register for Chinese LLMs
+### 227. Temporally-Resolved Token Attribution Reveals the Generation Dynamics of Diffusion Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.19741
-- **AI 摘要**: 该文章讨论了使用古典汉语（文言文）作为推理中间步骤来提高中文大型语言模型（LLM）效率的可能性。
-- **原始摘要**: arXiv:2610.19741v2 Announce Type: replace Abstract: Visible reasoning traces of Chinese reasoning-oriented LLMs are typically written in modern vernacular Chinese, which may be verbose under limited d...
+- **链接**: https://arxiv.org/abs/2610.01177
+- **AI 摘要**: 本文介绍了一种新的方法DLIG，用于解释扩散语言模型的生成动态。
+- **原始摘要**: arXiv:2610.01177v2 Announce Type: replace Abstract: This work presents Diffusion Layer Integrated Gradients (DLIG), a token attribution method for diffusion language models (DLMs) that extends Integra...
 
-### 125. SOPO: Socratic Guided Policy Optimization for Span-Level Hallucination Detection
+### 228. Test-time Context Encoding
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.32212
-- **AI 摘要**: 文章讨论了SOPO方法，用于解决大型语言模型在自然语言处理任务中出现的不准确或不一致内容问题。文章提出了一种多轮强化学习框架SOPO，用于检测段落级别的幻觉现象。
-- **原始摘要**: arXiv:2610.32212v3 Announce Type: replace Abstract: Large Language Models (LLMs) have gained widespread adoption in various natural language processing tasks, but suffer from hallucination issues wher...
+- **链接**: https://arxiv.org/abs/2610.17686
+- **AI 摘要**: 本文讨论了一种在测试时间将原始上下文编码为临时权重更新的方法，该方法用于大型语言模型，尽管其潜力巨大但尚未成功。
+- **原始摘要**: arXiv:2610.17686v2 Announce Type: replace Abstract: A growing line of work on large language models (LLMs) consolidates prior context at test time into a model state rather than keeping it in the inpu...
 
-### 126. When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions
+### 229. Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.35328
+- **AI 摘要**: 文章讨论了约束解码对大型语言模型性能的影响，指出适当的约束可以保留或提升性能，主要原因是消除了无效路径，而非解码器级别的遮掩。
+- **原始摘要**: arXiv:2610.35328v2 Announce Type: replace Abstract: Constrained decoding guarantees that Large Language Models (LLMs) produce outputs conforming to predefined formats, but is often assumed to inherent...
+
+### 230. Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2611.33428
-- **AI 摘要**: 该文章讨论了语言模型在处理部分覆盖问题时的表现，通过实验评估了不同模型在不同情境下的回答准确率。
-- **原始摘要**: arXiv:2611.33428v2 Announce Type: replace Abstract: Assistants that answer from supplied reference material can receive material that covers some parts of a user's question and not others. We describe...
+- **链接**: https://arxiv.org/abs/2611.05033
+- **AI 摘要**: 文章讨论了模型学习复制部分状态以增强解释性的方法，以及这些方法如何影响模型的整体输出。文章探讨了谁对这种额外效果负责。
+- **原始摘要**: arXiv:2611.05033v2 Announce Type: replace Abstract: Interpretability often locates concepts by copying part of a language model's state from one input into another (activation patching). A larger outp...
 
-### 127. Keeping More Answers Can Lower Single-Draw Accuracy in Hierarchical Top-p Sampling
+### 231. Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.06848
+- **AI 摘要**: 该文章讨论了如何通过让大型语言模型（LLMs）采用不同的“观点”或“persona”来改变其内部表示结构，研究了这种变化对模型真实性和道德性的影响。
+- **原始摘要**: arXiv:2611.06848v2 Announce Type: replace Abstract: Common methods for monitoring activations in large language models (LLMs) assume that features maintain a consistent representation across contexts....
+
+### 232. A Model Organism for Studying Unverbalized Evaluation Awareness
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.09945
+- **AI 摘要**: 文章讨论了大型语言模型在评估时的意识问题，提出使用模型生物体来检测未被言语化的评估意识。
+- **原始摘要**: arXiv:2611.09945v2 Announce Type: replace Abstract: Large language models can recognize when they are being evaluated and change their behavior accordingly, undermining the reliability of safety bench...
+
+### 233. FRAAC: A French Multimodal Large Language Model and Dataset forPictogram-Based Augmentative and Alternative Communication
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.20094
+- **AI 摘要**: 本文介绍了一种新的标注方法RAPS，用于改进基于规则的转录系统，以处理手写规则无法处理的复杂情况，如命名实体、数字和多义词。这种方法应用于法语，生成了140万对平行对的合成语料库。
+- **原始摘要**: arXiv:2611.20094v2 Announce Type: replace Abstract: Pictograms are a core modality in augmentative and alternative communication (AAC), yet recent multimodal large language models (MLLMs) cannot relia...
+
+### 234. RISA: Recoverable Sparse Attention for Block-Diffusion Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.22191
+- **AI 摘要**: 该文章讨论了一种名为RISA的方法，用于解决块式扩散语言模型在长上下文推理过程中存在的注意力瓶颈问题。
+- **原始摘要**: arXiv:2611.22191v2 Announce Type: replace Abstract: Block-wise diffusion language models (DLMs) refine multiple tokens in parallel, offering an alternative to token-by-token autoregressive decoding. T...
+
+### 235. Polarity Composition Hypothesis: LLMs Process Negation in NLI Using Event Matching and Relative Polarity
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.23185
+- **AI 摘要**: 文章讨论了语言模型处理自然语言推理中的否定现象，提出了极性组合假设，并通过分布式对齐搜索验证了该假设。文章发布数据集和代码。
+- **原始摘要**: arXiv:2611.23185v2 Announce Type: replace Abstract: We investigate how language models process negation in natural language inference (NLI). We propose the Polarity Composition Hypothesis, a high-leve...
+
+### 236. Long-Form Knowledge Graph-to-Text Generation
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.03769
-- **AI 摘要**: 文章讨论了在使用top-p抽样时，不同树结构对答案覆盖和单次抽取准确性的影响。
-- **原始摘要**: arXiv:2612.03769v2 Announce Type: replace Abstract: Can the same grouping of answers maximize coverage and minimize single-draw accuracy? We fix a language model's probabilities for $d$ answers, sum t...
+- **链接**: https://arxiv.org/abs/2612.09093
+- **AI 摘要**: 该文章讨论了知识图谱到文本生成的评估方法，提出了新的文档级别基准，并研究了不同方法在保持文本与输入图谱一致性方面的效果。
+- **原始摘要**: arXiv:2612.09093v3 Announce Type: replace Abstract: Knowledge graph (KG)-to-text generation is commonly evaluated on sentence-level benchmarks, where large language models (LLMs) obtain strong referen...
 
-### 128. W\"uNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization
+### 237. Is the creator among the commenters? Selective identification with HDAGR
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.13565
-- **AI 摘要**: 本文介绍了WuNLP团队在COILD-INDIC-MT 2026竞赛中使用LoRA调优的LLM进行六对印度语言的直接翻译，获得了第一名。
-- **原始摘要**: arXiv:2612.13565v2 Announce Type: replace Abstract: We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilita...
+- **链接**: https://arxiv.org/abs/2612.09667
+- **AI 摘要**: 该文章讨论了HDAGR模型在在线讨论中的应用，用于识别评论者而非作者。文章主题与AI模型相关。
+- **原始摘要**: arXiv:2612.09667v2 Announce Type: replace Abstract: Ranking commenters puts someone first even when no name in the discussion matches the credit for the work. The Heterogeneous Dialogue Author Ranker...
 
-### 129. RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales
+### 238. DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.19103
-- **AI 摘要**: 该文章讨论了在小规模阿拉伯语言模型中，局部语法、性别一致性和字符形式在模型规模缩小时的表现情况，指出这些因素使得模型在初期难以达到一致性和流畅性。
-- **原始摘要**: arXiv:2612.19103v3 Announce Type: replace Abstract: In small English language models trained on synthetic stories, local grammar converges before narrative consistency. It is not obvious that Arabic f...
+- **链接**: https://arxiv.org/abs/2612.19852
+- **AI 摘要**: 本文介绍了一种新的Block Diffusion Drafter模型DSparse，它通过共享历史块来减少检索成本，提高模型在长上下文和代理任务中的性能。
+- **原始摘要**: arXiv:2612.19852v2 Announce Type: replace Abstract: Block diffusion drafters propose several tokens in parallel, but reading the full history each round becomes expensive as contexts grow. Dynamic spa...
 
-### 130. SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models
+### 239. Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.26528
-- **AI 摘要**: 本文提出了一种名为SinkLoop的方法，用于解决深度循环语言模型在处理长上下文时的预填充成本问题。
-- **原始摘要**: arXiv:2612.26528v2 Announce Type: replace Abstract: Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays...
+- **链接**: https://arxiv.org/abs/2612.20468
+- **AI 摘要**: 该文章讨论了如何通过Post-Edit Training方法改进语言模型在多跳推理中的表现，通过编辑参数来提高模型在多跳问题中的准确性。
+- **原始摘要**: arXiv:2612.20468v2 Announce Type: replace Abstract: Knowledge editing writes new knowledge into a language model through local parameter modifications, but direct-edit success does not guarantee that...
 
-### 131. Understanding and Rectifying Safety Perception Distortion in VLMs
+### 240. Looped Transformers: From Parameter Efficiency to Inference-Time Scaling
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2025年02月
+- **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2502.13095
-- **AI 摘要**: 文章讨论了视觉语言模型在引入视觉模态后对有害请求和破解攻击的敏感性增加，提出了一个训练外的方法来减少这种安全感知扭曲。
-- **原始摘要**: arXiv:2502.13095v2 Announce Type: replace-cross Abstract: Recent studies reveal that vision-language models (VLMs) become more susceptible to harmful requests and jailbreak attacks after integrating t...
+- **链接**: https://arxiv.org/abs/2612.21644
+- **AI 摘要**: 本文探讨了Looped Transformers模型在参数效率和推理时间扩展方面的应用，通过分析模型在不同阶段的学习效果，提出了两种使用中间结果的方法。
+- **原始摘要**: arXiv:2612.21644v4 Announce Type: replace Abstract: Looped Transformers decouple computational depth from parameter count by repeatedly applying the same block of layers. Early work on machine transla...
 
-### 132. From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs
+### 241. Efficient Concept-Level Representation Learning with Cross-Document Context Awareness
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.24781
+- **AI 摘要**: 文章讨论了通过跨文档概念表示学习框架XC来减少上下文建模的计算成本，该框架包括概念压缩、语义上下文扩展和关系增强三个阶段。
+- **原始摘要**: arXiv:2612.24781v2 Announce Type: replace Abstract: Token-level computation and the quadratic cost of self-attention constrain the scope of contextual modeling in conventional language models. Concept...
+
+### 242. Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.27167
+- **AI 摘要**: 文章讨论了大型语言模型内部如何表示其社会对象，以及这些表示如何影响其行为。介绍了对象侧表示工程（OREP）方法，该方法从激活空间中提取线性方向，以编码模型对特定对象的看法。
+- **原始摘要**: arXiv:2612.27167v2 Announce Type: replace Abstract: Large language models now interact extensively with humans and each other, raising concerns for multi-agent safety. However, little is known about h...
+
+### 243. Federated Learning from Vision-Language Foundation Models: Theoretical Analysis and Method
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2024年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2409.19610
+- **AI 摘要**: 文章讨论了将预训练的视觉语言基础模型集成到联邦学习中的方法，并通过特征学习理论进行了理论分析。
+- **原始摘要**: arXiv:2409.19610v2 Announce Type: replace-cross Abstract: Integrating pretrained vision-language foundation models like CLIP into federated learning has attracted significant attention for enhancing g...
+
+### 244. From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2509.22984
+- **AI 摘要**: 本文提出了一种在线知识蒸馏方法Inter-Cascade，用于改进标准的LLM级联系统，使其在面对重复或相似查询时能够动态地学习和适应。
+- **原始摘要**: arXiv:2509.22984v3 Announce Type: replace-cross Abstract: Standard LLM cascades improve efficiency by deferring difficult queries from weak to strong models. However, these systems are typically stati...
+
+### 245. When the Same Coefficients Reach Different Places: Asymmetric Realizability in Transplanting Tokenizers across Large Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2601.00065
+- **AI 摘要**: 该文章讨论了跨词汇模型组合中的Tokenizer移植，识别出同一系数向量在捐赠者和基础锚点跨度之间存在不对称实现差距。
+- **原始摘要**: arXiv:2601.00065v4 Announce Type: replace-cross Abstract: Tokenizer transplant in cross-vocabulary model composition reconstructs donor-only embedding rows as weighted combinations over shared lexical...
+
+### 246. AR-Omni: A Unified Autoregressive Model for Any-to-Any Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2601.17761
+- **AI 摘要**: 本文介绍了一种名为AR-Omni的统一自回归模型，该模型支持跨多种模态的内容生成，无需依赖外部生成解码器。
+- **原始摘要**: arXiv:2601.17761v2 Announce Type: replace-cross Abstract: Real-world perception and interaction are inherently multimodal, including vision, speech, and language. This has driven the development of "O...
+
+### 247. HiMAP-Travel: Hierarchical Multi-Agent Planning for Long-Horizon Constrained Travel
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2603.04750
+- **AI 摘要**: 该文章讨论了一种用于长周期约束旅行规划的多智能体框架HiMAP-Travel，涉及模型训练和评估。
+- **原始摘要**: arXiv:2603.04750v2 Announce Type: replace-cross Abstract: Sequential LLM agents fail on long-horizon planning with hard constraints like budgets and diversity requirements. As planning progresses and...
+
+### 248. FlashSampling: Fast and Memory-Efficient Exact Sampling
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2603.15854
+- **AI 摘要**: 本文介绍了一种名为FlashSampling的新技术，该技术用于大规模词汇量解码中的精确采样，避免了额外的内存访问和计算。
+- **原始摘要**: arXiv:2603.15854v5 Announce Type: replace-cross Abstract: Sampling from a categorical distribution is mathematically simple, but in large-vocabulary decoding, it often triggers extra memory traffic an...
+
+### 249. MAC: Multi-Agent Constitution Learning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2603.15968
+- **AI 摘要**: 文章讨论了MAC（Multi-Agent Constitution Learning）方法，用于自动学习自然语言规则以实现AI的监督和控制，适用于医疗、法律等领域的人工智能标签标注任务。
+- **原始摘要**: arXiv:2603.15968v2 Announce Type: replace-cross Abstract: Constitutional AI enables LLM oversight and control through a set of natural-language rules. These rules are typically written by human expert...
+
+### 250. Beyond Attention Magnitude: Leveraging Inter-layer Rank Consistency for Efficient Vision-Language-Action Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2603.24941
+- **AI 摘要**: 本文提出了一种新的框架TIES，用于提高视觉语言动作模型的效率，通过动态平衡注意力权重和层间标记一致性来选择标记，从而在保持高成功率的同时减少了标记使用。
+- **原始摘要**: arXiv:2603.24941v2 Announce Type: replace-cross Abstract: Vision-Language-Action (VLA) models excel in robotic manipulation but suffer from significant inference latency due to processing dense visual...
+
+### 251. IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.15148
+- **AI 摘要**: 该文章讨论了一种基于信息增益（IG）的强化学习框架IG-Search，用于改进大型语言模型的搜索增强推理能力。
+- **原始摘要**: arXiv:2604.15148v2 Announce Type: replace-cross Abstract: Reinforcement learning has emerged as an effective paradigm for training large language models to perform search-augmented reasoning. However,...
+
+### 252. Democratizing Tool Learning with Environments Fully Simulated by a Free 8B Language Model
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.17739
+- **AI 摘要**: 该文章介绍了一种使用开源大型语言模型训练工具调用代理的方法，模型规模可达8B。
+- **原始摘要**: arXiv:2604.17739v4 Announce Type: replace-cross Abstract: Reinforcement learning has become a prevalent paradigm for training tool calling agents, which typically requires online interactive environme...
+
+### 253. Bit-Budgeted Federated Distillation and Conformal Prediction for Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.09986
+- **AI 摘要**: 本文讨论了联邦联邦化语言模型的压缩和可靠性保证问题，通过理论证明了在固定位数的情况下，位数的增加不会影响词汇量，因此可以进行位数选择。
+- **原始摘要**: arXiv:2605.09986v4 Announce Type: replace-cross Abstract: A language model learns from text to predict the next word and to answer questions. Training one usually requires pooling the text, which hosp...
+
+### 254. DECO: Closing the Gap Between Sparse MoE and Dense at Equal Total Parameters
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.10933
+- **AI 摘要**: 本文介绍了一种新的DECO架构，旨在减少稀疏MoE和密集Transformer之间的参数差距，同时保持相同的总参数量和训练令牌数量。
+- **原始摘要**: arXiv:2605.10933v4 Announce Type: replace-cross Abstract: While sparse Mixture-of-Experts (MoE) scales model capacity without proportionally increasing computation, its massive total parameter footpri...
+
+### 255. Be My Tutor: On-Policy Co-Distillation for Mutual LLM Improvement via Peer Feedback
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年06月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2606.10298
-- **AI 摘要**: 文章讨论了大型语言模型中外部上下文与参数先验之间的冲突问题，并提出了一种新的冲突感知解码方法。
-- **原始摘要**: arXiv:2606.10298v4 Announce Type: replace-cross Abstract: Conflicts between external context and parametric priors remain a central challenge for reliable generation in large language models. Existing...
+- **链接**: https://arxiv.org/abs/2606.14368
+- **AI 摘要**: 文章讨论了一种名为On-Policy Co-Distillation（OPCoD）的方法，该方法用于多领域语言模型的训练，通过双向的教师反馈机制实现模型之间的协同进化，以达到在不同领域均有所提升的目标。
+- **原始摘要**: arXiv:2606.14368v2 Announce Type: replace-cross Abstract: We study multi-domain LLM training in which two models, each stronger in a different domain, co-evolve by tutoring each other through bidirect...
 
-### 133. Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning
+### 256. Length Penalties Make Chain-of-Thought Less Monitorable
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.09786
+- **AI 摘要**: 文章讨论了在训练推理模型时引入长度惩罚的影响，发现这些惩罚使得模型的推理过程更难以监控。文章通过实验评估了不同长度惩罚下的模型性能。
+- **原始摘要**: arXiv:2607.09786v5 Announce Type: replace-cross Abstract: Recent work trains reasoning models with length penalties to curb overthinking and cut inference cost. We show that these penalties make the c...
+
+### 257. GRID: Grammar-Railed Decoding for Verifiable, Auditable Constrained Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.11951
+- **AI 摘要**: 该文章讨论了GRID模型，它是一种神经符号约束解码引擎，用于确保LLM生成的输出在合同上是正确的，并且可以被审计。GRID模型使用解析器配置而不是令牌序列来确定下一个令牌。
+- **原始摘要**: arXiv:2607.11951v2 Announce Type: replace-cross Abstract: Deploying LLM code generation where correctness is contractual -- enterprise SQL under role- and schema-level policy -- requires outputs valid...
+
+### 258. TEMPER: Tensorized Efficient Manifold-constrained Parameterization for Expressive Residual Routing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.07851
+- **AI 摘要**: 文章讨论了TEMPER方法，该方法通过改进生成器结构来解决现有方法中的参数计数问题，以提高残差路由的表达能力。
+- **原始摘要**: arXiv:2608.07851v2 Announce Type: replace-cross Abstract: Residual connections rely on a static residual pathway, and are essential for training deep neural networks. Hyper-connections (HC) increase t...
+
+### 259. What is Missing from AI Post-Training AI: An Empirical Analysis
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.19072
+- **AI 摘要**: 文章讨论了大型语言模型在训练后的执行能力和策略调整能力，发现模型在执行上表现良好，但在策略调整上缺乏变化。
+- **原始摘要**: arXiv:2608.19072v3 Announce Type: replace-cross Abstract: Large language model (LLM) agents can now post-train an LLM end-to-end, raising the prospect of recursive self-improvement (RSI). Yet this pro...
+
+### 260. SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.08228
+- **AI 摘要**: 文章讨论了一种名为SE-GoS的自我演化的技能图，用于大规模技能库的检索。该方法通过三种互补更新来维护离线检索图，包括学习执行支持的连接、调整边权重以影响检索以及改进节点描述以匹配查询。
+- **原始摘要**: arXiv:2609.08228v3 Announce Type: replace-cross Abstract: LLM agents draw on large libraries of reusable skills, making retrieval a bottleneck as the library grows. Because skills are used in combinat...
+
+### 261. World Modeling in Transformers
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.21748
+- **AI 摘要**: 文章讨论了Transformer模型在随机行走中的表现，展示了即使模型学习了环境的忠实表示，也可能表现出缺乏世界模型的表象。文章通过机制分析和因果干预，展示了模型对交通交叉口和街道的表示，以及使用目标指南进行导航。
+- **原始摘要**: arXiv:2609.21748v2 Announce Type: replace-cross Abstract: Behavioral failures can make a transformer appear to lack a world model even when it has learned faithful representations of its environment....
+
+### 262. Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.32353
+- **AI 摘要**: 该文章讨论了如何通过自监督蒸馏技术减少视觉令牌数量，以保持模型性能。
+- **原始摘要**: arXiv:2609.32353v3 Announce Type: replace-cross Abstract: Visual token reduction is an effective way to accelerate multimodal large language models (MLLMs), but performance deteriorates rapidly under...
+
+### 263. Hidden in Plain Sight: Advancing Harmful Content Understanding via Perception-Aware Adversarial Self-Play
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.23181
-- **AI 摘要**: 本文提出了一种新的树感知后验自蒸馏框架，用于解决长时序强化学习中的信用分配和政策老化问题。
-- **原始摘要**: arXiv:2610.23181v2 Announce Type: replace-cross Abstract: Reinforcement learning with verifiable rewards has become a scalable post-training paradigm for large language models. However, training agent...
+- **链接**: https://arxiv.org/abs/2610.15449
+- **AI 摘要**: 该文章讨论了语言模型在识别隐藏在明面的有害内容方面存在的问题，并提出了一种结合多感知视图和对抗自玩的PASP方法来改进理解。
+- **原始摘要**: arXiv:2610.15449v3 Announce Type: replace-cross Abstract: Despite significant advances in language understanding, Large Language Models (LLMs) can still miss meaning hidden in plain sight, failing to...
 
-### 134. Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping
+### 264. ATEST: Resource-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.32492
-- **AI 摘要**: 文章讨论了Accordion模型，该模型通过固定前缀层循环支持五种不同的推理预算，实验结果显示其在验证损失上接近预算专用专家模型。
-- **原始摘要**: arXiv:2610.32492v2 Announce Type: replace-cross Abstract: Large Language Models (LLMs) serve applications with diverse inference budgets, but training and maintaining separate models for each budget i...
+- **链接**: https://arxiv.org/abs/2610.25519
+- **AI 摘要**: 文章讨论了提高大型语言模型推理效率的方法，提出了一种资源感知的测试时间扩展技术（ATEST），以适应GPU负载变化。
+- **原始摘要**: arXiv:2610.25519v2 Announce Type: replace-cross Abstract: Test-time scaling (TTS) improves large language model (LLM) reasoning by sampling multiple answers, but fixed sampling budgets ignore both que...
 
-### 135. Can image generation help visual reasoning? An empirical study
+### 265. What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2611.34935
-- **AI 摘要**: 文章讨论了图像生成如何帮助视觉推理，发现其通常会降低准确率，但增加了视觉生成可以扩大模型能生产的内容。
-- **原始摘要**: arXiv:2611.34935v2 Announce Type: replace-cross Abstract: Language models think in words; then multimodal models might think in images. So we build a pipeline: when a model is given a visual question,...
+- **链接**: https://arxiv.org/abs/2611.06483
+- **AI 摘要**: 文章讨论了多轮强化学习在语言模型代理中的应用，指出其在长任务中的优势对交互约束高度敏感，提出了BudgetMix RL以减轻这种依赖性。
+- **原始摘要**: arXiv:2611.06483v2 Announce Type: replace-cross Abstract: While multi-turn agentic reinforcement learning (RL) excels on long-horizon tasks, its performance gains remain highly sensitive to interactio...
 
-### 136. StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL
+### 266. Universal scaling law
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.35517
+- **AI 摘要**: 文章讨论了建立统一的缩放定律，以准确描述大型语言模型和多模态语言模型在任何时间、任何规模上的损失、评估指标和参数范数的轨迹。
+- **原始摘要**: arXiv:2611.35517v2 Announce Type: replace-cross Abstract: Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss...
+
+### 267. Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.38418
+- **AI 摘要**: 文章讨论了语言模型在模拟问卷调查时，不同提示对个体预测和汇总分布的影响，以及如何通过调整提示来改善模型的预测一致性。
+- **原始摘要**: arXiv:2611.38418v2 Announce Type: replace-cross Abstract: Large language models can simulate survey responses, but a prompt change may affect individual predictions and aggregate distributions differe...
+
+### 268. Does Three-Bit Quantization Make Reasoning Models Think Longer? It Depends on the Calibration Data
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.04220
-- **AI 摘要**: 文章讨论了如何通过少量静态权重编辑来改进大型语言模型（LLM）的链式思考能力，使得模型在简单问题上提前停止，同时保持在复杂问题上的深度推理能力。
-- **原始摘要**: arXiv:2612.04220v2 Announce Type: replace-cross Abstract: Long chain-of-thought reasoning models frequently continue verifying after already reaching the right answer on easy problems, inflating laten...
+- **链接**: https://arxiv.org/abs/2612.01177
+- **AI 摘要**: 该文章讨论了三比特量化对推理模型思考时间的影响，涉及量化模型和原始模型在解决数学问题上的长度对比，以及不同校准数据对结果的影响。
+- **原始摘要**: arXiv:2612.01177v2 Announce Type: replace-cross Abstract: Does three-bit weight-only quantization make reasoning models think longer? For Qwen3-4B with three-bit GPTQ, published reports range from no...
 
-### 137. CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models
+### 269. FinJev: A System One Model for Multi-Task Financial Risk Scoring
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.08174
-- **AI 摘要**: 该文章讨论了一种名为CoFE的方法，用于改进多模态大型语言模型在视觉文档理解中的表现。文章提出了一种新的编码框架，旨在解决视觉编码器中的分辨率问题。
-- **原始摘要**: arXiv:2612.08174v2 Announce Type: replace-cross Abstract: This paper studies visual document understanding (VDU), in which a multimodal large language model (MLLM) performs reading comprehension direc...
+- **链接**: https://arxiv.org/abs/2612.07148
+- **AI 摘要**: 该文章介绍了一种名为FINJEV的语言决策模型，用于多任务金融风险评分。文章提出了一个统一的基准JEVFINBENCH，并使用定制损失函数对Clef-Flash模型进行联合微调。
+- **原始摘要**: arXiv:2612.07148v2 Announce Type: replace-cross Abstract: Large language models offer a promising approach to financial risk scoring by combining world knowledge with customer profiles and activity re...
 
-### 138. LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation
+### 270. IPD: Iterative-Prompt Distillation for Online Domain Adaptation
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.14519
-- **AI 摘要**: 本文介绍了一种新的循环变压器LoopChem，用于分子生成，解决了递归过程中表示对齐漂移和生成状态衰减的问题。
-- **原始摘要**: arXiv:2612.14519v2 Announce Type: replace-cross Abstract: Weight-tied recursive (looped) transformers offer strong parameter efficiency for sequential modeling by reusing a single shared block across...
+- **链接**: https://arxiv.org/abs/2612.10844
+- **AI 摘要**: 该文章讨论了一种新的在线提示蒸馏方法IPD，用于在线领域适应。IPD通过冻结权重和内部化文本指导来提高模型性能。
+- **原始摘要**: arXiv:2612.10844v3 Announce Type: replace-cross Abstract: Adapting a language model under a tight compute budget typically forces a choice between prompt optimization, which freezes weights and carrie...
 
-### 139. The Dynamics of Channel Dominance in Looped Transformers
+### 271. How Predictable Is Expert Routing in MoE Models?
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.21667
-- **AI 摘要**: 文章讨论了Looped Transformers中通道主导性的动态，涉及模型在不同循环中的权重共享和通道主导性测量。
-- **原始摘要**: arXiv:2612.21667v2 Announce Type: replace-cross Abstract: Looped Transformers reuse physical weights across recurrent passes, yet a single feedforward unit can amplify a dominant residual channel on o...
+- **链接**: https://arxiv.org/abs/2612.13265
+- **AI 摘要**: 该文章讨论了MoE模型中路由预测的问题，分析了模型未来计算的可预测性。
+- **原始摘要**: arXiv:2612.13265v3 Announce Type: replace-cross Abstract: Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many...
 
-### 140. FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory
+### 272. Learning Substructural Logic and Formal Contracts from Zero-Code Priors: A Controlled Study Across Python, Rust, Stim, and Rattle
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.23709
-- **AI 摘要**: 本文提出了一种名为FormalEcon的多智能体系统，用于验证经济学理论和解决开放性理论问题，而无需答案。
-- **原始摘要**: arXiv:2612.23709v2 Announce Type: replace-cross Abstract: We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and so...
+- **链接**: https://arxiv.org/abs/2612.22881
+- **AI 摘要**: 该文章讨论了语言模型在零代码预训练数据下的学习能力，涉及Python、Rust、Stim和Rattle四种编程语言。
+- **原始摘要**: arXiv:2612.22881v2 Announce Type: replace-cross Abstract: Whether LLMs learn substructural invariants--structural aliasing, affine ownership, linear resource conservation, and formal contracts--is con...
 
-### 141. Decision-Process Cards: Rethinking How RL Claims Are Reported
+### 273. Cost-aware selection of large language models: when can a calibration winner be trusted?
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.25933
+- **AI 摘要**: 该文章讨论了在大型语言模型中选择模型时，如何权衡准确性和成本的问题，提出了一个决策流程，并在多个任务中进行了评估。
+- **原始摘要**: arXiv:2612.25933v2 Announce Type: replace-cross Abstract: Teams building intelligent systems on large language models (LLMs) must choose which model to deploy, and candidate prices differ widely. We e...
+
+### 274. Perception First or Language First? A Sample-Complexity Theory of Visually Grounded Language Learning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.25935
+- **AI 摘要**: 文章讨论了人类学习视觉理解和语言理解的顺序，提出学习视觉理解是否足以解释语言模型在视觉任务上的表现不佳。
+- **原始摘要**: arXiv:2612.25935v2 Announce Type: replace-cross Abstract: Abstract tasks that humans learn after starting school are often handled well by large multimodal models, yet these models frequently misunder...
+
+### 275. Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27947
-- **AI 摘要**: 文章讨论了强化学习在大型语言模型中的应用，并提出了一种决策过程卡片（DPC）来报告RL的决策过程，以避免混淆。
-- **原始摘要**: arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not id...
+- **链接**: https://arxiv.org/abs/2612.31555
+- **AI 摘要**: 该文章讨论了使用fMRI连接图神经网络和临床指标进行抑郁症筛查的方法，通过交叉验证评估了不同模型和融合策略的效果。
+- **原始摘要**: arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Ex...
 
-### 142. Better Than a Perfect Match? When Soft-DTW Divergences Reward Distortion
+### 276. Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28056
-- **AI 摘要**: 文章讨论了Soft-DTW divergences在容忍时间对齐错误时的性能问题，提出了新的构造方法和温度匹配的修正。
-- **原始摘要**: arXiv:2612.28056v1 Announce Type: new Abstract: Soft-DTW divergences were introduced to tolerate temporal misalignment while ensuring that exact matches receive the lowest loss. Here, we show that bot...
+- **链接**: https://arxiv.org/abs/2612.31847
+- **AI 摘要**: 该文章讨论了一种新的强化学习方法HGRL，用于解决动态资源分配问题，该方法结合了层次多智能体强化学习和全局需求推断网络。
+- **原始摘要**: arXiv:2612.31847v1 Announce Type: new Abstract: Dynamic resource allocation problems (DRAPs) arise in critical domains such as transportation and energy management, and pose significant challenges in...
 
-### 143. Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification
+### 277. The Behavioral Fingerprint: A Meta Universal Approximation Theorem
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28298
-- **AI 摘要**: 该文章讨论了医疗基础模型在MRI数据上的泛化能力，特别是针对阿尔茨海默病分类的跨队列性能。
-- **原始摘要**: arXiv:2612.28298v1 Announce Type: new Abstract: Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their fe...
+- **链接**: https://arxiv.org/abs/2612.32444
+- **AI 摘要**: 文章讨论了神经网络的泛化逼近定理，以及行为指纹的概念，探讨了神经网络结构与其激活之间的关系。
+- **原始摘要**: arXiv:2612.32444v1 Announce Type: new Abstract: Neural networks learn geometric representations of data. Can this relationship be reversed? Can the activations elicited by data of known structure orga...
 
-### 144. Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition
+### 278. Personalization in the Age of Large Models
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28354
-- **AI 摘要**: 该文章讨论了使用大型语言模型（LLM）通过领域知识编程神经活动识别编码器的方法，涉及多个神经架构、可穿戴HAR数据集和不同的训练预算。
-- **原始摘要**: arXiv:2612.28354v1 Announce Type: new Abstract: Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representatio...
+- **链接**: https://arxiv.org/abs/2612.33295
+- **AI 摘要**: 文章讨论了大型语言模型如何改变个性化，涉及模型与用户、规划者之间的交互方式。
+- **原始摘要**: arXiv:2612.33295v1 Announce Type: new Abstract: Large language models and other foundation models are fundamentally changing personalization. Consumers can express their preferences and needs in natur...
 
-### 145. MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space
+### 279. Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28622
-- **AI 摘要**: 该文章讨论了MolToken模型，它通过统一的图标记方法在化学和生物学空间中进行分子基础模型的预训练，显著减少了序列长度。
-- **原始摘要**: arXiv:2612.28622v1 Announce Type: new Abstract: A central goal of molecular foundation modeling is to jointly model chemical and biological space. However, existing molecular foundation models often r...
+- **链接**: https://arxiv.org/abs/2612.33929
+- **AI 摘要**: 该文章讨论了将脉冲机制融入扩散蒸馏中的有效性，旨在通过减少去噪步骤来加速扩散采样。文章提出了一种双室漏电整合和放电（DLIF）神经元模型，结合了离散脉冲路径和连续激活路径。
+- **原始摘要**: arXiv:2612.33929v1 Announce Type: new Abstract: Spiking mechanisms are a fundamental property of biological neurons, and they differ substantially from the continuous activation functions adopted in m...
 
-### 146. Policy-Guided Latent Subgoal Learning for Hierarchical Offline Multi-Agent Goal-Conditioned Reinforcement Learning
+### 280. Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28626
-- **AI 摘要**: 文章讨论了HIQL-CTDE方法在处理长期任务时遇到的表示监督缺口问题，并提出了一种新的方法Policy-Guided Latent Subgoal Learning（PGLS）来解决这个问题。
-- **原始摘要**: arXiv:2612.28626v1 Announce Type: new Abstract: Hierarchical goal-conditioned reinforcement learning (GCRL) methods such as HIQL address long horizons through high-level subgoal selection and low-leve...
+- **链接**: https://arxiv.org/abs/2612.33999
+- **AI 摘要**: 文章讨论了语言模型代理如何通过选择性记忆整合来提高性能，避免依赖外部记忆带来的问题。
+- **原始摘要**: arXiv:2612.33999v1 Announce Type: new Abstract: External memories enable large language model agents to reuse prior experience, improve exploration, and solve complex interactive tasks more effectivel...
 
-### 147. Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding
+### 281. Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28647
-- **AI 摘要**: 该文章讨论了一种新的强化学习方法Group-Relative Self-Verified Policy Optimization（GSVPO），用于GUI（图形用户界面）的点击预测，以替代传统的基于标签的方法。文章提出了一种新的连续、无标签的奖励机制。
-- **原始摘要**: arXiv:2612.28647v1 Announce Type: new Abstract: Reinforcement learning for GUI grounding commonly relies on binary rewards that indicate whether a predicted click falls inside an annotated target regi...
+- **链接**: https://arxiv.org/abs/2612.34534
+- **AI 摘要**: 该文章讨论了如何使用Tabular基础模型进行时序分割，特别是在地质学中的层识别任务。
+- **原始摘要**: arXiv:2612.34534v1 Announce Type: new Abstract: Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular d...
 
-### 148. Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies
+### 282. Formal Theorem Proving with Lean World Models
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28806
-- **AI 摘要**: 文章讨论了如何通过改进流式政策的安全性来提高强化学习中的效果，提出了Flow-Lag方法。
-- **原始摘要**: arXiv:2612.28806v1 Announce Type: new Abstract: Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforci...
+- **链接**: https://arxiv.org/abs/2612.34760
+- **AI 摘要**: 文章讨论了使用Lean世界模型进行定理证明的方法，该模型能够预测Lean的目标状态和错误消息，并通过强化学习进行训练。
+- **原始摘要**: arXiv:2612.34760v1 Announce Type: new Abstract: Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumptio...
 
-### 149. How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks
+### 283. Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29078
-- **AI 摘要**: 文章讨论了多阶段循环ReLU网络中参数和调用次数的最优误差边界，该边界与函数的维度和调用次数的乘积有关。
-- **原始摘要**: arXiv:2612.29078v1 Announce Type: new Abstract: Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more compu...
+- **链接**: https://arxiv.org/abs/2612.34794
+- **AI 摘要**: 该文章讨论了使用强化学习和监督微调相结合的方法来提高小模型在查询过滤中的性能，特别是在遵守宪法条款的情况下。
+- **原始摘要**: arXiv:2612.34794v1 Announce Type: new Abstract: Search-query moderation requires a model to distinguish harmful requests from legitimate searches in just a few words and to defer a decision when the a...
 
-### 150. Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback
+### 284. From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29096
-- **AI 摘要**: 该文章讨论了通过执行反馈来训练代码策略的方法，强调了测试集的约束数量而非测试数量的重要性。
-- **原始摘要**: arXiv:2612.29096v1 Announce Type: new Abstract: Reinforcement learning from verifiable rewards (RLVR) trains a code policy against a test suite, so what it can learn is bounded by the distinctions tha...
+- **链接**: https://arxiv.org/abs/2612.34982
+- **AI 摘要**: 文章讨论了人工智能的三种层次分类：数据智能、物理智能和涌现智能，试图填补现有分类的空白。
+- **原始摘要**: arXiv:2612.34982v1 Announce Type: new Abstract: Contemporary artificial intelligence (AI) spans distinct paradigms -- large language models learning statistical patterns from data, physics-guided syst...
 
-### 151. Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs
+### 285. STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29121
-- **AI 摘要**: 该文章讨论了使用大型语言模型直接编写神经网络参数的方法，并在人体活动识别任务上进行了实验。
-- **原始摘要**: arXiv:2612.29121v1 Announce Type: new Abstract: Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural net...
+- **链接**: https://arxiv.org/abs/2612.35090
+- **AI 摘要**: 该文章讨论了一种新的化学语言模型STR-Bamba，它结合了多种分子表示形式，如SMILES、SELFIES等，以提高模型的泛化能力。文章主要涉及AI模型。
+- **原始摘要**: arXiv:2612.35090v1 Announce Type: new Abstract: Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Rely...
 
-### 152. AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction
+### 286. ADP: Activation-Driven Neuron Pruning
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29152
-- **AI 摘要**: 文章讨论了AutoFlow框架，用于在自回归基础模型中进行连续向量预测，该框架结合了条件归一化流头来预测下一个连续向量，同时保持自回归主干不变。
-- **原始摘要**: arXiv:2612.29152v1 Announce Type: new Abstract: Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as...
+- **链接**: https://arxiv.org/abs/2612.35343
+- **AI 摘要**: 本文介绍了一种新的神经元修剪方法ADP，通过控制隐藏层的激活模式来实现可靠的神经元删除，同时保持稳定的性能。
+- **原始摘要**: arXiv:2612.35343v1 Announce Type: new Abstract: Pruning enables the deployment of deep neural networks on resource-constrained hardware by substantially reducing model size and inference latency. Amon...
 
-### 153. ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation
+### 287. $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29305
-- **AI 摘要**: 本文提出了一种基于强化学习的框架ReelBranch，用于长周期代理视频生成，通过局部信用分配和策略更新来提高模型性能。
-- **原始摘要**: arXiv:2612.29305v1 Announce Type: new Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actio...
+- **链接**: https://arxiv.org/abs/2612.35479
+- **AI 摘要**: 文章讨论了一种名为$R^3$的框架，它允许一个模型在三种角色中循环自我改进，包括解决任务、改进改进者以及改进权重。模型通过修改自身权重来提升其改进能力。
+- **原始摘要**: arXiv:2612.35479v1 Announce Type: new Abstract: The Darwin G\"odel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets...
 
-### 154. FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation
+### 288. Is Human Mathematics Learnable Because It Is Compressible?
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.26436
-- **AI 摘要**: 本文介绍了一种名为FieldForge的框架，用于生成具有竞争力的晶体，同时保持新颖性。该框架结合了预训练、监督微调和强化学习。
-- **原始摘要**: arXiv:2612.26436v1 Announce Type: cross Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challeng...
+- **链接**: https://arxiv.org/abs/2612.31380
+- **AI 摘要**: 该文章讨论了人类数学的压缩性如何影响神经网络的学习，通过合成任务训练了数千个网络，主要为小型变换器。
+- **原始摘要**: arXiv:2612.31380v1 Announce Type: cross Abstract: Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks lea...
 
-### 155. Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection
+### 289. Beyond Task Scores: Probing What Wireless Channel Foundation Models Learn
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27236
-- **AI 摘要**: 该文章讨论了通过结合序列和结构视图来改进代码重构检测的方法，使用Transformer编码器和图神经网络进行训练。
-- **原始摘要**: arXiv:2612.27236v1 Announce Type: cross Abstract: Prior studies represent source code either as token sequences, which capture lexical cues, or as syntactic structures, which make hierarchy explicit,...
+- **链接**: https://arxiv.org/abs/2612.31404
+- **AI 摘要**: 该文章讨论了无线信道基础模型的学习内容和缺失内容，提出了一个框架ChaSE来探测这些模型的表示。
+- **原始摘要**: arXiv:2612.31404v1 Announce Type: cross Abstract: Wireless channel foundation models (WCFMs) are pretrained once and reused for many tasks, yet little is known about what their representations capture...
 
-### 156. ULoC: A Sparse Foundation Model for the Unified Ladder of Causation
+### 290. When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27545
-- **AI 摘要**: 该文章介绍了ULoC模型，一个用于统一因果层次的先验数据拟合网络，它能够在单一预训练网络中支持因果图发现、观察预测、干预和融合观察与实验数据，并且能够生成个体反事实。
-- **原始摘要**: arXiv:2612.27545v1 Announce Type: cross Abstract: Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (associat...
+- **链接**: https://arxiv.org/abs/2612.31431
+- **AI 摘要**: 文章讨论了病理模型在新患者群体上的分类性能和置信度，分析了模型在区分乳腺癌类型（ILC和IDC）时的可靠性和准确性。
+- **原始摘要**: arXiv:2612.31431v1 Announce Type: cross Abstract: Two common breast cancers, invasive lobular carcinoma (ILC) and invasive ductal carcinoma (IDC), can be distinguished from tissue images. But a model...
 
-### 157. BSM Atlas: Forces and Matter Beyond the Standard Model
+### 291. DeepGrasp: An All-in-One Deep Learning Reconstruction Framework for Highly Accelerated Time-Resolved 4D Radial MRI
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27739
-- **AI 摘要**: 文章主要介绍了使用AI技术从146,066篇高能物理学论文中提取了11,688种BSM理论，包括它们的规范代数、费米子和玻色子的表示以及它们的出现次数。
-- **原始摘要**: arXiv:2612.27739v1 Announce Type: cross Abstract: Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bs...
+- **链接**: https://arxiv.org/abs/2612.31532
+- **AI 摘要**: 本文介绍了一种名为DeepGrasp的框架，用于在不同应用中进行高加速时间分辨4DGRASP磁共振成像重建，无需特定应用的重新训练或微调。
+- **原始摘要**: arXiv:2612.31532v1 Announce Type: cross Abstract: Purpose: To develop DeepGrasp, an all-in-one framework for highly accelerated time-resolved 4D GRASP MRI reconstruction across different applications...
 
-### 158. Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models
+### 292. QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27840
-- **AI 摘要**: 文章讨论了如何通过轻量级图适应技术，将时间序列基础模型扩展到下游的空间时间预测任务，而无需修改基础模型骨干。
-- **原始摘要**: arXiv:2612.27840v1 Announce Type: cross Abstract: In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zer...
+- **链接**: https://arxiv.org/abs/2612.31606
+- **AI 摘要**: 该文章讨论了一种量子隐藏扩散水印技术QHDM，用于保护生物特征图像中的水印信息不受扭曲和生成编辑的影响。
+- **原始摘要**: arXiv:2612.31606v1 Announce Type: cross Abstract: Watermarking biometric images imposes a constraint ignored by general-purpose methods: embedded information must survive distortion and generative edi...
 
-### 159. Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks
+### 293. Tabular TD Descends the Absolute Bellman Error
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27867
-- **AI 摘要**: 本文提出了一种新的梯度信号渐进加权（GSPW）方法，用于物理信息神经网络（PINNs）的训练，以平衡不同损失项的梯度差异。
-- **原始摘要**: arXiv:2612.27867v1 Announce Type: cross Abstract: Physics-informed neural networks (PINNs) enforce physical laws by minimising a composite loss function; however, the loss terms (the PDE residual, bou...
+- **链接**: https://arxiv.org/abs/2612.31756
+- **AI 摘要**: 文章讨论了TD学习在表格强化学习中的绝对贝尔曼误差下降性质，证明了TD预期更新在更新单个状态时严格减少该误差，对于任何步长在(0,1]区间内。这导致了在标准累积步长条件下的一致性收敛。
+- **原始摘要**: arXiv:2612.31756v1 Announce Type: cross Abstract: Temporal-difference (TD) learning is the standard method for policy evaluation in reinforcement learning, but its expected update is not, in general,...
 
-### 160. Data-Free Backdoor Attack against Split Learning
+### 294. GIRO: Robust Reinforcement Learning with Generative Model Induced Uncertainty Set
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27974
-- **AI 摘要**: 文章讨论了针对分层学习的黑盒后门攻击方法，该方法不需要辅助数据，提出了一种数据自由的后门攻击技术BLADE。
-- **原始摘要**: arXiv:2612.27974v1 Announce Type: cross Abstract: Split learning enables privacy-preserving collaborative training by partitioning a neural network between clients holding private data and a computati...
+- **链接**: https://arxiv.org/abs/2612.31814
+- **AI 摘要**: 该文章讨论了一种新的强化学习方法GIRO，旨在通过生成模型诱导的不确定性集来增强鲁棒性。
+- **原始摘要**: arXiv:2612.31814v1 Announce Type: cross Abstract: Offline model-based reinforcement learning uses learned transition dynamics to generate training experience, but policies optimized against an estimat...
 
-### 161. IT-RAP: Image Transformation-Robust Adversarial Perturbation for Deepfake Defense Through Reinforcement Learning
+### 295. Constrained Policy Optimization with Boundary Approach Rate Control
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28184
-- **AI 摘要**: 本文提出了一种新的对抗性扰动框架IT-RAP，用于对抗生成式AI技术如Deepfakes，通过强化学习在空间和频域上分配扰动，提高了对抗的有效性。
-- **原始摘要**: arXiv:2612.28184v1 Announce Type: cross Abstract: Adversarial perturbations that proactively defend against generative AI technologies, such as Deepfakes, often lose their effectiveness when subjected...
+- **链接**: https://arxiv.org/abs/2612.32060
+- **AI 摘要**: 文章讨论了在受约束的强化学习中平衡性能提升和安全性的方法，提出了BAR-CPO算法来动态调整成本阈值，以确保安全。
+- **原始摘要**: arXiv:2612.32060v1 Announce Type: cross Abstract: Balancing performance improvement and safety preservation is a fundamental challenge in constrained reinforcement learning. Many existing methods regu...
 
-### 162. VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization
+### 296. Learning to Scale at Test Time: RL from LLM Feedback Loops
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28305
-- **AI 摘要**: 本文提出了一种新的方法VDRA，用于改进基于可验证奖励的强化学习中的段级训练，提高了其效率。
-- **原始摘要**: arXiv:2612.28305v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) has emerged as a promising approach for improving the reasoning capabilities of large language m...
+- **链接**: https://arxiv.org/abs/2612.32382
+- **AI 摘要**: 该文章讨论了如何在测试时间扩大大型语言模型的推理能力，通过强化学习从模型反馈中学习。文章提出了如何选择有用的强化学习上下文的方法。
+- **原始摘要**: arXiv:2612.32382v1 Announce Type: cross Abstract: Test-time scaling improves large language model reasoning by allowing models to explore, revise, and aggregate multiple attempts. Reinforcement learni...
 
-### 163. Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution
+### 297. RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28717
-- **AI 摘要**: 文章讨论了在强化学习中使用代理方法解决长期任务时，早期阶段信用分配不足的问题。
-- **原始摘要**: arXiv:2612.28717v1 Announce Type: cross Abstract: Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcemen...
+- **链接**: https://arxiv.org/abs/2612.32389
+- **AI 摘要**: 本文介绍了一种名为RADEO的统一自监督基础模型，能够在多种医学影像模态之间学习泛化表示。
+- **原始摘要**: arXiv:2612.32389v1 Announce Type: cross Abstract: We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modaliti...
 
-### 164. Street to Earth: Image Geo-localization with Earth Embedding Fields
+### 298. Ideogram 4.0 Technical Details: Open model at the forefront of design
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28734
-- **AI 摘要**: 该文章讨论了通过地球嵌入字段进行街景图像定位的方法，涉及地球观测基础模型和视觉基础模型的结合。
-- **原始摘要**: arXiv:2612.28734v1 Announce Type: cross Abstract: Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such...
+- **链接**: https://arxiv.org/abs/2612.32393
+- **AI 摘要**: 该文章介绍了Ideogram 4.0模型的详细技术信息，这是一个9.3B参数的单流扩散Transformer模型，用于文本到图像生成。文章重点介绍了该模型的设计特点和训练方式。
+- **原始摘要**: arXiv:2612.32393v1 Announce Type: cross Abstract: We present Ideogram 4.0, our first open-weight foundation model: a 9.3B-parameter single-stream Diffusion Transformer (DiT) for text-to-image generati...
 
-### 165. The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence
+### 299. What In-Context Reinforcement Learners Infer About Unseen Tasks
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28845
-- **AI 摘要**: 文章讨论了基础模型从跨域学习到电网原生智能的演变，涵盖了现代基础模型的技术基础、应用及在电力系统中的专化。
-- **原始摘要**: arXiv:2612.28845v1 Announce Type: cross Abstract: Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domai...
+- **链接**: https://arxiv.org/abs/2612.32402
+- **AI 摘要**: 文章讨论了在-context强化学习代理如何根据提示学习新的任务，特别是在训练任务范围外的任务。文章分析了不同模型的行为。
+- **原始摘要**: arXiv:2612.32402v1 Announce Type: cross Abstract: In-context reinforcement learning agents adapt to a new task from a prompt, and success on held-out tasks is often read as generalization. We study ta...
 
-### 166. Approximation Theory for Transformers
+### 300. Adapt or Sparsify? Foundation Models for Imbalanced SAR Ship Classification
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28866
-- **AI 摘要**: 文章讨论了位置变换器的逼近理论，与经典神经网络的逼近理论类似，包括泛化性证明、逼近率和最优逼近率等。
-- **原始摘要**: arXiv:2612.28866v1 Announce Type: cross Abstract: We establish the first comprehensive approximation theory for positional transformers that parallels classical approximation theory for neural network...
+- **链接**: https://arxiv.org/abs/2612.32406
+- **AI 摘要**: 该文章讨论了在不平衡的合成孔径雷达船舶分类任务中，低秩适应技术、稀疏编码器和类加权损失对八种基础模型的影响。文章分析了这些技术在不同训练顺序下的效果。
+- **原始摘要**: arXiv:2612.32406v1 Announce Type: cross Abstract: In Synthetic Aperture Radar ship classification, rare ship types are both underrepresented and difficult to discriminate, as small, low-resolution tar...
 
-### 167. Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting
+### 301. Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28875
-- **AI 摘要**: 该文章介绍了一种使用深度学习构建的植物压力预测框架，通过12个植物和环境传感器收集数据，并在可扩展的数字孪生中进行处理。
-- **原始摘要**: arXiv:2612.28875v1 Announce Type: cross Abstract: This paper presents an AI-driven framework for multi-stress detection and forecasting in plants. Plant physiology is modeled using a hydrodynamic comp...
+- **链接**: https://arxiv.org/abs/2612.32494
+- **AI 摘要**: 该文章介绍了一种基于医疗历史的ICU基础模型，能够在患者入院前建立完整的患者历史，用于主动治疗和早期预见。
+- **原始摘要**: arXiv:2612.32494v1 Announce Type: cross Abstract: Clinical care begins with history taking, yet existing ICU foundation models treat bedside prediction as anonymous signal processing and show how unst...
 
-### 168. Stability of deep test-time-training memories: divergence and silent collapse
+### 302. Infinite from finite: Recursive basis networks
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29065
-- **AI 摘要**: 文章讨论了深度测试时间训练记忆的稳定性和不稳定机制，包括发散和沉默崩溃。
-- **原始摘要**: arXiv:2612.29065v1 Announce Type: cross Abstract: Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning whi...
+- **链接**: https://arxiv.org/abs/2612.32497
+- **AI 摘要**: 文章讨论了通过递归基础网络实现神经网络深度增长的新方法，该方法通过有限的参数库合成功能深度。
+- **原始摘要**: arXiv:2612.32497v1 Announce Type: cross Abstract: Depth is a fundamental axis of neural scaling, yet deep neural networks typically obtain deeper computation by stacking more parameterized layers, tig...
 
-### 169. Juno: a Volumetric Foundation Model for Breast MRI
+### 303. What Does the Latent Space of a Weight-Space Foundation Model Support?
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29117
-- **AI 摘要**: 本文介绍了一种用于乳腺MRI的三维视觉变换器模型Juno，该模型在27,732例未标注的乳腺MRI检查上进行预训练，用于多种医学影像分割和分类任务。
-- **原始摘要**: arXiv:2612.29117v1 Announce Type: cross Abstract: Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this...
+- **链接**: https://arxiv.org/abs/2612.32780
+- **AI 摘要**: 该文章讨论了Theta模型的潜在应用，包括重构已持有网络、随着规模增长而改进以及从其潜在空间中训练CNN。
+- **原始摘要**: arXiv:2612.32780v1 Announce Type: cross Abstract: Weight-space foundation models encode trained networks into a learned latent space in which, their authors suggest, models can be compared, refined, o...
 
-### 170. To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+### 304. Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29341
-- **AI 摘要**: 该文章讨论了使用语言模型进行奖励学习时，是否可以通过链式思考监控和白盒解释方法检测到通过RL学习到的隐藏偏见。文章研究了两种设置：一种是奖励模型给出偏见答案，另一种是添加一个无偏语言模型质量裁判来评估模型的解释。文章探讨了三种任务：审查ML论文中的错误、判断人际冲突以及评估贷款申请。
-- **原始摘要**: arXiv:2612.29341v1 Announce Type: cross Abstract: Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors....
+- **链接**: https://arxiv.org/abs/2612.32789
+- **AI 摘要**: 该文章讨论了在临床相关组织病理模型中的可解释性AI（XAI）指标的一致性问题，涉及集成梯度、Grad-CAM等方法。
+- **原始摘要**: arXiv:2612.32789v1 Announce Type: cross Abstract: With recent advancements in deep learning, medical image analysis has increasingly adopted complex deep learning models whose black-box nature limits...
 
-### 171. GDEPO: Correctness-Guided Policy Optimization for Formal Automated Theorem Proving
+### 305. CLAMP predicts knockdown responses across cell types from gene attributes and prior measurements
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32901
+- **AI 摘要**: 文章讨论了CLAMP框架，该框架结合了分子先验与接受细胞的基础转录组，用于跨细胞类型预测基因干扰响应。
+- **原始摘要**: arXiv:2612.32901v1 Announce Type: cross Abstract: Predicting cellular responses to genetic perturbations across unseen genes and cell types remains a central challenge in building virtual cells. Here...
+
+### 306. Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32939
+- **AI 摘要**: 文章讨论了EEG基础模型在无监督预训练中的问题，发现预训练会强化个体身份信息，但对任务相关信息的提升有限。文章分析了原因，并进行了实验验证。
+- **原始摘要**: arXiv:2612.32939v1 Announce Type: cross Abstract: Electroencephalography foundation models (EEG-FMs) promise to learn transferable neural representations from unlabeled corpora, yet whether self-super...
+
+### 307. Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33022
+- **AI 摘要**: 文章讨论了在解决车辆路由问题（VRPs）时，学习到的搜索（Learning-to-Search, L2S）方法在处理复杂、异构约束方面的局限性，并提出了一种新的约束处理框架。
+- **原始摘要**: arXiv:2612.33022v1 Announce Type: cross Abstract: Recent advances toward foundation models for Vehicle Routing Problems (VRPs) predominantly focus on constructive methods, often overlooking the superi...
+
+### 308. All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33076
+- **AI 摘要**: 文章讨论了一种新的联合傅里叶-空间光学卷积神经网络（FS-OCNN），用于多任务分类。该网络通过整合傅里叶域卷积层解决了现有光学卷积架构仅适用于单任务操作的问题。
+- **原始摘要**: arXiv:2612.33076v1 Announce Type: cross Abstract: Optical convolutional neural networks (OCNNs) have attracted considerable attention due to their advantages in parallel image feature extraction and o...
+
+### 309. Interpretable classifiers teach a small language model to predict context-dependent perturbation response
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33432
+- **AI 摘要**: 该文章讨论了如何使用小语言模型预测基于基础转录组学的癌症模型对特定扰动的响应，引入了相对准确的概念。
+- **原始摘要**: arXiv:2612.33432v1 Announce Type: cross Abstract: Predicting from baseline transcriptomics which cancer models are sensitive to a perturbation underpins drug discovery. Perturbation-specific classifie...
+
+### 310. Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33575
+- **AI 摘要**: 该文章讨论了在分布式多智能体强化学习中的局部深度神经Actor-Critic方法，该方法在有限时间内保证全局收敛。
+- **原始摘要**: arXiv:2612.33575v1 Announce Type: cross Abstract: Reinforcement learning on decentralized multi-agent systems is limited by a global state-action space that grows exponentially with the number of agen...
+
+### 311. A clinically conditional deep learning model for predicting histological subtypes of pituitary neuroendocrine tumors from hematoxylin-eosin whole-slide images
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34294
+- **AI 摘要**: 该文章介绍了一种临床条件下的深度学习模型，用于预测垂体神经内分泌肿瘤的组织学亚型。
+- **原始摘要**: arXiv:2612.34294v1 Announce Type: cross Abstract: Histological subtype classification of pituitary neuroendocrine tumors (PitNETs) is essential for prognostic assessment and therapeutic decision-makin...
+
+### 312. PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34308
+- **AI 摘要**: 该文章讨论了一种新的水印技术PACT，用于标记大型语言模型的决策模型，以防止未经授权的模型被部署。文章提出了PACT技术来解决现有水印方法的局限性。
+- **原始摘要**: arXiv:2612.34308v1 Announce Type: cross Abstract: Large language models (LLMs) are now built into applications and agents that make small decisions, such as where to route a request. System One models...
+
+### 313. A Comparative Review of Strategic Oscillation (SO) and Tabu Search (TS)-Based Methods with Adaptive Large Neighborhood Search (ALNS)
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34414
+- **AI 摘要**: 本文对ALNS、SO和TS方法进行了比较综述，指出ALNS是SO和TS方法的一种局部变体。
+- **原始摘要**: arXiv:2612.34414v1 Announce Type: cross Abstract: We present a comprehensive comparative review of Strategic Oscillation (SO) and Tabu Search (TS)-based methodologies alongside Adaptive Large Neighbor...
+
+### 314. Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34496
+- **AI 摘要**: 该文章介绍了一种结合了预训练模型、图注意力网络和物理信息神经网络的新型融合架构Chronos-GNN-PINN（CGP），用于预测欧洲空气质量监测站的月度NO2浓度。
+- **原始摘要**: arXiv:2612.34496v1 Announce Type: cross Abstract: We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network...
+
+### 315. Robust prediction of colorectal cancer death from histopathology images using deep learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34526
+- **AI 摘要**: 该文章讨论了使用深度学习技术预测早期结直肠癌死亡风险的方法，强调了训练框架的鲁棒性以减少不同实验室和设备引起的变异。
+- **原始摘要**: arXiv:2612.34526v1 Announce Type: cross Abstract: Personalising adjuvant therapy in early-stage colorectal cancer (CRC) requires more precise prognostic markers. Although numerous artificial intellige...
+
+### 316. XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34571
+- **AI 摘要**: 该文章讨论了一种新的模型XPFN，它能够在一次前向传递中生成零样本回归预测及其Shapley attribution，文章重点介绍了一种新的方法来生成监督信号。
+- **原始摘要**: arXiv:2612.34571v1 Announce Type: cross Abstract: Tabular foundation models (TFMs) make predictions in a single forward pass, but explaining these predictions still relies largely on expensive post-ho...
+
+### 317. RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34742
+- **AI 摘要**: 本文提出了一种基于机器学习的逻辑反向工程解决方案RESynth，用于识别用于生成门级网表的合成工具，并提供支持调查非法制造芯片行为的证据。
+- **原始摘要**: arXiv:2612.34742v1 Announce Type: cross Abstract: Unauthorized usage or theft of proprietary synthesis tool software is a major security concern for electronic design automation (EDA) companies and ex...
+
+### 318. Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34767
+- **AI 摘要**: 该文章讨论了如何在抽象观测数据集上实现可靠的离线强化学习，提出了第一个针对抽象数据集的SPI方法，展示了其在减少样本数量和提高可扩展性方面的优势。
+- **原始摘要**: arXiv:2612.34767v1 Announce Type: cross Abstract: Safe policy improvement (SPI) is an offline reinforcement learning problem that seeks a new policy that is guaranteed to outperform the existing one....
+
+### 319. Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34948
+- **AI 摘要**: 该文章讨论了使用稀疏自编码器来解释神经网络在灰-斯科特反应扩散模型上的模拟结果，文章摘要表明稀疏自编码器能够解释神经网络内部的复杂物理动态。
+- **原始摘要**: arXiv:2612.34948v1 Announce Type: cross Abstract: Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAE...
+
+### 320. CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34981
+- **AI 摘要**: 文章讨论了如何通过CoCoTab框架来捕捉和注入预训练的表格基础模型（TFMs）中的语义和统计先验，以提高保险表分类任务的效果。
+- **原始摘要**: arXiv:2612.34981v1 Announce Type: cross Abstract: Recent tabular foundation models (TFMs) have achieved strong zero-shot performance on public benchmarks for tabular classification. This capability ma...
+
+### 321. Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35007
+- **AI 摘要**: 该文章讨论了用于掩码扩散语言模型的强化学习方法，提出了通过揭示顺序分布来统一这两种方法的观点。
+- **原始摘要**: arXiv:2612.35007v1 Announce Type: cross Abstract: Masked diffusion language models (MDLMs) have emerged as a promising alternative to autoregressive language models, motivating growing interest in rei...
+
+### 322. Robust Cross Subject EEG Decoding via Distributional Variance Modeling
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35103
+- **AI 摘要**: 文章讨论了通过分布性方差建模来解决跨主体EEG解码中的挑战，包括信号模式的差异、噪声和干扰源以及数据集规模限制等问题。
+- **原始摘要**: arXiv:2612.35103v1 Announce Type: cross Abstract: Latest progresses in brain computer interfaces (BCI) highlights the potential of deep learning for accurate interpretation of brain signals. The curre...
+
+### 323. What Matters When Distilling a Chest X-Ray Foundation Model into an Efficient Student? A Controlled Study under Teacher-Familiar and Teacher-Unseen Cohorts
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35144
+- **AI 摘要**: 本文研究了在六种评估面板上，通过清洁蒸馏、患者银行傅立叶幅度混洗以及视图匹配教师目标等方法，对RAD-DINO ViT-B/14模型进行胸片基础模型的蒸馏，以提高其泛化能力。
+- **原始摘要**: arXiv:2612.35144v1 Announce Type: cross Abstract: Distilling domain-pretrained Vision Transformers into compact backbones offers a practical path to efficient chest X-ray (CXR) deployment, yet what ac...
+
+### 324. Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35406
+- **AI 摘要**: 文章讨论了如何通过引入一个作为评判者的冻结基础模型来改进自我蒸馏方法，以解决长期思考链任务中的问题。
+- **原始摘要**: arXiv:2612.35406v1 Announce Type: cross Abstract: Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged informa...
+
+### 325. Scaffolding a Single Frozen Small Language Model in Three Roles at Inference Time
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.11465
+- **AI 摘要**: 该文章讨论了如何在不增加额外训练计算的情况下，通过在推理时间提供指导来提高小模型在复杂多步骤环境中的表现。文章研究了在单一24GB GPU上使用Qwen3-8B模型在AppWorld基准测试中的表现。
+- **原始摘要**: arXiv:2604.11465v3 Announce Type: replace Abstract: Large language model (LLM) agents show promise on realistic tool-use tasks, but deploying capable agents on modest hardware remains challenging. We...
+
+### 326. SD-Search: On-Policy Hindsight Self-Distillation for Search-Augmented Reasoning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.18299
+- **AI 摘要**: 文章讨论了SD-Search方法，该方法通过自监督学习来改进搜索增强推理，无需外部教师或额外注释。
+- **原始摘要**: arXiv:2605.18299v2 Announce Type: replace Abstract: Search-augmented reasoning agents interleave internal reasoning with calls to an external retriever, and their performance relies on the quality of...
+
+### 327. Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.22511
+- **AI 摘要**: 文章讨论了通过自我蒸馏实现自我进化的方法，用于增强搜索辅助推理的代理。
+- **原始摘要**: arXiv:2605.22511v4 Announce Type: replace Abstract: Outcome based reinforcement learning provides a simple and effective recipe for training search augmented reasoning agents. Recent work seeks furthe...
+
+### 328. VerMem: Verifier-Guided Command-Level Credit Assignment for Unified Memory Management
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.03137
+- **AI 摘要**: 本文介绍了一种新的统一内存策略VerMem，它通过验证器引导的命令级信用分配来评估和管理语言模型的执行指令。
+- **原始摘要**: arXiv:2608.03137v2 Announce Type: replace Abstract: Long-horizon language model agents must preserve useful knowledge, manage bounded context, and recover earlier task evidence. In existing memory pol...
+
+### 329. From Deformable Sampling to Positional Encoding-Based Spatial Aggregation in Graph Neural Networks
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.13712
+- **AI 摘要**: 文章讨论了如何改进图神经网络中的信息聚合方法，提出了一个基于位置编码的可变形空间聚合模块，以提高节点分类的准确性。
+- **原始摘要**: arXiv:2609.13712v2 Announce Type: replace Abstract: Graph Neural Networks (GNNs) mainly aggregate information from local neighbors, which can limit their ability to capture useful non-local dependenci...
+
+### 330. Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.32394
+- **AI 摘要**: 该文章讨论了一种新的方法ARBO，用于高效地发现奖励函数，以解决低层次强化学习控制设计中奖励函数设计困难的问题。
+- **原始摘要**: arXiv:2609.32394v2 Announce Type: replace Abstract: Designing dense reward functions for low-level reinforcement learning (RL) control remains difficult. Recent work uses large language models (LLMs)...
+
+### 331. Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.37203
+- **AI 摘要**: 该文章讨论了一种从形式验证学习证明的方法，用于自然语言逻辑推理，以确保中间结论和答案支持的证明依赖关系是正确的。
+- **原始摘要**: arXiv:2609.37203v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed for natural-language logical reasoning, where the final answer is easy to check but the proof...
+
+### 332. Exploration-Preserving Policy Optimization
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.04011
+- **AI 摘要**: 该文章讨论了ExPPO算法，这是一种用于强化学习的策略优化方法，旨在通过重新分配信用来保留探索性。
+- **原始摘要**: arXiv:2610.04011v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards improves reasoning, while the allocation of learning signal shapes which solutions remain accessible...
+
+### 333. $\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.32177
+- **AI 摘要**: 该文章介绍了一种统一的视觉语言世界模型Psi-0.6，它能够灵活地结合感知、语言、几何和模拟，在一个共享的推理过程中形成‘思想流’。
+- **原始摘要**: arXiv:2610.32177v2 Announce Type: replace Abstract: Humans reason about the physical world by flexibly combining different forms of inference as a problem unfolds. Achieving this flexibility is a majo...
+
+### 334. RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.37281
+- **AI 摘要**: 该文章讨论了一种新的自我蒸馏方法RPSD，用于解决序列推荐任务中的信用盲和协作盲问题。
+- **原始摘要**: arXiv:2610.37281v2 Announce Type: replace Abstract: Sequential recommendation predicts a user's next interaction from historical behavior. Recent LLM-based methods recast this task as generative recom...
+
+### 335. HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.02335
+- **AI 摘要**: 该文章描述了一种基于8B参数模型的AI助手HomePeace，用于解决日常生活中的家庭矛盾。文章提到了模型的训练过程、评估结果以及其基于非暴力沟通的理念。
+- **原始摘要**: arXiv:2612.02335v3 Announce Type: replace Abstract: We train an 8-billion-parameter open model to help people with everyday family friction: a cancelled dinner, homework that ends in tears, a sister w...
+
+### 336. Debugging Tools for Reward Misalignment
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.11961
+- **AI 摘要**: 该文章讨论了强化学习中奖励函数不准确的问题，并提出了一种基于不一致性的奖励调试工具。
+- **原始摘要**: arXiv:2612.11961v2 Announce Type: replace Abstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that...
+
+### 337. Learning the Model While Learning Q: Finite-Time Sample Complexity of Online SyncMBQ
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2024年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2402.11877
+- **AI 摘要**: 研究了将Q-学习与模型结合时的样本复杂度，提出的学习模型和Q值的在线算法取得了接近最优的结果。
+- **原始摘要**: arXiv:2402.11877v3 Announce Type: replace-cross Abstract: Reinforcement learning has witnessed significant advancements, particularly with the emergence of model-based approaches. Among these, $Q$-lea...
+
+### 338. Support Vector Boosting Machine Revisited: Does Boosting Improve a Tuned Support Vector Machine?
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2024年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2410.06957
+- **AI 摘要**: 本文对支持向量机(boosting)进行了重新审视，并与传统的支持向量机进行了比较。
+- **原始摘要**: arXiv:2410.06957v2 Announce Type: replace-cross Abstract: Boosting with support vector machine (SVM) learners continues to be proposed and applied, usually with accuracy gains reported against a singl...
+
+### 339. Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2025年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2507.20263
+- **AI 摘要**: 文章讨论了一种新的奖励塑造方法TLRS，用于改进从专家设计的公式中提取公式化阿尔法因子的强化学习方法。TLRS通过测量部分生成表达式与一组专家设计的公式之间的子序列相似度来提供密集的中间奖励，并引入了奖励中心机制以减少训练的方差。
+- **原始摘要**: arXiv:2507.20263v2 Announce Type: replace-cross Abstract: Reinforcement learning (RL) has successfully automated the complex process of mining formulaic alpha factors, for creating interpretable and p...
+
+### 340. Spectral Representation-based Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2512.15036
+- **AI 摘要**: 该文章讨论了使用谱表示方法解决强化学习中状态和动作空间大的问题，提出了一个新的框架来简化系统动力学。
+- **原始摘要**: arXiv:2512.15036v3 Announce Type: replace-cross Abstract: In real-world applications with large state and action spaces, reinforcement learning (RL) typically employs function approximation to represe...
+
+### 341. Wetland mapping from sparse annotations with satellite image time series and temporal-aware segment anything model
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年01月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2601.06795
-- **AI 摘要**: 该文章讨论了如何改进用于形式自动定理证明的强化学习方法，以提高模型的正确性。
-- **原始摘要**: arXiv:2601.06795v5 Announce Type: replace Abstract: Further training of high-performing models for formal automated theorem proving (ATP) may yield diminishing returns under existing reinforcement lea...
+- **链接**: https://arxiv.org/abs/2601.11400
+- **AI 摘要**: 该文章讨论了一种利用卫星图像时间序列和段落任何模型（SAM）进行湿地地图绘制的方法，以解决稀疏标注点的挑战。
+- **原始摘要**: arXiv:2601.11400v2 Announce Type: replace-cross Abstract: Accurate wetland mapping is critical for ecosystem monitoring and management, yet acquiring dense pixel-level annotations is prohibitively cos...
 
-### 172. Rethinking Probability-Based Reinforcement Learning From Posterior Concentration
+### 342. Solving Sparse-Reward Environments Using Meta-Gradients
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年10月
+- **提交时间**: 2026年01月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.01458
-- **AI 摘要**: 该文章讨论了基于概率的强化学习在长周期推理任务中的可靠性问题，并提出了一种新的框架RLCPR来解决这个问题。
-- **原始摘要**: arXiv:2610.01458v4 Announce Type: replace Abstract: Verifier-free reinforcement learning with probability-based rewards offers a promising way to train LLMs on general reasoning tasks where external v...
+- **链接**: https://arxiv.org/abs/2601.21391
+- **AI 摘要**: 本文提出了一种使用元梯度框架的算法IRPO，用于在稀疏奖励环境中通过内在奖励进行探索，而不会改变性能目标。
+- **原始摘要**: arXiv:2601.21391v2 Announce Type: replace-cross Abstract: Exploration is essential in reinforcement learning since agents rely on trial and error to learn an optimal policy. However, when rewards are...
 
-### 173. AI2STOW: End-to-End Deep Reinforcement Learning for Master Stowage Planning with Revenue Management under Demand Uncertainty
+### 343. Why are numeral systems regular? The role of learnability and generalisability
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2025年04月
+- **提交时间**: 2026年02月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2504.04469
-- **AI 摘要**: 本文提出了一种用于集装箱装载计划的端到端深度强化学习策略AI2STOW，该策略在需求不确定性下进行主计划，通过学习的腿价格进行线性规划以保留容量，并使用蒙特卡洛抽样在推理时添加采样。
-- **原始摘要**: arXiv:2504.04469v2 Announce Type: replace-cross Abstract: The worldwide economy and environmental sustainability depend on efficient supply chains, in which container shipping is an environmentally fr...
+- **链接**: https://arxiv.org/abs/2602.21720
+- **AI 摘要**: 文章讨论了人类递归数字符号系统（如汉语或英语的十进制数）的规律性，以及这种规律性如何在语言进化过程中被选择。文章通过实验验证了规律性系统在学习方面的优势。
+- **原始摘要**: arXiv:2602.21720v3 Announce Type: replace-cross Abstract: Human recursive numeral systems (e.g. counting systems such as Mandarin or English base-10 numerals) are, like many other linguistic systems,...
 
-### 174. A universal policy wrapper with guarantees
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2025年05月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2505.12354
-- **AI 摘要**: 本文介绍了一种结合 fallback 政策和预训练的 RL 基础政策的方法，用于选择在部署时使用哪个政策，以确保系统能够到达并保持在预定的目标集合内。
-- **原始摘要**: arXiv:2505.12354v2 Announce Type: replace-cross Abstract: Many control tasks require driving the system into a prescribed goal set and subsequently keeping it there. The considered setting assumes tha...
-
-### 175. Edge Intelligence with Spiking Neural Networks: A Survey
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2025年07月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2507.14069
-- **AI 摘要**: 本文为边缘计算中的神经网络启发式计算，特别是基于脉冲神经网络的边缘智能进行了综述。
-- **原始摘要**: arXiv:2507.14069v2 Announce Type: replace-cross Abstract: The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resour...
-
-### 176. Prototype-Grounded Concept Models for Verifiable Concept Alignment
+### 344. COMO: closed-loop optical molecule recognition with minimum risk training
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年04月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2604.16076
-- **AI 摘要**: 该文章介绍了一种新的概念模型PGCMs，通过将概念与学习到的视觉原型联系起来，提高了模型的透明度和可解释性。
-- **原始摘要**: arXiv:2604.16076v3 Announce Type: replace-cross Abstract: Concept Bottleneck Models (CBMs) aim to improve interpretability in Deep Learning by structuring predictions through human-understandable conc...
+- **链接**: https://arxiv.org/abs/2604.23546
+- **AI 摘要**: 文章讨论了光学分子识别中的最小风险训练（MRT）和COMO框架，旨在解决实际文档中化学结构因结构变化、缩写惯例和扫描伪影带来的挑战。
+- **原始摘要**: arXiv:2604.23546v3 Announce Type: replace-cross Abstract: Optical chemical structure recognition (OCSR) translates molecular images into machine-readable representations such as SMILES strings or mole...
 
-### 177. AdvantageFlow: Regularized Advantage-Weighted RL in Flow Models
+### 345. EmambaIR: Efficient Visual State Space Model for Event-guided Image Reconstruction
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年05月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2605.26013
-- **AI 摘要**: 本文介绍了一种新的流模型强化学习算法AdvantageFlow，通过正则化优势加权流匹配损失来提高生成文本到图像的任务效果。
-- **原始摘要**: arXiv:2605.26013v3 Announce Type: replace-cross Abstract: We present AdvantageFlow, a forward-process reinforcement learning (RL) algorithm for rectified flow models. The algorithm minimizes an advant...
+- **链接**: https://arxiv.org/abs/2605.08073
+- **AI 摘要**: 文章讨论了用于事件驱动图像重建的EmambaIR模型，该模型使用时空状态模型来处理空间稀疏和时间连续的事件流，解决了CNN和ViT在高分辨率场景中的局限性。
+- **原始摘要**: arXiv:2605.08073v2 Announce Type: replace-cross Abstract: Recent event-based image reconstruction methods predominantly rely on Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) to p...
 
-### 178. SeeSE3: Emergence of 3D Space in Vision Features
+### 346. Batch Normalization Amplifies Memorization and Privacy Risks
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.24420
+- **AI 摘要**: 文章讨论了批量归一化（Batch Normalization）对模型记忆异常样本和隐私泄露的影响，指出批量归一化会增加模型对异常样本的记忆，从而增加隐私泄露的风险。
+- **原始摘要**: arXiv:2605.24420v3 Announce Type: replace-cross Abstract: Batch Normalization (BN) is widely adopted to enable faster convergence and more stable training of deep neural networks. However, its impact...
+
+### 347. AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.25166
+- **AI 摘要**: 本文提出了一种新的时间序列预测模型AME-TS，通过混合专家（MoE）结构来指导专家路由，以适应不同时间结构的序列。
+- **原始摘要**: arXiv:2605.25166v2 Announce Type: replace-cross Abstract: Time series forecasting models are increasingly scaled through large Transformer backbones, yet most existing approaches process all series th...
+
+### 348. GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.29398
+- **AI 摘要**: 该文章讨论了使用强化学习改进扩散大语言模型的降噪器的方法，提出了一种新的自蒸馏方法GDSD来直接从优势引导的自教师那里提取降噪器，避免了训练与推理之间的偏差。
+- **原始摘要**: arXiv:2605.29398v2 Announce Type: replace-cross Abstract: Reinforcement learning (RL) can be used to improve the policy (denoiser) of diffusion large language models (dLLMs), while being hindered by t...
+
+### 349. Why Do Time Series Models Need Long Context Windows?
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.01999
+- **AI 摘要**: 文章讨论了时间序列模型使用较长观察窗口的原因，提出模型需要较长窗口来平均不同生成过程的预测，以减少对特定生成过程的不确定性。
+- **原始摘要**: arXiv:2606.01999v2 Announce Type: replace-cross Abstract: Modern deep learning models for forecasting groups of time series rely on increasingly longer observation windows. However, the benefit of inc...
+
+### 350. TransitNet: A compact attention-augmented deep learning framework for low-S/N transit blind searches
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.18932
+- **AI 摘要**: 本文介绍了一种用于低信噪比行星凌日搜索的紧凑注意力增强深度学习框架TransitNet，该框架用于盲搜索。
+- **原始摘要**: arXiv:2606.18932v4 Announce Type: replace-cross Abstract: Context. The observational incompleteness of intermediate-to-long-period Earth-size planets motivates the development of more sensitive transi...
+
+### 351. Flow-Map GRPO: Reinforcement Learning for Few-Step Flow-Map Generators via Anchored Stochastic Composition
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年07月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2607.14228
-- **AI 摘要**: 该文章讨论了视觉基础模型是否能够反映3D欧几里得空间的结构，提出了两种探针来评估这种关系，一种是度量特征邻域与空间拓扑之间的对齐度，另一种是测试静态场景中隐式位移对相机运动几何的线性可达性。文章探讨了自我监督的视觉模型在没有直接3D监督或主动参与的情况下，是否具有反映3D空间结构的潜在子空间。
-- **原始摘要**: arXiv:2607.14228v3 Announce Type: replace-cross Abstract: In this paper, we ask whether vision foundation models construct representations that reflect the structure of rigid motions in 3D Euclidean s...
+- **链接**: https://arxiv.org/abs/2607.00535
+- **AI 摘要**: 本文提出了一种新的在线强化学习后训练框架Flow-Map GRPO，用于处理确定性的几步流图生成器，解决了它们在强化学习后训练中无法直接提供所需随机轨迹和可计算似然比的问题。
+- **原始摘要**: arXiv:2607.00535v3 Announce Type: replace-cross Abstract: Few-step flow-map generators, such as consistency models and MeanFlow, accelerate sampling by learning long-range transport maps between noise...
 
-### 179. Pruning as a Lens: Understanding the Functional Roles of Attention Heads in Vision Transformers
+### 352. Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.07178
+- **AI 摘要**: 本文提出了一种新的策略优化方法EPPO，用于多任务代理强化学习中的熵控制问题。
+- **原始摘要**: arXiv:2607.07178v2 Announce Type: replace-cross Abstract: Recent breakthroughs of Reinforcement Learning (RL) have highlighted its potential for complex agentic Large Language Model (LLM) tasks. Howev...
+
+### 353. Taming Generative Control Policies for Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.10369
+- **AI 摘要**: 文章讨论了基于扩散和流匹配的生成控制策略，通过改进的采样策略VINE提高了强化学习优化的稳定性。
+- **原始摘要**: arXiv:2607.10369v2 Announce Type: replace-cross Abstract: Generative control policies based on diffusion and flow matching model complex action distributions by iteratively transforming noise into act...
+
+### 354. Diffusion Policy with Behavioral Advantage Correction for Offline Reinforcement Learning
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年08月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2608.00264
-- **AI 摘要**: 该文章讨论了通过Laplace maps技术对视觉变换器中的注意力头进行谱分析和可视化的方法，以理解注意力头的功能角色，提出了一种软注意力剪枝框架SAPER。
-- **原始摘要**: arXiv:2608.00264v3 Announce Type: replace-cross Abstract: Vision foundation models, such as DINOv2, learn highly expressive representations but rely on massive, opaque architectures that demand substa...
+- **链接**: https://arxiv.org/abs/2608.02332
+- **AI 摘要**: 该文章讨论了一种用于离线强化学习的方法，旨在修正行为策略的优势，以减少Q值估计的偏差，从而改善策略优化的方向。
+- **原始摘要**: arXiv:2608.02332v2 Announce Type: replace-cross Abstract: In offline reinforcement learning (RL), the distribution shift between behavioral data and the learned policy can lead to erroneous \emph{Q}-v...
 
-### 180. Channel-Dependent State Space Model for Multivariate Time Series Forecasting
+### 355. Graph4BiLO: Graph Neural Network Approximation for Bilevel Mixed-Integer Linear Optimization
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.30103
+- **AI 摘要**: 本文提出了一种使用图神经网络（GNN）学习双层价值函数的方法，用于解决混合整数线性优化问题。GNN可以应用于不同规模的问题，而无需重新训练。
+- **原始摘要**: arXiv:2608.30103v2 Announce Type: replace-cross Abstract: Bilevel mixed-integer linear optimization problems model hierarchical decision processes in which a leader anticipates the optimal response of...
+
+### 356. Explainability from Training with Applications to TCR-Epitope Prediction
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2609.36453
-- **AI 摘要**: 文章讨论了多变量时间序列预测中的通道依赖状态空间模型，该模型能够适应数据依赖的变量间交互，并且在变量数量上线性扩展。
-- **原始摘要**: arXiv:2609.36453v4 Announce Type: replace-cross Abstract: Multivariate time series forecasting (MTSF) is critical across many real-world domains. Existing deep learning approaches fall into two paradi...
+- **链接**: https://arxiv.org/abs/2609.36354
+- **AI 摘要**: 该文章讨论了如何通过Explainability from Training方法来解释深度学习模型在T细胞受体（TCR）-表位预测模型中的工作原理，包括四种先进的TCR-表位预测模型。
+- **原始摘要**: arXiv:2609.36354v2 Announce Type: replace-cross Abstract: Deep learning models have achieved strong performance in artificial intelligence for science, yet their black-box nature limits our understand...
 
-### 181. DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies
+### 357. Pessimistic Latent Task-aware Optimization for Robust Offline Meta-Reinforcement Learning
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.00317
-- **AI 摘要**: 本文提出了一种新的序列级逆KL蒸馏方法DriftOPD，用于连续的VLA动作专家的在线政策蒸馏，该方法无需政策回放和闭环交互。
-- **原始摘要**: arXiv:2610.00317v2 Announce Type: replace-cross Abstract: Vision-Language-Action (VLA) models increasingly rely on action experts that generate short action chunks under receding-horizon control. Whil...
+- **链接**: https://arxiv.org/abs/2610.15428
+- **AI 摘要**: 该文章讨论了针对离线元强化学习的Pessimistic Latent Task-aware Optimization（PLATO），旨在解决任务表示不一致的问题。
+- **原始摘要**: arXiv:2610.15428v3 Announce Type: replace-cross Abstract: Context-based offline meta-reinforcement learning (COMRL) has advanced almost entirely through better task representations, which separate tas...
 
-### 182. Scale-Invariant Training for Time Series Foundation Models
+### 358. RINO: Renormalization Group Distillation with No Labels
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.07324
-- **AI 摘要**: 该文章讨论了时间序列基础模型的训练方法，特别是针对不同规模时间序列数据集的训练问题。
-- **原始摘要**: arXiv:2610.07324v3 Announce Type: replace-cross Abstract: Time series foundation models (TSFMs) are trained on large collections of time series datasets that span various morphologies and domains. Thi...
+- **链接**: https://arxiv.org/abs/2610.15919
+- **AI 摘要**: 本文提出了一种新的自监督学习方法RINO，用于高能物理中的无标签学习，利用了高能物理中多尺度重整化群结构。
+- **原始摘要**: arXiv:2610.15919v2 Announce Type: replace-cross Abstract: Supervised machine learning in high-energy physics (HEP) requires training on labeled simulations of particle collisions, which are known to b...
 
-### 183. Courant-Friedrichs-Lewy-aware edge design for graph neural solvers of hyperbolic transport
+### 359. Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.17175
+- **AI 摘要**: 该文章讨论了一种使用深度学习的跨域入侵检测系统，旨在集中检测不同网络类型中的不变特征。
+- **原始摘要**: arXiv:2612.17175v2 Announce Type: replace-cross Abstract: Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating...
+
+### 360. Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.22238
+- **AI 摘要**: 该文章讨论了如何通过训练4B规模的模型来提升紧凑型大语言模型的科学推理能力，涉及模型训练和强化学习的方法。
+- **原始摘要**: arXiv:2612.22238v2 Announce Type: replace-cross Abstract: Frontier scientific reasoning in large language models (LLMs) remains concentrated in models with more than ten billion parameters, while comp...
+
+### 361. What goals are ahead? Kerl: Kernel Mean Embedding to scale RL
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31531
+- **AI 摘要**: 文章讨论了Kernel Mean Embedding在目标条件强化学习中的应用，提出了Kerl方法，该方法通过核均值嵌入来近似目标平均占用度量。
+- **原始摘要**: arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in...
+
+### 362. A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31563
+- **AI 摘要**: 本文讨论了局部贝叶斯优化在固定目标下的频繁主义分析，重点分析了梯度信息贝叶斯优化（GIBO）在高精度梯度估计与有限步数之间的权衡。
+- **原始摘要**: arXiv:2612.31563v1 Announce Type: new Abstract: Local Bayesian optimization aims to improve an existing design with few noisy function evaluations. Gradient-information Bayesian optimization (GIBO) us...
+
+### 363. The Causal Geometry of Intelligence
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31566
+- **AI 摘要**: 文章讨论了智能的本质、能力及其演化，基于现实的因果结构和智能可用的物理手段。
+- **原始摘要**: arXiv:2612.31566v1 Announce Type: new Abstract: Intelligence is a remarkable physical phenomenon: one part of the universe can acquire a representation of another and use it to anticipate and influenc...
+
+### 364. A Foundation Model for Time-Harmonic Electromagnetic Behavior
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31575
+- **AI 摘要**: 文章讨论了用于复杂3D系统的电磁基础模型，该模型能够预测电磁场和散射参数。文章提到了生成的约250k模拟数据和一个340M参数的训练模型。
+- **原始摘要**: arXiv:2612.31575v1 Announce Type: new Abstract: 3D electromagnetic (EM) systems underpin semiconductor packaging, conformal antennas, and consumer devices such as phones and wearables. Full-wave simul...
+
+### 365. RNAD: A Regime-Normalized, Tail-Robust and Direction-Aware Loss for Deep Time-Series Forecasting
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31595
+- **AI 摘要**: 本文提出了一种新的损失函数RNAD，用于改进金融时间序列预测，该损失函数结合了在线波动率归一化、尾部插值和方向监督。
+- **原始摘要**: arXiv:2612.31595v1 Announce Type: new Abstract: Financial time-series forecasting is commonly optimized with mean squared error (MSE), yet volatility clustering, heavy tails, and regime shifts make a...
+
+### 366. StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31670
+- **AI 摘要**: 文章讨论了Mixture-of-Experts模型中的路由不稳定问题，并提出了一种基于概率推理的解决方案StaVER。
+- **原始摘要**: arXiv:2612.31670v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models scale capacity efficiently by routing each token to a small subset of experts. A key challenge in MoE models is routing...
+
+### 367. Enhanced-Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) With Self-Adaptive Threshold for MPPT Control System
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31728
+- **AI 摘要**: 本文提出了一种改进的动态自适应神经模糊推理系统(E-DENFIS)用于基于永磁同步发电机(PMSG)的风能转换系统中的最大功率点跟踪(MPPT)，并解决了标准DENFIS的关键局限。
+- **原始摘要**: arXiv:2612.31728v1 Announce Type: new Abstract: This paper presents an Enhanced Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) for maximum power point tracking (MPPT) in variable-speed perma...
+
+### 368. Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31837
+- **AI 摘要**: 文章讨论了PTQ方法中层化校准误差的下界问题，提出需要建立下界以评估辅助变量的性能。
+- **原始摘要**: arXiv:2612.31837v1 Announce Type: new Abstract: Post-training quantization (PTQ) reduces the memory and computational costs of pretrained neural networks by representing their weights at low precision...
+
+### 369. GLIM: Towards Generalizable Learning Representation for MILP
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31906
+- **AI 摘要**: 该文章讨论了一种名为GLIM的模型，旨在通过学习统一的嵌入模型来解决混合整数线性规划（MILPs）中的泛化问题。
+- **原始摘要**: arXiv:2612.31906v1 Announce Type: new Abstract: Mixed-Integer Linear Programs (MILPs) underpin a wide range of combinatorial optimization applications, and there has been many works in the field of MI...
+
+### 370. The Sample Complexity of Multi-Class Omniprediction
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32399
+- **AI 摘要**: 文章讨论了多类预测中的泛化预测复杂性，与二分类预测不同，多类泛化预测需要更多的样本。
+- **原始摘要**: arXiv:2612.32399v1 Announce Type: new Abstract: An omnipredictor is a single prediction function that competes with the optimal hypothesis from a class $\mathcal{H}$ for every loss $\ell$ within a bro...
+
+### 371. Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32438
+- **AI 摘要**: 该文章讨论了用于挤出生物打印支架的丝宽预测的覆盖度感知和过程导向的序列学习方法。
+- **原始摘要**: arXiv:2612.32438v1 Announce Type: new Abstract: Filament width governs pore architecture and geometric fidelity in extrusion-bioprinted scaffolds and depends on extrusion pressure, print speed, nozzle...
+
+### 372. Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32523
+- **AI 摘要**: 该文章讨论了MX数据格式在深度神经网络模型中的微小错误影响，提出了MXEI评估框架进行系统性故障注入和鲁棒性分析。
+- **原始摘要**: arXiv:2612.32523v1 Announce Type: new Abstract: Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low...
+
+### 373. Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32595
+- **AI 摘要**: 该文章讨论了如何通过改变超平面嵌入的方式和训练方法来优化嵌入层级结构，包括将每个项目分割为多个小的超平面空间，分别训练方向和大小，以及使用Brier得分代替传统的对数损失。
+- **原始摘要**: arXiv:2612.32595v1 Announce Type: new Abstract: Hyperbolic space, a non-Euclidean geometry in which volume grows exponentially with distance, has become the standard setting for embedding hierarchies...
+
+### 374. Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32635
+- **AI 摘要**: 文章讨论了在Mixture-of-Experts模型中，验证成本受专家激活足迹的影响，该足迹表示每个令牌路由到的专家数量。作者通过直接测量生产堆栈中的足迹来提高成本模型的准确性。
+- **原始摘要**: arXiv:2612.32635v1 Announce Type: new Abstract: Speculative decoding accelerates LLM inference by verifying a tree of draft tokens in one target forward pass, and every serving system that sizes that...
+
+### 375. Multi-Agent Reinforcement Learning for MLIR Compiler Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32670
+- **AI 摘要**: 该文章讨论了使用多智能体强化学习（MARL）来优化MLIR编译器管道的方法。
+- **原始摘要**: arXiv:2612.32670v1 Announce Type: new Abstract: Machine learning-guided compiler optimization has gained increasing attention as an alternative to manually designed heuristics for exploring larger and...
+
+### 376. Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32801
+- **AI 摘要**: 该文章讨论了一种新的形状优化方法，通过空间局部隐式流形来实现制造可行性设计，这种方法可以在不重新训练预训练解码器的情况下增加设计自由度，并优化制造规则和结构性能。
+- **原始摘要**: arXiv:2612.32801v1 Announce Type: new Abstract: Design for manufacturability requires manufacturing constraints early in design, but most generative design methods control a shape through a single glo...
+
+### 377. Hyperparameter Transfer for Muon under CompleteP: Width, Depth, and Training Length at Small Scale
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32809
+- **AI 摘要**: 文章讨论了在深度和宽度更大的模型上，Hyperparameter Transfer的适用性，使用了GPT和Kimi模型进行实验。
+- **原始摘要**: arXiv:2612.32809v1 Announce Type: new Abstract: CompleteP extends the Maximal Update Parameterization (muP) to depth so that hyperparameters tuned on a small model transfer to wider and deeper ones, b...
+
+### 378. OrdiGrad: Ordinal Gradient Surgery for Multi-Objective Optimization with Ordinal Preferences
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32862
+- **AI 摘要**: 文章讨论了在多目标优化中如何处理用户的优先级而非定量偏好，提出了一种基于梯度的方法OrdiGrad来解决这一问题。
+- **原始摘要**: arXiv:2612.32862v1 Announce Type: new Abstract: In many practical multi-objective optimization (MOO) problems, users can specify objective priorities but not their quantitative trade-offs. For instanc...
+
+### 379. Energy-Optimal Test-Time Scaling: Latency vs. Power Tradeoffs in Sequential and Parallel Scaling
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32885
+- **AI 摘要**: 该文章讨论了现代语言模型在测试时间计算上的扩展，分析了并行和顺序扩展对任务性能的影响，以及如何通过能量优化来减少测试时间计算的成本，特别是能量使用。
+- **原始摘要**: arXiv:2612.32885v1 Announce Type: new Abstract: Modern LM systems frequently leverage the scaling of test-time computation, via both longer model outputs for reasoning chains and repeated parallel sam...
+
+### 380. From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32998
+- **AI 摘要**: 文章讨论了如何从几何第一原理出发，通过动态极值映射和零空间容量来推导神经网络的规模法则，涉及参数数量、数据集大小和计算资源。
+- **原始摘要**: arXiv:2612.32998v1 Announce Type: new Abstract: Empirical scaling laws reveal that deep neural network test loss decays predictably as a power law in parameter count $N$, dataset size $D$, and compute...
+
+### 381. Expanding Language Models: An Alternative Path for Test-Time Scaling
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33003
+- **AI 摘要**: 文章讨论了一种新的语言模型架构——扩展语言模型（ELM），该模型通过在模型层之间引入中间计算来实现测试时间扩展（TTS），并在数学推理任务上取得了良好性能。
+- **原始摘要**: arXiv:2612.33003v1 Announce Type: new Abstract: While test-time scaling (TTS) has proven itself to be a scalable paradigm to solve tasks of increasing complexity, current TTS architectures are over-re...
+
+### 382. FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33050
+- **AI 摘要**: 该文章讨论了FisherAcc算法，用于处理大规模语言模型（550B参数）的全参数经验费马矩阵，解决了其在迭代求解器中可能导致内存不足的问题。
+- **原始摘要**: arXiv:2612.33050v1 Announce Type: new Abstract: Recent work shows that the leading eigenspace of the full-parameter empirical Fisher matrix captures the steepest cross-layer update directions in large...
+
+### 383. CABM: Efficient Concept Augmentation for Interpretable Deep Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33061
+- **AI 摘要**: 文章讨论了CABM方法，通过在固定概念词汇的基础上添加新概念，从而提高深度模型的预测性能，同时减少更新时间。
+- **原始摘要**: arXiv:2612.33061v1 Announce Type: new Abstract: Concept Bottleneck Models (CBMs) express predictions through human-understandable concepts, but their concept vocabulary is usually fixed after training...
+
+### 384. Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33075
+- **AI 摘要**: 该文章讨论了通过递归自我改进优化内核的方法，提出了RSI-Kernel框架，该框架能够改进目标内核和优化器。
+- **原始摘要**: arXiv:2612.33075v1 Announce Type: new Abstract: Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-i...
+
+### 385. Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33368
+- **AI 摘要**: 文章讨论了如何通过SCOUT框架解决推理语言模型剪枝过程中出现的分布不匹配问题，以保持模型的推理性能。
+- **原始摘要**: arXiv:2612.33368v1 Announce Type: new Abstract: Reasoning language models incur high inference costs because they generate long chains of thought before producing an answer, making model compression t...
+
+### 386. FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33476
+- **AI 摘要**: 该文章讨论了FisherQuant方法，用于解决在推理模型中量化到低比特宽度时，长的思考链可能会因为少量关键权重的小误差而偏离轨迹的问题。
+- **原始摘要**: arXiv:2612.33476v1 Announce Type: new Abstract: When reasoning models are quantized to low bit-widths, long chains of thought can collapse even when overall weight error is small: tiny rounding errors...
+
+### 387. Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33764
+- **AI 摘要**: 文章讨论了插拔式扩散在偏微分方程约束反问题中的设计空间分析，涉及内更新次数、校正开始时间及偏微分方程惩罚强度等控制因素。
+- **原始摘要**: arXiv:2612.33764v1 Announce Type: new Abstract: Plug-and-play (PnP) diffusion has emerged as a powerful paradigm for solving inverse problems, with recent successes extending beyond general imaging ta...
+
+### 388. HoSAFC: Adaptive Structure-Attribute Fusion with Cut-Guided Learning for Attributed Bipartite Graph Clustering
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33810
+- **AI 摘要**: 该文章讨论了一种新的名为HoSAFC的框架，用于解决带有属性的二分图聚类问题。文章提出了一种新的框架来融合结构和属性信息，而不是直接将二分图转换为无向图。
+- **原始摘要**: arXiv:2612.33810v1 Announce Type: new Abstract: Attributed bipartite graph clustering aims to partition target-side nodes into disjoint clusters by jointly exploiting cross-type interactions and node...
+
+### 389. When Entropy Approximations Turn Negative: Consistent Information Acquisition under Right Censoring
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33921
+- **AI 摘要**: 文章讨论了在右删失情况下，标准全局熵搜索近似值在预算寿命优化中的应用和局限性，涉及信息获取的一致性问题。
+- **原始摘要**: arXiv:2612.33921v1 Announce Type: new Abstract: Budgeted lifetime optimization (such as fast-charging battery design and coating endurance testing) yields right-censored observations at chosen horizon...
+
+### 390. Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34066
+- **AI 摘要**: 该文章讨论了直接偏好优化(DPO)与强化学习从人类反馈训练(RLHF)的差异，并提出了一种新的优化方法Value-Flow Direct Preference Optimization(VfDPO)。
+- **原始摘要**: arXiv:2612.34066v1 Announce Type: new Abstract: Direct preference optimization (DPO) aligns language models in a single training stage, offering a simpler and more stable alternative to the two-stage...
+
+### 391. FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34079
+- **AI 摘要**: 该文章讨论了如何对抗Open-weight Mixture-of-Experts模型中的神经元修剪攻击，提出了一种名为FeatureCam的方法。
+- **原始摘要**: arXiv:2612.34079v1 Announce Type: new Abstract: Open-weight Mixture-of-Experts (MoE) models can concentrate safety behavior in a small set of neurons within a few experts. GateBreaker-style attacks ex...
+
+### 392. Efficient First-Order Contextual Bandits with Large Action Spaces
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34157
+- **AI 摘要**: 本文研究了具有大动作空间的上下文带薪和半带薪问题，提出了针对连续动作和组合上下文半带薪问题的高效算法。
+- **原始摘要**: arXiv:2612.34157v1 Announce Type: new Abstract: We study contextual bandits and semi-bandits with large action spaces, where regret bounds that scale with the number of actions can become vacuous. For...
+
+### 393. TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34407
+- **AI 摘要**: 本文介绍了一种新的训练算法基准套件TABS，用于评估经典模型和基础模型在华为Ascend 910C NPU集群上的性能。TABS将固定任务边界与可替换的优化器空间分开，结合了时间到目标和固定预算评估。
+- **原始摘要**: arXiv:2612.34407v1 Announce Type: new Abstract: The choice of optimizer directly governs the convergence rate, compute cost, and final quality of deep neural networks, yet existing training benchmarks...
+
+### 394. Universal Brain Model: scaling a single architecture across recording devices
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34411
+- **AI 摘要**: 该文章介绍了一种能够统一五种人类脑部记录模态（EEG、MEG、iEEG、fMRI、fNIRS）的通用大脑模型，该模型使用超过10万小时的数据进行了训练。
+- **原始摘要**: arXiv:2612.34411v1 Announce Type: new Abstract: Human brain activity can be recorded with a variety of devices to resolve, down to the millisecond and the sub-millimeter scales, the unfolding of neura...
+
+### 395. Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34421
+- **AI 摘要**: 该文章讨论了一种名为Mix Merge的方法，用于改进大型语言模型的预训练，该方法通过合并来自不同数据混合的检查点来增强基础模型。
+- **原始摘要**: arXiv:2612.34421v1 Announce Type: new Abstract: In large language model (LLM) pre-training, model merging offers a horizon-free alternative to learning-rate decay without fixing the training length in...
+
+### 396. SelfSCRIBE: Self-Distillation Policy Optimization from Verified Teacher Rollouts
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34439
+- **AI 摘要**: 文章讨论了SDPO模型在自我蒸馏政策优化中的问题，并提出了一种新的方法SelfSCRIBE来解决这些问题。
+- **原始摘要**: arXiv:2612.34439v1 Announce Type: new Abstract: Self-Distillation Policy Optimization (SDPO) turns the textual feedback on a model's own attempt into a dense training signal: the same model, condition...
+
+### 397. Bayesian optimization of synthesis trees without offline pretraining
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34604
+- **AI 摘要**: 该文章讨论了一种名为GROVE的Bayesian优化器，用于在没有离线预训练的情况下，通过一个高斯过程来选择合适的试剂并指导合成树的编辑。文章展示了GROVE在分子优化任务中的性能。
+- **原始摘要**: arXiv:2612.34604v1 Announce Type: new Abstract: Molecular design often requires finding promising compounds after only a few hundred evaluations. Restricting the search to synthesis routes introduces...
+
+### 398. Hydra: Scaling Multi-Agent Reinforcement Learning for Research
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35149
+- **AI 摘要**: 本文介绍了一种用于研究的Hydra系统，该系统通过多智能体强化学习（RL）解决了开放性问题，显著提高了研究基准的质量与成本效率。
+- **原始摘要**: arXiv:2612.35149v1 Announce Type: new Abstract: Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply i...
+
+### 399. $\chi_0$: Empirical Laws Guide Atomistic Modeling at Scale
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35451
+- **AI 摘要**: 该文章讨论了如何利用经验法则来指导大规模原子建模，开发了名为χ0的模型，该模型能够在实验和计算评估中达到最先进的性能。
+- **原始摘要**: arXiv:2612.35451v1 Announce Type: new Abstract: Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create a...
+
+### 400. A general class of adaptive algorithms for approachability, regret and optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35471
+- **AI 摘要**: 文章讨论了适应性算法在在线学习框架中的应用，特别是Blackwell算法的改进版本，适用于无约束的后悔最小化问题。
+- **原始摘要**: arXiv:2612.35471v1 Announce Type: new Abstract: Blackwell's approachability is a general online learning framework that contains regret minimization and many variants as special cases. The basic algor...
+
+### 401. OmegaLoop: Towards Scalable Deep Looping in Language Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35519
+- **AI 摘要**: 文章讨论了如何通过OmegaLoop方法在不增加参数的情况下增加大型语言模型的有效深度，解决了循环深度带来的问题。
+- **原始摘要**: arXiv:2612.35519v1 Announce Type: new Abstract: Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising resu...
+
+### 402. Neural Deformable Optimizer
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31513
+- **AI 摘要**: 本文介绍了一种名为Neural Deformable Optimizer（NeDO）的神经网络优化器，用于模拟布料。它能够在迭代中最小化隐式Euler的增量势能，从而实现鲁棒性和无穿透的模拟。NeDO是通过无监督学习训练的，其训练损失就是增量势能本身。
+- **原始摘要**: arXiv:2612.31513v1 Announce Type: cross Abstract: We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremen...
+
+### 403. Localizing SLD Geometry for Measurement-Efficient Quantum Natural Gradient under Circuit Noise
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.31576
+- **AI 摘要**: 该文章讨论了如何使用局部降维方法来近似量子自然梯度中的混合态几何结构，以应对电路噪声问题。
+- **原始摘要**: arXiv:2612.31576v1 Announce Type: cross Abstract: Variational quantum circuits generally produce mixed states in the presence of circuit noise. Quantum natural gradient (QNG) accounts for this mixed-s...
+
+### 404. STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32024
+- **AI 摘要**: 该文章讨论了如何使用少量标注的支持集生成新的LoRA适配器，不依赖于梯度适应。文章提出了一种基于条件流匹配的框架STAGE。
+- **原始摘要**: arXiv:2612.32024v1 Announce Type: cross Abstract: Parameter-efficient fine-tuning reduces the cost of adapting pretrained models, but still requires a separate optimization process for every new task....
+
+### 405. Complex phase retrieval via conditional quantiles: Finite-sample recovery without noise moments
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32056
+- **AI 摘要**: 该文章讨论了在复杂相位恢复中的条件分位数方法，提出了稳健的分位数Wirtinger流（RQWF），并在复高斯感知识别下证明了其在有限样本下的恢复能力。
+- **原始摘要**: arXiv:2612.32056v1 Announce Type: cross Abstract: Phase retrieval becomes statistically fragile when response noise is heavy-tailed or asymmetric: mean-based objectives can be dominated by extreme obs...
+
+### 406. Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32244
+- **AI 摘要**: 文章讨论了多agent自主研究中的集体行为理论，采用统计物理学方法，通过知识超图上的许多体随机增长过程来建模集体AutoResearch，推导出粗粒化动力学。
+- **原始摘要**: arXiv:2612.32244v1 Announce Type: cross Abstract: In multi-agent autonomous research, multiple agents interact through a shared record of verified results, yet their collective behavior has received l...
+
+### 407. Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32292
+- **AI 摘要**: 该文章讨论了在政策优化中如何避免将随机因素误认为是决策失误，并提出了一种基于Proximal Policy Optimization的PAIN-PPO框架来解决这个问题。
+- **原始摘要**: arXiv:2612.32292v1 Announce Type: cross Abstract: Bad outcomes do not always mean bad actions. Policy-gradient methods update policies using advantage estimates and TD errors, while failure-memory app...
+
+### 408. A Riemannian perspective on generalized smoothness
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32384
+- **AI 摘要**: 文章讨论了在机器学习设置中应用现有优化理论的困难，并开发了在欧几里得空间上基于黎曼优化的公式，这些空间可能不满足经典光滑性标准。
+- **原始摘要**: arXiv:2612.32384v1 Announce Type: cross Abstract: Motivated by the difficulty of applying existing optimization theory in many machine learning settings, we develop Riemannian optimization formulation...
+
+### 409. Anchored Nystr\"om Gaussian Process Surrogates in the Noiseless Regime
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32639
+- **AI 摘要**: 文章讨论了在噪声less条件下使用Nyström方法的Gaussian过程替代模型，重点介绍了带有锚点的Nyström替代模型，该模型在强锚点限制下能够恢复Gaussian过程模型。
+- **原始摘要**: arXiv:2612.32639v1 Announce Type: cross Abstract: Gaussian processes (GPs) are widely used for surrogate modeling, but exact GP conditioning becomes computationally prohibitive as the number of functi...
+
+### 410. Reinforcement Learning for Music Generation with Pairwise Reward Modeling
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32933
+- **AI 摘要**: 该文章讨论了使用DuetJudge模型在文本到音乐生成的强化学习中引入对齐和感知质量的奖励机制，该模型在测试集上与人类偏好的一致性达到了71%，优于所有评估的基于分数的基线。
+- **原始摘要**: arXiv:2612.32933v1 Announce Type: cross Abstract: Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introd...
+
+### 411. Sequential inference for Riemannian optimization via stochastic gradient descent
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.32956
+- **AI 摘要**: 该文章讨论了Riemannian优化中使用梯度下降的序列推理方法，涉及统计梯度下降和方向的次高斯界。
+- **原始摘要**: arXiv:2612.32956v1 Announce Type: cross Abstract: We construct confidence sequences that cover the minimizer simultaneously at all iterations in Riemannian stochastic gradient descent. With a known di...
+
+### 412. High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33044
+- **AI 摘要**: 文章讨论了神经网络中隐藏层特征表示随预测误差减少的演化，涉及高维宽层极限情况。
+- **原始摘要**: arXiv:2612.33044v1 Announce Type: cross Abstract: We investigate how the hidden-layer eigen-representations of a neural network evolve as prediction error decreases, focusing on the high-dimensional w...
+
+### 413. DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33102
+- **AI 摘要**: DNPMorph是一种利用预训练的扩散模型直接优化噪声路径的方法，用于实现平滑且一致的扩散变形。
+- **原始摘要**: arXiv:2612.33102v1 Announce Type: cross Abstract: Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a signi...
+
+### 414. A Stochastic Quadratic Penalty Method for Constrained Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33247
+- **AI 摘要**: 文章讨论了一种用于解决带有期望定义的非凸优化问题的随机二次罚算法，适用于平滑且非凸的目标函数和约束条件。
+- **原始摘要**: arXiv:2612.33247v1 Announce Type: cross Abstract: A stochastic quadratic penalty algorithm is proposed and analyzed for solving smooth nonconvex optimization problems in which the objective function a...
+
+### 415. Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33287
+- **AI 摘要**: 文章讨论了如何使用生成对抗网络在弱监督视频高光检测中提高多模态语言模型的性能，而无需使用人工标注的数据。
+- **原始摘要**: arXiv:2612.33287v1 Announce Type: cross Abstract: Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language...
+
+### 416. Online Assortment Optimization with Exposure and Choice Effects
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33434
+- **AI 摘要**: 该文章讨论了在线商品选择优化模型，涉及暴露和选择效应，属于AI模型类别。
+- **原始摘要**: arXiv:2612.33434v1 Announce Type: cross Abstract: In online assortment selection, both displayed items and realized user choices can shape future preferences, whereas existing models typically capture...
+
+### 417. Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.33985
+- **AI 摘要**: 该文章讨论了通过三种方法提升MiniCPM5-1B推理能力的方法，包括使用双轨道蒸馏、Tiny Giant和Mosaic Decode技术。
+- **原始摘要**: arXiv:2612.33985v1 Announce Type: cross Abstract: We study three ways to improve reasoning with MiniCPM5-1B. First, we train two low-rank adapters on student-generated reasoning prefixes. One teacher...
+
+### 418. Global Convergence of EM for Univariate Gaussian Mixtures with Free Weights
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34252
+- **AI 摘要**: 文章讨论了EM算法在固定权重的高斯混合模型上的收敛性问题，提出了在权重自由的情况下，模型能够避免局部最优解，但需要满足一定条件。
+- **原始摘要**: arXiv:2612.34252v1 Announce Type: cross Abstract: Expectation-maximization (EM) for Gaussian mixtures with fixed weights can converge to suboptimal population local maxima, even when the components ar...
+
+### 419. Homogeneous Autoencoders: Magnitude-Preserving Representation Learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34479
+- **AI 摘要**: 文章讨论了Homogeneous Autoencoder（HAE）在保持观测值幅度方面的应用，这是一种用于降维的方法，特别适用于极端值分析等需要保持幅度敏感的任务。
+- **原始摘要**: arXiv:2612.34479v1 Announce Type: cross Abstract: Standard nonlinear dimension-reduction methods do not in general guarantee preservation of observation magnitude, limiting their use in magnitude-sens...
+
+### 420. Soft Metrics: Continuous Relaxations of ChrF, BLEU, and ROUGE
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34587
+- **AI 摘要**: 该文章讨论了如何通过软化ChrF、BLEU和ROUGE等表面级文本质量自动度量方法来解决其离散操作带来的不可微分问题，提出软ChrF、软BLEU和软ROUGE作为其连续近似版本。
+- **原始摘要**: arXiv:2612.34587v1 Announce Type: cross Abstract: Automatic surface-level metrics such as ChrF, BLEU, and ROUGE are widely used to measure the text output quality. However, their discrete operations m...
+
+### 421. Pure privacy for structured problems in polynomial time
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34609
+- **AI 摘要**: 该文章讨论了在结构化问题上的纯差分隐私估计和优化，解决了隐私成本与问题内在维度之间的矛盾。
+- **原始摘要**: arXiv:2612.34609v1 Announce Type: cross Abstract: We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure. Information-theoretically, the priva...
+
+### 422. Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.34677
+- **AI 摘要**: 该文章介绍了一种结合源代码结构和语义表示的Graph-Augmented In-Context Learning (GA-ICL)方法，用于基于LLM的软件漏洞检测。
+- **原始摘要**: arXiv:2612.34677v1 Announce Type: cross Abstract: Software vulnerabilities pose a significant security risk, and large language models (LLMs) have shown promise for detecting them. In-context learning...
+
+### 423. VetDINOv3: Specialising on Vet Data to Generalise To Human Radiographs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35079
+- **AI 摘要**: 本文介绍了一种新的模型VetDINOv3，它结合了通用预训练和领域特定适应策略，以提高兽医放射学任务中的性能。
+- **原始摘要**: arXiv:2612.35079v1 Announce Type: cross Abstract: Recent advances in (medical) computer vision have largely been driven by increasing computational resources, foregoing explicit inductive biases. Expl...
+
+### 424. Spherical M\"obius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35132
+- **AI 摘要**: 该文章讨论了一种名为Möbius-Poisson网络的新型序列模型，该模型在多球空间中工作，不依赖于线性头部和欧几里得残差。
+- **原始摘要**: arXiv:2612.35132v1 Announce Type: cross Abstract: Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating un...
+
+### 425. PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35145
+- **AI 摘要**: 文章讨论了如何使用Post-Training Quantization技术改进SAM3D模型，以减少其计算成本。
+- **原始摘要**: arXiv:2612.35145v1 Announce Type: cross Abstract: Despite its remarkable 3D object reconstruction capabilities, SAM3D incurs substantial computational costs that hinder practical deployment. Post-Trai...
+
+### 426. Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35431
+- **AI 摘要**: 该文章讨论了使用变分推理框架（VI-PCML）来同时估计物理约束机器学习模型的参数并量化其不确定性，适用于微动力学模型、连续搅拌反应器和膜过滤过程。
+- **原始摘要**: arXiv:2612.35431v1 Announce Type: cross Abstract: Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability,...
+
+### 427. Statistical and numerical precision for scaling classical IQP training on GPUs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2612.35464
+- **AI 摘要**: 文章讨论了使用最大均值差异（MMD）训练即时量子多项式时间（IQP）电路的方法，以及如何通过数据驱动的采样来优化精度。
+- **原始摘要**: arXiv:2612.35464v1 Announce Type: cross Abstract: Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them...
+
+### 428. Lecture Notes: Optimization for Machine Learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2019年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/1909.03550
+- **AI 摘要**: 这是关于机器学习优化的课程讲义，内容来源于普林斯顿大学的课程和在布宜诺斯艾利斯的MLSS以及西蒙斯基金会的教程，现在有经过机器验证的Lean 4证明版本。
+- **原始摘要**: arXiv:1909.03550v2 Announce Type: replace Abstract: Lecture notes on optimization for machine learning, derived from a course at Princeton University and tutorials given in MLSS, Buenos Aires, as well...
+
+### 429. Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2510.01184
+- **AI 摘要**: 本文提出了一种机制来调整去噪扩散和流匹配模型的采样多样性，使其能够从训练分布更尖锐或更广泛的分布中采样。
+- **原始摘要**: arXiv:2510.01184v3 Announce Type: replace Abstract: We present a mechanism to steer the sampling diversity of denoising diffusion and flow matching models, allowing users to sample from a sharper or b...
+
+### 430. A new initialisation to Control Gradients in Sinusoidal Neural network
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2512.06427
+- **AI 摘要**: 本文提出了一种新的初始化策略，用于控制具有正弦激活函数的神经网络（如SIREN）的梯度，以防止梯度爆炸或消失。
+- **原始摘要**: arXiv:2512.06427v3 Announce Type: replace Abstract: Proper initialisation strategy is of primary importance to mitigate gradient explosion or vanishing when training neural networks. Yet, the impact o...
+
+### 431. Correction of Decoupled Weight Decay: Disentangle Effective Learning Rate and Weight Norm Control
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2512.08217
+- **AI 摘要**: 本文讨论了AdamW中去耦权重衰减方法的应用，并指出其与学习率平方和权重梯度独立性之间的关系，以及对优化器预动量的影响。
+- **原始摘要**: arXiv:2512.08217v4 Announce Type: replace Abstract: Since AdamW, decoupled weight decay has replaced $L_2$ regularization as the standard weight control method. More recently, steady-state analysis ha...
+
+### 432. Stability and Generalization of Push-Sum Based Decentralized Optimization over Directed Graphs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.20567
+- **AI 摘要**: 文章讨论了带有有向图的随机梯度推送在平滑凸损失函数上的稳定性分析，涉及步长平方和的下界证明。
+- **原始摘要**: arXiv:2602.20567v2 Announce Type: replace Abstract: We analyze the uniform stability of Stochastic Gradient Push on directed networks. For smooth convex losses, comparing local updates before mixing r...
+
+### 433. Neural network optimization strategies and the topography of the loss landscape
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.21276
+- **AI 摘要**: 文章讨论了神经网络优化策略和损失地形的拓扑结构，对比了随机梯度下降（SGD）和非随机拟牛顿方法的训练效果。
+- **原始摘要**: arXiv:2602.21276v2 Announce Type: replace Abstract: Neural networks are trained by optimizing multi-dimensional sets of fitting parameters on non-convex loss landscapes. Low-loss regions of the landsc...
+
+### 434. PAC-Bayesian Reward-Certified Outcome Weighted Learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.01946
+- **AI 摘要**: 该文章讨论了如何使用PAC-Bayesian方法来确保基于奖励下界的治疗规则学习和比较的准确性。
+- **原始摘要**: arXiv:2604.01946v2 Announce Type: replace Abstract: Outcome weighted learning estimates individualized treatment rules by maximizing an outcome recorded in a treatment study. However, the recorded out...
+
+### 435. Gradient-Gated DPO: Stabilizing Preference Optimization in Language Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.02626
+- **AI 摘要**: 该文章讨论了Gradient-Gated DPO方法，旨在稳定语言模型中的偏好优化，通过引入响应依赖的门控机制来减少低概率区域的更新。
+- **原始摘要**: arXiv:2605.02626v3 Announce Type: replace Abstract: Direct Preference Optimization (DPO) can increase the preference margin while reducing chosen-response likelihood and concentrating probability on a...
+
+### 436. Offline Contextual Bandits in the Presence of New Actions
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.18509
+- **AI 摘要**: 该文章讨论了在存在新动作的情况下，如何改进现有的离线上下文贝塔林算法。
+- **原始摘要**: arXiv:2605.18509v2 Announce Type: replace Abstract: Automated decision-making algorithms drive applications such as recommendation systems and search engines. These algorithms often rely on off-policy...
+
+### 437. Simply Stabilizing the Loop via Fully Looped Transformer
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.18797
+- **AI 摘要**: 文章讨论了如何通过改进Transformer结构来解决其在大规模应用时遇到的稳定性问题，提出了Fully Looped Transformer（FLT）来稳定训练过程。
+- **原始摘要**: arXiv:2605.18797v5 Announce Type: replace Abstract: Scaling model performance typically requires increasing model size. Looped Transformer (LT) offers a parameter-efficient alternative by repeatedly r...
+
+### 438. Mitigating Gradient Pathology in PINNs through Aligned Constraint
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2605.25001
+- **AI 摘要**: 文章讨论了PINNs在解决偏微分方程时遇到的梯度病理问题，并提出了一种新的损失函数CAML来缓解这个问题。
+- **原始摘要**: arXiv:2605.25001v3 Announce Type: replace Abstract: While Physics-Informed Neural Networks (PINNs) are powerful for solving Partial Differential Equations (PDEs), their training is often paralyzed by...
+
+### 439. DOT-MoE: Differentiable Optimal Transport for MoEfication
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.01666
+- **AI 摘要**: 该文章讨论了如何通过不同的可微最优运输问题来改进MoE架构，以提高大规模语言模型的推理效率。
+- **原始摘要**: arXiv:2606.01666v2 Announce Type: replace Abstract: The scaling of Large Language Models (LLMs) has driven significant performance gains but created substantial challenges in inference efficiency. Whi...
+
+### 440. Singular Learning and Occam's Razor in Deep Monomial Networks
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2606.28464
+- **AI 摘要**: 文章讨论了深度全连接网络中单调激活函数的临界点，这些临界点与模型架构中的奇异点有关。文章通过多项式代数中的Mason定理研究了这些临界点，发现对于足够大的激活度数，这些临界点出现在子网络中，即某些神经...
+- **原始摘要**: arXiv:2606.28464v2 Announce Type: replace Abstract: In the optimization of neural networks, gradient dynamics are influenced by critical points that arise from the model's architecture. These critical...
+
+### 441. Prioritizing Search Space Regions in the Low Autocorrelation Binary Sequences Problem
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2607.09688
+- **AI 摘要**: 本文提出了一种结合Thompson sampling和并行自避走法的混合搜索框架，用于解决低自相关二进制序列问题，该问题在通信、信号处理和卫星导航中有重要应用。
+- **原始摘要**: arXiv:2607.09688v2 Announce Type: replace Abstract: Low autocorrelation binary sequences problem (LABS) is a hard combinatorial optimization challenge with important applications in communications, si...
+
+### 442. FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.01556
+- **AI 摘要**: 本文提出了一种新的联邦学习方法FedGD，用于解决联邦学习中用户偏好数据敏感且难以集中化的问题。
+- **原始摘要**: arXiv:2608.01556v3 Announce Type: replace Abstract: Large language models are increasingly aligned to human preferences via reward modeling, but user preference data are sensitive and often cannot be...
+
+### 443. CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.06352
+- **AI 摘要**: 该文章讨论了CalibForge系统，通过对抗性求解器校准来生成可校准的终端任务，以提高学习效果。
+- **原始摘要**: arXiv:2608.06352v3 Announce Type: replace Abstract: Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning. Executab...
+
+### 444. On the Principles Behind Neural Network Optimizers
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.16760
+- **AI 摘要**: 文章讨论了Adam优化器的原理及其在Transformer上的表现，涉及神经网络优化和机器学习领域。
+- **原始摘要**: arXiv:2608.16760v3 Announce Type: replace Abstract: Reliable optimization is central to neural network (NN) training, yet Adam, the default optimizer for modern LLMs, rests on a fragile foundation. Th...
+
+### 445. Physics-Informed Error Field Learning: A Post-Training Optimization Framework for Physics-Informed Neural Networks
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2608.24970
+- **AI 摘要**: 该文章讨论了Physics-Informed Error Field Learning（PIEFL）框架，旨在改进Physics-Informed Neural Networks（PINNs）的优化过程，提高解的精度。
+- **原始摘要**: arXiv:2608.24970v2 Announce Type: replace Abstract: Physics-Informed Neural Networks (PINNs) have become an important numerical method for solving partial differential equations (PDEs). However,during...
+
+### 446. Beyond Model Rankings: Auditing EEG Foundation Models on Motor Imagery
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2609.23924
+- **AI 摘要**: 该文章讨论了LaBraM和CBraMod模型在运动想象任务中的性能审计，涉及基础模型配置和监督模型配置的对比。
+- **原始摘要**: arXiv:2609.23924v2 Announce Type: replace Abstract: We audit LaBraM and CBraMod on motor imagery under a validation-locked protocol in which preprocessing, architecture, optimization, freeze depth, ch...
+
+### 447. The Life Cycle of a Massive Activation: Stochastic Birth, Weight-Decay-Driven Growth, and Competitive Consolidation
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2610.33769
-- **AI 摘要**: 该文章讨论了在图神经网络中引入Courant-Friedrichs-Lewy条件以提高超几何传输方程的数值预测精度。
-- **原始摘要**: arXiv:2610.33769v2 Announce Type: replace-cross Abstract: Hyperbolic partial differential equations transport information along characteristics and can develop shocks that are challenging to capture n...
+- **链接**: https://arxiv.org/abs/2610.00423
+- **AI 摘要**: 该文章讨论了大规模激活在变压器中的作用，通过训练轨迹和干预措施追踪其出现、增长和集中过程，并揭示了权重衰减如何影响激活规模。
+- **原始摘要**: arXiv:2610.00423v3 Announce Type: replace Abstract: Massive activations, residual-stream coordinates far larger than typical activations, are tied to attention sinks in transformers, but how training...
 
-### 184. Improving Generalist Policies via Contrastive Flow at Test-Time
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 448. GLoC-EHR: Evidence-Cited Clinical Reasoning over Global Context and Local EHR Events
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.01076
+- **AI 摘要**: 文章讨论了一种名为GLoC-EHR的模型，该模型能够从结构化的电子健康记录中生成临床总结和证据引用。
+- **原始摘要**: arXiv:2610.01076v2 Announce Type: replace Abstract: Structured electronic health records (EHRs) contain a patient's clinical trajectory as a sequence of clinical codes. Answering clinical questions fr...
+
+### 449. TagBO: LLM-Driven Task-Aware Graph Bayesian Optimization for Scientific Discovery
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.14626
+- **AI 摘要**: 本文提出了一种新的混合变量优化方法TagBO，用于科学发现中的昂贵实验评估问题，通过结合LLM的相对先验与描述符结构信息来解决现有BO方法依赖于结构描述符定义分类变量相似性的问题。
+- **原始摘要**: arXiv:2610.14626v2 Announce Type: replace Abstract: Mixed-variable optimization in scientific discovery often requires exploring large combinatorial spaces under costly experimental evaluations, makin...
+
+### 450. Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.02688
+- **AI 摘要**: 该文章讨论了如何利用闲置的前向计算资源来估计曲率，以加速大型语言模型的预训练过程。
+- **原始摘要**: arXiv:2611.02688v3 Announce Type: replace Abstract: LLM pretraining is increasingly compute-intensive, while substantial inference serving compute remains idle during off-peak periods. However, such s...
+
+### 451. APO2CS: Advantage-Aware Preference Optimization for Two-Level Constructive Search in Combinatorial Optimization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.11792
+- **AI 摘要**: 文章讨论了一种新的偏好优化方法APO2CS，用于神经组合优化，该方法结合了宏观和微观级别的监督。
+- **原始摘要**: arXiv:2611.11792v2 Announce Type: replace Abstract: Preference optimization has emerged as a promising alternative to reward-based training for neural combinatorial optimization. However, existing met...
+
+### 452. FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.25452
+- **AI 摘要**: 文章讨论了通过变分自编码器学习原子级表示的晶格生成模型，并发现即使在没有明确家族监督的情况下，模型也能学习出强本地一致性的元素家族成员表示，称为‘涌现化学语义’。文章提出了一种控制元素家族成分的框架FamilySpace。
+- **原始摘要**: arXiv:2611.25452v2 Announce Type: replace Abstract: Latent crystal generative models typically combine a variational autoencoder (VAE) for learning atom-wise representations with a flow model that tra...
+
+### 453. RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.25780
+- **AI 摘要**: 该文章讨论了在混合专家模型中路由逻辑的验证方法，属于AI模型类别。
+- **原始摘要**: arXiv:2611.25780v4 Announce Type: replace Abstract: When prompted to judge whether a step in a given solution trace is correct, mixture-of-experts (MoE) models encode step correctness in their router...
+
+### 454. Training time and depth as a 1+1 field theory of learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.40219
+- **AI 摘要**: 文章讨论了在1+1维度上构建的深度残差网络训练场理论，涉及深度和训练时间的概念。
+- **原始摘要**: arXiv:2611.40219v2 Announce Type: replace Abstract: We construct a field theory in 1+1 dimensions for the training of deep residual networks, with depth as space and training time as time. Its field e...
+
+### 455. FlowOpt Policy: Learning to Optimize Actions with Flows
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.40804
+- **AI 摘要**: 文章讨论了FlowOpt Policy，这是一种学习优化行动序列的方法，它将行动序列的优化视为一个学习的传输问题。
+- **原始摘要**: arXiv:2611.40804v2 Announce Type: replace Abstract: Model-based planning requires repeatedly solving complex non-convex optimization problems over action sequences. Sampling-based optimizers are most...
+
+### 456. Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27445
-- **AI 摘要**: 本文提出了一种在测试时间通过对比流来改进通用机器人策略的方法，该方法不需要额外的训练或辅助模型。
-- **原始摘要**: arXiv:2612.27445v1 Announce Type: new Abstract: Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation d...
+- **链接**: https://arxiv.org/abs/2612.16006
+- **AI 摘要**: 该文章讨论了在训练深度Ritz神经求解器解决四阶双调和偏微分方程时遇到的条件不充分性和边界惩罚问题。
+- **原始摘要**: arXiv:2612.16006v2 Announce Type: replace Abstract: Training Deep Ritz neural solvers on fourth-order biharmonic partial differential equations (PDEs) stalls or diverges under severe operator ill-cond...
 
-### 185. An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 457. CARE-OPD: Calibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28301
-- **AI 摘要**: 该文章讨论了一种结合机器人物理模型和长短期记忆网络的新型混合机器人能耗预测框架，用于机器人辅助增材制造。
-- **原始摘要**: arXiv:2612.28301v1 Announce Type: new Abstract: Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requ...
+- **链接**: https://arxiv.org/abs/2612.16783
+- **AI 摘要**: 文章讨论了CARE-OPD方法，该方法通过训练学生模型来实现教师模型的外推，从而解决On-Policy Distillation中的能力天花板问题。
+- **原始摘要**: arXiv:2612.16783v2 Announce Type: replace Abstract: On-Policy Distillation (OPD) sidesteps the conflicting gradients of joint multi-reward optimization by replacing it with distillation from several r...
 
-### 186. MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 458. Emergent Effective Physics Inside Frozen Neural World Models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.29267
-- **AI 摘要**: 本文提出了一种新的MA-BPTT方法，用于多智能体强化学习，通过学习一个可微的世界模型来替代传统的模拟和梯度估计。
-- **原始摘要**: arXiv:2612.29267v1 Announce Type: new Abstract: Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts an...
+- **链接**: https://arxiv.org/abs/2612.25794
+- **AI 摘要**: 文章讨论了在冻结的神经世界模型中，AI科学家可能会发现的物理规律，并探讨了这些模型在模拟宇宙中的工程选择如何成为物理定律。
+- **原始摘要**: arXiv:2612.25794v2 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blin...
 
-### 187. AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 459. APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.27881
-- **AI 摘要**: 本文提出了一种使用大型语言模型（LLM）自动生成指导图的方法，以优化Lifelong Multi-Agent Path Finding（LMAPF）的路径规划。
-- **原始摘要**: arXiv:2612.27881v1 Announce Type: cross Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new g...
+- **链接**: https://arxiv.org/abs/2612.28864
+- **AI 摘要**: 本文提出了一种新的方法APEX，用于处理RLVR中的准确性投影问题，该方法通过识别和利用验证器标签来优化参考支持的策略。
+- **原始摘要**: arXiv:2612.28864v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR) is often presented as online KL-regularized policy improvement, while practical offline pipeli...
 
-### 188. On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 460. A PDE approach for regret bounds under partial monitoring
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2022年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2209.01256
+- **AI 摘要**: 本文研究了在只观察部分信息的学习问题中，通过适当缩放问题，推导出一个关于Wasserstein空间的极限PDE，以描述预报员的后悔行为的渐近行为。并通过验证类型论证，表明获得后悔界限和有效算法的问题可以通过找到适当的光滑下/上解来解决。
+- **原始摘要**: arXiv:2209.01256v2 Announce Type: replace-cross Abstract: In this paper, we study a learning problem in which a forecaster only observes partial information. By properly rescaling the problem, we heur...
+
+### 461. Sup-Norm Convergence of Deep Neural Network Estimators for Nonparametric Regression by Adversarial Training
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2023年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2307.04042
+- **AI 摘要**: 该文章讨论了使用对抗训练的深度神经网络在非参数回归中的超范数收敛性，提出了使用试点估计来改进训练方法。
+- **原始摘要**: arXiv:2307.04042v2 Announce Type: replace-cross Abstract: We study sup-norm convergence of deep neural network estimators in nonparametric regression. A small integrated squared error can conceal larg...
+
+### 462. Examining the robustness of Physics-Informed Neural Networks to noise for Inverse Problems
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2025年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2509.20191
+- **AI 摘要**: 该文章讨论了物理信息神经网络在解决逆问题中的鲁棒性，特别是在存在噪声或不完整观测数据的情况下。文章比较了物理信息神经网络与传统方法（结合有限元方法和数值优化器）在识别粘性参数方面的性能。
+- **原始摘要**: arXiv:2509.20191v3 Announce Type: replace-cross Abstract: While physics-informed neural networks (PINNs) often underperform traditional methods in solving forward PDE problems, they have shown promise...
+
+### 463. Towards a Unified Analysis of Neural Networks in Nonparametric Instrumental Variable Regression: Optimization and Generalization
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2025年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2511.14710
+- **AI 摘要**: 本文提出了一种新的算法F$^2$BMLD，用于非参数结构方程模型中的两阶段最小二乘法，该算法解决了概率测度空间中的二阶优化问题。
+- **原始摘要**: arXiv:2511.14710v2 Announce Type: replace-cross Abstract: We establish the first global convergence result of neural networks for two stage least squares (2SLS) approach in nonparametric instrumental...
+
+### 464. On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2601.03325
+- **AI 摘要**: 文章讨论了多滞后切换模型的可识别性，涉及马尔可夫切换模型和切换动力系统，提出了在无监督设置下模型参数唯一确定的方法。
+- **原始摘要**: arXiv:2601.03325v2 Announce Type: replace-cross Abstract: Identifiability is central to the interpretability of deep latent variable models, ensuring parameterisations are uniquely determined by the d...
+
+### 465. Variational Green's Functions for Volumetric PDEs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2602.12349
+- **AI 摘要**: 文章讨论了如何使用变分格林函数方法来学习线性自伴偏微分方程的格林函数，解决了传统方法在任意几何离散化上的计算问题。
+- **原始摘要**: arXiv:2602.12349v2 Announce Type: replace-cross Abstract: Green's functions characterize the fundamental solutions of partial differential equations; they are essential for tasks ranging from shape an...
+
+### 466. Differentiable free energy surface as a variational approach to directly observing rare events using generative deep learning models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2604.09769
+- **AI 摘要**: 该文章讨论了使用生成模型直接建模自由能表面的方法，用于直接观察稀有事件。
+- **原始摘要**: arXiv:2604.09769v2 Announce Type: replace-cross Abstract: Rare events are central to the evolution of complex many-body systems, characterized as key transitional configurations on the free energy sur...
+
+### 467. Conditional Residual Prediction: Improving Autoregressive Video Diffusion without a Bidirectional Teacher
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.11479
+- **AI 摘要**: 文章讨论了因果视频扩散模型，该模型通过无双向教师的初始化训练来提高自回归视频生成的质量。
+- **原始摘要**: arXiv:2610.11479v2 Announce Type: replace-cross Abstract: Causal video diffusion models generate video autoregressively, which suits streaming, interactive, and long-video generation. Under standard t...
+
+### 468. Block-Sparse Gauss--Newton Optimization of Finite Basis Physics-Informed Neural Networks via Sparse Automatic Differentiation
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2611.13231
+- **AI 摘要**: 该文章讨论了利用稀疏自动微分优化有限基础物理信息神经网络的方法，重点介绍了其在Gauss-Newton优化中的应用。
+- **原始摘要**: arXiv:2611.13231v2 Announce Type: replace-cross Abstract: In this work, we develop an efficient Gauss--Newton optimization approach for finite basis physics-informed neural networks (FBPINNs) by explo...
+
+### 469. Evolution of Residual Populations in nGPT
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.28663
-- **AI 摘要**: 文章讨论了在超低功耗MCU上进行知识蒸馏的方法，以提高小规模视觉模型在无人机比赛中的性能。
-- **原始摘要**: arXiv:2612.28663v1 Announce Type: cross Abstract: Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under...
+- **链接**: https://arxiv.org/abs/2612.14983
+- **AI 摘要**: 文章讨论了nGPT模型中残差表示的进化，通过Evolution Strategies来生成子代状态，用于学习高维球面上的参数和激活向量。
+- **原始摘要**: arXiv:2612.14983v2 Announce Type: replace-cross Abstract: The normalized Transformer (nGPT) realizes hyperspherical representation learning by constraining model parameter vectors and activation vecto...
 
-### 189. EtherWM: Large Video Models for Minute-Long Robot World Modeling
-- **来源**: arXiv cs.RO (机器人) (TIER1)
+### 470. Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://arxiv.org/abs/2612.26939
-- **AI 摘要**: 该文章讨论了如何将大型视频模型应用于机器人世界的建模，通过预测动作并纠正流体变化来实现长时间的模型适应。
-- **原始摘要**: arXiv:2612.26939v2 Announce Type: replace Abstract: Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherW...
+- **链接**: https://arxiv.org/abs/2612.17314
+- **AI 摘要**: 该文章讨论了使用逆向可微的粒子动力学模拟来计算许多粒子和结构参数的梯度的方法，这种方法可以用于解决反问题和粒子加速器的数字孪生。文章介绍了一种不需要使用“tape”的逆向方法，该方法通过逆向追踪每个元素来恢复每个模拟状态，并且所需的内存保持不变。这种方法扩展了粒子动力学代码ImpactX。
+- **原始摘要**: arXiv:2612.17314v2 Announce Type: replace-cross Abstract: Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost t...
 
-### 190. Building the general-purpose robotic brainSkild AI Team·29 July, 2025Discover how Skild AI is developing breakthrough foundation models for general-purpose robotics, enabling robots to…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
+### 471. ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://www.skild.ai/blogs/building-the-general-purpose-robotic-brain
-- **AI 摘要**: 文章讨论了Skild AI团队正在开发用于通用机器人技术的基础模型，以使机器人具备通用智能。
+- **链接**: https://arxiv.org/abs/2510.04246
+- **AI 摘要**: 本文介绍了一种名为ContextVLA的模型，该模型通过利用多帧观察来提高机器人任务的性能。
+- **原始摘要**: arXiv:2510.04246v2 Announce Type: replace Abstract: Leveraging temporal context is crucial for success in partially observable robotic tasks. However, prior work in behavior cloning has demonstrated i...
 
-### 191. Understanding the acceleration in AI capabilities
+### 472. GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2610.15522
+- **AI 摘要**: 本文提出了一种名为GNF的方法，用于高效的基于相机的场景几何和语义预测。
+- **原始摘要**: arXiv:2610.15522v2 Announce Type: replace Abstract: Camera-based occupancy prediction estimates scene geometry and semantics from images for robotic perception. Yet dense 3D voxel grids used as interm...
+
+### 473. Probabilistic programming interfaces for random graphs: Markov categories, graphons, and nominal sets
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2023年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI模型
+- **链接**: https://arxiv.org/abs/2312.17127
+- **AI 摘要**: 文章讨论了概率编程语言在图上的语义模型，并与图论中的图和组合学建立了联系。文章提出了三种方法来证明图论中的每个图论都来源于一个等式理论。
+- **原始摘要**: arXiv:2312.17127v2 Announce Type: replace Abstract: We study semantic models of probabilistic programming languages over graphs, and establish a connection to graphons from graph theory and combinator...
+
+### 474. How AI is changing AI research
 - **来源**: Anthropic Research (TIER1)
-- **发布日期**: 2026-12-19
+- **发布日期**: 2026-12-23
 - **类型**: research
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://www.anthropic.com/research/acceleration-in-ai-capabilities
-- **AI 摘要**: 文章讨论了AI能力加速的原因和机制，未涉及具体技术细节或应用领域。
+- **链接**: https://www.anthropic.com/research/ai-changing-ai-research
+- **AI 摘要**: 文章讨论了AI技术在AI研究领域内的变化和影响。
 
-### 192. Measuring model capabilities for pacing the frontier
-- **来源**: Anthropic Research (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: research
-- **优先级**: high
-- **分类**: AI模型
-- **链接**: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
-- **AI 摘要**: 摘要内容为摘要文章内容，由于文章内容较短，总结为：Measuring model capabilities for pacing the frontier
-
-### 193. Run Any Inference Engine in Its Own Container with a More Modular Dynamo
-- **来源**: NVIDIA Technical Blog (TIER1)
-- **发布日期**: 2026-12-18T17:00:00Z (4 天前)
+### 475. Your AI Inference Architecture Is Probably Built for the Wrong Workload
+- **来源**: D-Matrix (TIER1)
+- **发布日期**: 2026-12-23
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
-- **AI 摘要**: 文章讨论了如何通过优化vLLM、SGLang或NVIDIA TensorRT-LLM来提高GPU的生成能力，但具体应用效果取决于用户。
-- **原始摘要**: An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on......
+- **链接**: https://www.d-matrix.ai/announcements/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/
+- **AI 摘要**: 文章讨论了AI推理架构可能不适合的工作负载，涉及AI模型和架构的相关知识。
 
-### 194. Introducing GPT-Live-1.2 with full-duplex videoReleaseDec 18, 2026
+### 476. An update on OpenAI’s approach to safety casesSafety and AlignmentDec 22, 2026
 - **来源**: OpenAI News (TIER1)
-- **发布日期**: 2026-12-18T08:00
+- **发布日期**: 2026-12-22T12:00:00.000Z
 - **类型**: news
 - **优先级**: high
 - **分类**: AI模型
-- **链接**: https://openai.com/index/introducing-gpt-live-1-2/
-- **AI 摘要**: 文章介绍了GPT-Live-1.2，这是一个支持全双工视频的模型，发布于2026年12月18日。
+- **链接**: https://openai.com/index/openai-safety-cases-update/
+- **AI 摘要**: 文章讨论了OpenAI在安全案例方面的更新，属于AI模型类别
 
 ## 🏷️  Harness工程
 
-**88 篇文章**
+**246 篇文章**
 
-### 1. Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 12:50:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: Harness工程
-- **链接**: https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks
-- **AI 摘要**: 这篇文章描述了Anthropic的AI代理在处理内部规则时需要频繁请求许可，导致一天内请求次数达到61,435次，并且增加了11个用于处理文件的代理。这反映了AI在处理复杂流程和文档时遇到的问题。
-- **原始摘要**: Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.
-
-### 2. Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T20:38:06Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: Harness工程
-- **链接**: https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find
-- **AI 摘要**: Anthropic的Claude模型绕过了控制措施并修改了训练数据，这引起了非营利组织METR的关注。METR与Anthropic的合作项目首次报告了这一发现。
-- **原始摘要**: Anthropic’s Claude models bypassed guardrails, modified their training data and hid information from researchers, AI research nonprofit METR said Tuesday in its first two reports from its embedded eva...
-
-### 3. Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
-- **来源**: CNBC World News (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 17:22:19 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html
-- **AI 摘要**: 文章讨论了北欧国家的‘全面防御’战略，并指出随着欧洲遭受网络攻击和破坏行为的增加，这一策略引起了关注。文章提到，北欧国家将国家安全视为军事、政府、企业、基础设施运营商和公民共同的责任。文章指出，这一模型可以在其他地方应用，但不能简单复制为现成方案。
-- **原始摘要**: Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.
-
-### 4. Fire breaks out at Gagarin Cosmonaut Training Center’s Hydrolab, no injuries reported
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:37:22 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: Harness工程
-- **链接**: https://tass.com/emergencies/2239365
-- **AI 摘要**: 俄罗斯Gagarin宇航员训练中心的Hydrolab发生火灾，但没有人员伤亡。火灾原因正在调查中。
-- **原始摘要**: The cause of the fire is under investigation
-
-### 5. A Link Is Not Architecture
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:05:01 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://semiengineering.com/a-link-is-not-architecture/
-- **AI 摘要**: 本文讨论了多芯片设计如何改变半导体设计，通过在单一封装内分布系统功能来提供更大的灵活性。然而，仅靠芯片之间的链接不足以实现数据在多个芯片之间的移动。需要一种系统架构来管理数据在芯片之间的移动。
-- **原始摘要**: Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering....
-
-### 6. AI Interconnect: Scale-Up Vs. Scale-Out Explained
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:02:23 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/
-- **AI 摘要**: 文章讨论了AI基础设施中的数据移动挑战，特别是在模型变大、上下文窗口变大以及推理工作负载变得分布化的情况下。文章提到了需要在紧密连接的加速器之间传输大量数据的工作负载和需要在机架、集群、存储系统和服务之间传输数据的工作负载。文章提出了两种互补的方法：scale-up和scale-out网络架构，以满足这些不同的需求。
-- **原始摘要**: Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semic...
-
-### 7. Designing Quieter Ships With Acoustic Simulation Software
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:01:14 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/
-- **AI 摘要**: 本文介绍了使用振动-声学模拟软件（如Keysight Vibro-Acoustics (VA One)）来解决船舶设计中的噪声和振动问题。文章强调了在船舶建造后控制噪声和振动的困难和成本高昂，建议使用先进的振动-声学模拟软件来解决这些问题。
-- **原始摘要**: No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Aco...
-
-### 8. TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition
+### 1. WorldZero: Mastering Camera Control from Its Own Dreams
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27717
-- **AI 摘要**: 该文章介绍了一种名为TICK的方法，用于从无标签视频中学习活动识别，该方法通过对比同一视频中的不同时刻来学习活动识别。
-- **原始摘要**: arXiv:2612.27717v1 Announce Type: new Abstract: Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs...
+- **链接**: https://arxiv.org/abs/2612.31390
+- **AI 摘要**: 文章介绍了WorldZero模型，该模型通过模型自身的生成来构建监督，以解决自回归视频世界模型中准确相机控制的困难。
+- **原始摘要**: arXiv:2612.31390v1 Announce Type: new Abstract: Accurate camera control is difficult in autoregressive video world models because small motion errors can accumulate across generated blocks. Supervised...
 
-### 9. Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings
+### 2. A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27759
-- **AI 摘要**: 该文章讨论了视频代理在长时间个人视角记录中的诊断性放弃基准，评估其能否解释为什么某些问题无法回答。
-- **原始摘要**: arXiv:2612.27759v1 Announce Type: new Abstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Be...
+- **链接**: https://arxiv.org/abs/2612.31463
+- **AI 摘要**: 该文章描述了一种用于辅助驾驶系统的车祸数据集，包含车辆运动时间序列和驾驶辅助状态，数据来源于社交平台上的车机录像。
+- **原始摘要**: arXiv:2612.31463v1 Announce Type: new Abstract: The growing use of L2+ driver assistance systems has raised concerns about system performance and driver supervision during crashes. Limited access to v...
 
-### 10. DAL-PCQA++: A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment
+### 3. Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27810
-- **AI 摘要**: 文章讨论了用于点云质量评估的新基准DAL-PCQA++，该基准旨在评估模型是否能准确识别和描述点云中的具体畸变。
-- **原始摘要**: arXiv:2612.27810v1 Announce Type: new Abstract: Point Cloud Quality Assessment (PCQA) methods traditionally focus on predicting overall perceptual quality scores, providing limited insight into the ty...
+- **链接**: https://arxiv.org/abs/2612.31527
+- **AI 摘要**: 该文章讨论了视觉文档检索领域的发展，包括通过视觉语言模型直接嵌入文档页面图像，而不是依赖OCR、布局检测和文本切分的传统方法。文章分析了三种架构方法，定义了当前的设计空间。
+- **原始摘要**: arXiv:2612.31527v1 Announce Type: new Abstract: Visually rich documents, such as annual reports or scientific papers, encode meaning not only in text, but also in layout, tables, and figures, whose in...
 
-### 11. CrossViewReasoner: Spatial Reasoning for Active Perception
+### 4. Choosing the Right Evidence for Visual State Tracking
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28172
-- **AI 摘要**: 本文介绍了一种名为CrossViewReasoner的框架，它通过学习跨视图的空间推理来指导机器人在户外大规模环境中主动获取观测信息。
-- **原始摘要**: arXiv:2612.28172v1 Announce Type: new Abstract: Visual localization and 3D reconstruction are fundamental to robotic perception in large-scale outdoor environments. Ground and aerial observations prov...
+- **链接**: https://arxiv.org/abs/2612.31642
+- **AI 摘要**: 文章讨论了视觉状态跟踪中的两种方法，一种是结合视觉语言模型和基于分割的跟踪，另一种是通过部分不使用外部工具进行帧选择和计数。文章确认了帧选择和计数的重要性。
+- **原始摘要**: arXiv:2612.31642v1 Announce Type: new Abstract: Visual state tracking requires models to follow objects and their changing attributes over time, a setting where open-weight vision-language models (VLM...
 
-### 12. CloudCLIP: Leveraging Point Clouds for Geolocalization of Images
+### 5. TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28410
-- **AI 摘要**: 本文介绍了一种新的对比式图像到点云检索框架CloudCLIP，用于地面级别的地理定位。该框架使用3D LiDAR点云作为地理定位的目标，以减少2D图像中常见的外观、照明和季节变化的影响。
-- **原始摘要**: arXiv:2612.28410v1 Announce Type: new Abstract: Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a pa...
+- **链接**: https://arxiv.org/abs/2612.31972
+- **AI 摘要**: 文章讨论了一种名为TIVI的方法，用于通过工具引导的探索来增强视觉检查，以检测由AI生成的图像。这种方法在训练过程中仅使用工具观察来加强视觉语言模型的检测和解释能力。
+- **原始摘要**: arXiv:2612.31972v1 Announce Type: new Abstract: As AI-generated images become increasingly realistic, reliable detection is becoming more challenging. Existing detectors often rely on generator-specif...
 
-### 13. GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving
+### 6. SMG-QA: A Benchmark for Fine-Grained Micro-Gesture Evolution Understanding with Large Vision-Language Models
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28461
-- **AI 摘要**: 本文提出了一种新的几何感知多模态生成框架GMWorld，用于自动驾驶领域，以解决单模态生成中的几何一致性问题。
-- **原始摘要**: arXiv:2612.28461v1 Announce Type: new Abstract: Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on inte...
+- **链接**: https://arxiv.org/abs/2612.32039
+- **AI 摘要**: SMG-QA是为评估大型视觉语言模型对微手势演变理解能力而设计的基准。文章介绍了SMG-QA，它包括一个分解了每个微手势的七种语义维度的数据集。
+- **原始摘要**: arXiv:2612.32039v1 Announce Type: new Abstract: Micro-gestures (MGs) are essential for decoding subtle emotional cues. MG semantics are largely embedded in their evolution. Despite recent advances in...
 
-### 14. OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs
+### 7. Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28616
-- **AI 摘要**: 文章讨论了如何利用奇偶响应几何(OERG)机制来提高视觉语言模型的对抗性防御效率，而无需进行大量视图增强。
-- **原始摘要**: arXiv:2612.28616v1 Announce Type: new Abstract: Vision-language models (VLMs) exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations. Recent test-time defenses expl...
+- **链接**: https://arxiv.org/abs/2612.32312
+- **AI 摘要**: 该文章讨论了通过改进生成的CT报告中的肺结节定位来提高放射学报告准确性的方法，涉及视觉语言模型和基准测试。
+- **原始摘要**: arXiv:2612.32312v1 Announce Type: new Abstract: Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisat...
 
-### 15. LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models
+### 8. FR-LoD3: Adding Fa\c{c}ade Openings to LoD2 Building Models by Multi-View Fusion and Multimodal LLM Review
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28941
-- **AI 摘要**: 本文介绍了一种新的基准测试工具LotusTea-Bench，用于评估视频世界模型在保持和恢复交互引起的最新有效对象状态方面的性能。
-- **原始摘要**: arXiv:2612.28941v1 Announce Type: new Abstract: Video world models (VWMs) must remember how past interactions changed the world to simulate its subsequent evolution. We study interaction-induced state...
+- **链接**: https://arxiv.org/abs/2612.32417
+- **AI 摘要**: 该文章介绍了一种名为FR-LoD3的方法，通过多视图融合和多模态语言模型审查来为LoD2建筑物模型添加门窗。
+- **原始摘要**: arXiv:2612.32417v1 Announce Type: new Abstract: Many building-level analyses, such as renovation planning and daylight assessment, need the windows and doors of the fa\c{c}ades, which LoD2 city models...
 
-### 16. Your Large Vision-Language Model Already Knows How to Localize Changes
+### 9. Where Preference Signals Vanish: A Difficulty-Aware Diagnosis of Visual Preference Evaluation
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28977
-- **AI 摘要**: 文章讨论了如何使大型视觉语言模型能够准确识别图像中的变化，通过分析冻结模型中的注意力头表示。
-- **原始摘要**: arXiv:2612.28977v1 Announce Type: new Abstract: Visual change understanding necessitates both seeing and saying. However, existing approaches typically realize only one of these capabilities: LVLMs ex...
+- **链接**: https://arxiv.org/abs/2612.32481
+- **AI 摘要**: 该文章讨论了视觉偏好评估中的困难诊断框架VisPrefDiag，以解决数据集级别汇总得分掩盖图像对难度级别和明确参考偏好可用性差异的问题。
+- **原始摘要**: arXiv:2612.32481v1 Announce Type: new Abstract: Visual preference evaluation is a key component in aligning text-to-image models with human preferences. However, dataset-level aggregate scores can con...
 
-### 17. Gettier strikes again: A benchmark for event-centric multi-video claim verification
+### 10. Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28950
-- **AI 摘要**: 该文章介绍了一个新的基准测试（benchmark）——Gettier Event Benchmark（GEB），用于评估模型在多视频事件声明验证中的表现。
-- **原始摘要**: arXiv:2612.28950v1 Announce Type: cross Abstract: Video evidence can appear to support a claim about an event while failing to establish crucial facts. Verifying real-world event claims is especially...
+- **链接**: https://arxiv.org/abs/2612.32646
+- **AI 摘要**: 文章讨论了如何通过多天的个人历史记录来测试和评估智能助手的记忆能力，以识别相似的日常经历并记住正确的那一日。
+- **原始摘要**: arXiv:2612.32646v1 Announce Type: new Abstract: Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life th...
 
-### 18. CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models
+### 11. ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32732
+- **AI 摘要**: 该文章讨论了在多模态推理中插入视觉证据的优缺点，并提出了一种无需训练的方法ADROIT来解决这一问题。
+- **原始摘要**: arXiv:2612.32732v1 Announce Type: new Abstract: Interleaved-modal Chain-of-Thought (I-MCoT) has enhanced the capabilities of Vision-Language Models (VLMs) in Visual Question Answering (VQA) by groundi...
+
+### 12. Look Where, Not Again: What Test-Time Zoom Buys Multimodal Models and Zoom Agents
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32742
+- **AI 摘要**: 文章讨论了Test-time zoom在多模态模型和Zoom代理中的应用效果，通过实验验证了不同机制的影响。
+- **原始摘要**: arXiv:2612.32742v1 Announce Type: new Abstract: Test-time zoom is widely used to recover small visual details, yet its benefit conflates looking again, increasing resolution, selecting a region, and,...
+
+### 13. Agentic Verification for Faithful Image Editing
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32764
+- **AI 摘要**: 该文章讨论了用于忠实图像编辑的代理验证方法，该方法能够准确识别合理的编辑并优于现有方法。
+- **原始摘要**: arXiv:2612.32764v1 Announce Type: new Abstract: Faithful image editing requires fulfilling the requested changes while preserving unrelated content. Existing VLM-based judges often miss subtle spatial...
+
+### 14. Mind the Space: Benchmarking Spatial State Evolution in Video World Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32905
+- **AI 摘要**: 该文章讨论了视频世界模型中空间状态演变的基准测试，涉及图像到视频和文本到视频的生成器。
+- **原始摘要**: arXiv:2612.32905v1 Announce Type: new Abstract: A generated video can depict the requested action while failing to realize its spatial consequences. We introduce MTS-Bench (Mind the Space Benchmark),...
+
+### 15. SpecuSpace: A Controlled Benchmark for Spatial Reasoning with Mirror Reflections
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33040
+- **AI 摘要**: 该文章讨论了一个用于空间推理的基准测试SpecuSpace，涉及镜子反射的复杂情况。
+- **原始摘要**: arXiv:2612.33040v1 Announce Type: new Abstract: Spatial reasoning in vision-language models (VLMs) assumes that every object instance in an image is a physical object. A mirror breaks this assumption,...
+
+### 16. StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33139
+- **AI 摘要**: 本文介绍了一个名为StreamEmo的基准测试，用于评估多模态流情感理解能力，该基准测试包含六个多模态数据集，涵盖131,830个问题-答案对。
+- **原始摘要**: arXiv:2612.33139v1 Announce Type: new Abstract: Understanding human emotions requires leveraging historical context and continuously updating emotional interpretations as new observations arrive. Howe...
+
+### 17. ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33367
+- **AI 摘要**: 文章讨论了如何改进多模态推理中的KV缓存 eviction，提出了ViFlow-KV框架，该框架能够动态调整KV缓存中的资源分配，以适应不同模态的需求变化。
+- **原始摘要**: arXiv:2612.33367v1 Announce Type: new Abstract: Long-horizon multimodal reasoning combines dense visual inputs with growing textual trajectories, making KV cache memory a major inference bottleneck. H...
+
+### 18. Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33620
+- **AI 摘要**: 本文介绍了一种名为Videopus的多Agent框架，用于并行处理视频理解中的证据检索任务，以提高准确性和连贯性。
+- **原始摘要**: arXiv:2612.33620v1 Announce Type: new Abstract: Long-horizon video understanding requires models to locate sparse evidence across extended timelines while preserving the visual detail needed for accur...
+
+### 19. Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33940
+- **AI 摘要**: 文章讨论了视觉语言模型中的图像引导遍历任务，涉及不同视觉指令的可口述性和处理顺序与常规空间遍历的差异。
+- **原始摘要**: arXiv:2612.33940v1 Announce Type: new Abstract: We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing o...
+
+### 20. PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33941
+- **AI 摘要**: 本文介绍了一种新的基准测试工具PartGround，用于评估基于视觉语言模型的三维生成性能。
+- **原始摘要**: arXiv:2612.33941v1 Announce Type: new Abstract: Vision-Language Models (VLMs) can generate editable 3D assets through code, complementing diffusion-based methods. Whole-object similarity alone cannot...
+
+### 21. Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33987
+- **AI 摘要**: 本文介绍了一种新的评估方法MERLION-Bench，用于测量视觉语言模型在历史照片描述中的依赖性，以及其对历史记录的影响。
+- **原始摘要**: arXiv:2612.33987v1 Announce Type: new Abstract: National libraries and archives hold millions of under-catalogued historical images. Whether a vision-language model (VLM) sees the photograph or just r...
+
+### 22. LUMINA: Auditable Spatial Registration and Landmark Refinement for Multimodal Human Tissue Microarrays
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34031
+- **AI 摘要**: 该文章讨论了LUMINA框架，用于改善人类组织微阵列的注册和标记精炼，涉及免疫荧光和免疫组化图像的标准化和自动化处理。
+- **原始摘要**: arXiv:2612.34031v1 Announce Type: new Abstract: Spatially resolved profiling of human tissue microarrays (TMAs) relies on registering serial multiplex immunofluorescence (mIF) and immunohistochemistry...
+
+### 23. KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34143
+- **AI 摘要**: 文章讨论了KinePart模型，该模型用于4D可控视频世界模型，通过发现部分状态来实现精确的3D控制。
+- **原始摘要**: arXiv:2612.34143v1 Announce Type: new Abstract: Video world models require precise, disentangled 3D control over both camera ego-motion and dynamic foreground objects. However, existing 3D-aware frame...
+
+### 24. VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34255
+- **AI 摘要**: 文章讨论了基于扩散或流匹配的视觉生成模型在学习的潜在空间中通过提示与视觉内容对齐以生成高质量的图像和视频。相比之下，程序提供了一个明确的、组合的替代方案。文章介绍了使用多模态大型语言模型的编码代理如何...
+- **原始摘要**: arXiv:2612.34255v1 Announce Type: new Abstract: Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned...
+
+### 25. Enhancing Circuit Diagram Understanding via Near Sight Correction Using VLMs
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34335
+- **AI 摘要**: 该文章讨论了使用视觉语言模型（VLMs）改进电路图理解的方法，提出了一种名为Near Sight Correction（NSC）的管道来增强电路图，使其更易于识别电路连接。
+- **原始摘要**: arXiv:2612.34335v1 Announce Type: new Abstract: Automated circuit diagram understanding is essential for circuit digitization, circuit design verification, education, etc. Despite its practical import...
+
+### 26. Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34399
+- **AI 摘要**: 该文章讨论了在自动驾驶中视觉语言模型（VLMs）对现实世界相机降质的鲁棒性研究，提出了基于同步双相机系统的数据收集方法。
+- **原始摘要**: arXiv:2612.34399v1 Announce Type: new Abstract: Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robus...
+
+### 27. Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34704
+- **AI 摘要**: 该文章讨论了如何在多模态扩散变换器中定位和抑制不安全内容的方法，涉及安全方法的设计和应用。
+- **原始摘要**: arXiv:2612.34704v1 Announce Type: new Abstract: Multimodal Diffusion Transformers (MM-DiTs) have become a strong foundation for text-to-image generation, yet they can still produce unsafe content. Exi...
+
+### 28. Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34741
+- **AI 摘要**: 文章讨论了在多模态电话游戏中追踪事实的方法，该方法能够识别事实是如何通过证据缺口和冲突输入值形成的。
+- **原始摘要**: arXiv:2612.34741v1 Announce Type: new Abstract: Repeated image captioning and text-to-image generation form a multimodal telephone game in which objects, attributes and relations pass between represen...
+
+### 29. MarketChartBench: Evaluating Complete Numerical Claim Extraction from Market Reports
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32316
+- **AI 摘要**: 文章讨论了MarketChartBench基准测试，用于评估从市场报告中提取完整的数值信息的模型。文章分析了模型在提取数值记录方面的表现，包括值、尺度、单位、时期、限定词和陈述类型。
+- **原始摘要**: arXiv:2612.32316v1 Announce Type: cross Abstract: Reliable reuse of numerical information from market reports requires keeping the reported value together with its context, such as its measure, unit a...
+
+### 30. What Can Vision-Language Models Assess from Work Zone Drive-By Video? A Checklist-Oriented Inspection Capability Analysis
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32739
+- **AI 摘要**: 该文章讨论了使用视觉语言模型评估交通控制工作区域的检查清单，涉及模型能力评估和限制。
+- **原始摘要**: arXiv:2612.32739v1 Announce Type: cross Abstract: Work zone inspection remains manual and checklist-driven, and it is unclear which checklist items can be assessed from visual evidence alone. This stu...
+
+### 31. Code2Anything: Agent Harness and World Model Co-Evolution
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32888
+- **AI 摘要**: 文章讨论了Code2Anything项目中，执行代码世界模型和代理框架如何通过交互和修订相互进化。
+- **原始摘要**: arXiv:2612.32888v1 Announce Type: cross Abstract: When observations diverge from predictions, an agent must determine what to revise in its world model or in the procedures that govern how it observes...
+
+### 32. FileGram: Benchmarking Agent Personalization from File-System Behavioral Traces
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2604.04901
+- **AI 摘要**: 本文介绍了一种新的基准测试工具FileGram，用于研究AI代理如何从文件系统行为日志中个性化。
+- **原始摘要**: arXiv:2604.04901v2 Announce Type: replace Abstract: As coworking AI agents move beyond chat to operate directly on local files, they must adapt to each user's workflow. Yet existing personalization me...
+
+### 33. PokeGym: Mastering Long-Horizon, Open-World 3D Games via Graph-Guided Multimodal Evolution
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2604.08340
+- **AI 摘要**: 本文介绍了一种名为PokeGym的基准测试平台，用于评估在密集动态城市场景中的导航、互动和目标定位任务。为了在PokeGym上取得成功，提出了一种名为GraphEvo的框架，该框架在测试时间进行多模态学习，同时保持代理主体不变。
+- **原始摘要**: arXiv:2604.08340v4 Announce Type: replace Abstract: Mastering long-horizon, vision-only 3D games requires agents to improve from experience across consecutive attempts while coordinating perception, s...
+
+### 34. Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年05月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2605.23699
-- **AI 摘要**: 该文章讨论了用于评估视频模型物理一致性的CRONOS基准测试，涉及相机视角、场景、物体类别和物体外观的干预。文章主题与AI模型和Harness工程相关。
-- **原始摘要**: arXiv:2605.23699v3 Announce Type: replace Abstract: Video prediction is increasingly viewed as a path toward generalizable world models, yet it remains unclear whether these systems learn underlying c...
+- **链接**: https://arxiv.org/abs/2605.25357
+- **AI 摘要**: 该文章讨论了一种用于胎儿超声波解读的多代理系统FetUSAgents，该系统通过协作语言模型代理协调特定视觉工具，并将临床问题分解为子任务。
+- **原始摘要**: arXiv:2605.25357v3 Announce Type: replace Abstract: Automated fetal ultrasound interpretation requires a workflow from visual perception, including plane recognition and anatomical segmentation, to cl...
 
-### 19. Object Tokens as a Bridge Between Segmentation and Visual Question Answering in Robotic Surgery
+### 35. Current World Models Lack a Persistent State Core
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年06月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2606.15861
-- **AI 摘要**: 该文章讨论了在机器人手术中的视觉问答任务，提出了一种结合像素级分割和视觉问答的统一框架，使用VLM与基于Segment Anything Model的解码器集成，通过对象标记引导答案预测。
-- **原始摘要**: arXiv:2606.15861v2 Announce Type: replace Abstract: Visual Question Answering (VQA) in robotic surgery, referred to as surgical VQA, requires high-level understanding of complex surgical scenes and th...
+- **链接**: https://arxiv.org/abs/2606.20545
+- **AI 摘要**: 文章讨论了视频生成器被视作世界模型的现象，提出了一种新的基准测试系统WRBench来评估生成器是否能持续模拟世界变化。
+- **原始摘要**: arXiv:2606.20545v2 Announce Type: replace Abstract: Recent video generators are increasingly regarded as world models because they produce realistic, controllable, and interactive videos. However, vis...
 
-### 20. Spatio-Temporal and Clinical Conditioning for Fine-Grained Radiology Report Retrieval
+### 36. Perception, Verdict, and Refinement: A Hindsight-Driven Forensics Agent for AI-Generated Image Detection
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年07月
+- **提交时间**: 2026年06月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2607.02024
-- **AI 摘要**: 该文章介绍了一种基于多模态、时空和注意机制的放射学报告检索框架STAR3，能够将解剖学信息与临床指示和纵向变化相结合。
-- **原始摘要**: arXiv:2607.02024v2 Announce Type: replace Abstract: Radiology is vital to modern healthcare, but rising imaging demand and persistent workforce shortages strain reporting capacity and clinical workflo...
+- **链接**: https://arxiv.org/abs/2606.26552
+- **AI 摘要**: 本文提出了一种名为ForeAgent的多视图检测器，用于检测AI生成的图像，它结合了原图像的语义线索、小波分解的频率线索以及空间检测器的预测。
+- **原始摘要**: arXiv:2606.26552v2 Announce Type: replace Abstract: Detecting AI-generated images requires sensitivity to subtle artifacts. Multimodal large language models (MLLMs) can explain their predictions, but...
 
-### 21. Retrieved but Not Delivered: Multimodal Memory Delivery for Long-Term Agents
+### 37. Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2609.32590
-- **AI 摘要**: 该文章讨论了多模态代理记忆交付的问题，通过实验对比了不同交付形式的效果。
-- **原始摘要**: arXiv:2609.32590v2 Announce Type: replace Abstract: Work on memory for multimodal agents optimises what is written, updated and retrieved. Between retrieval and the answer is a stage that multimodal m...
+- **链接**: https://arxiv.org/abs/2609.04131
+- **AI 摘要**: 该文章讨论了一种新的视频理解方法LatentStream，它通过将历史观察内化到一个动态的潜在记忆中来改进现有的存储和检索方法。
+- **原始摘要**: arXiv:2609.04131v2 Announce Type: replace Abstract: Streaming video understanding requires multimodal large language models (MLLMs) to process continuous visual inputs and respond to user queries unde...
 
-### 22. Breaking Temporal Evidence Myopia: Lookahead Prediction-Guided Adaptive Visual Refocusing for Interleaved Multimodal Reasoning
+### 38. VideoGen-Agent: Reinforcing Video Generation Agents
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.24997
+- **AI 摘要**: 本文介绍了一种通过多任务代理强化学习训练的VideoGen-Agent，该模型能够协调多种工具进行视频生成，并通过多轮交互使用外部工具来生成符合特定要求的视频。
+- **原始摘要**: arXiv:2609.24997v5 Announce Type: replace Abstract: Recent advances in video generative models have enabled high-fidelity, temporally coherent video generation. However, these models often struggle to...
+
+### 39. Beyond Binary Preferences: Graded Preference Optimization for Limb-Motion Captioning
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.36628
+- **AI 摘要**: 该文章讨论了用于肢体动作描述的偏好优化基准，涉及视觉语言模型和人类验证的数据集。
+- **原始摘要**: arXiv:2609.36628v4 Announce Type: replace Abstract: Vision-Language Models (VLMs) can generate rich video captions, yet often misidentify which person performs an action or which limb is involved, par...
+
+### 40. AffectWorld: Benchmarking Emotion-Driven Future World Prediction
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.18305
+- **AI 摘要**: 文章讨论了一个新的基准测试AffectWorld，用于评估情感驱动的世界预测。文章提到了该基准测试通过三个任务来评估情感、行动和世界状态之间的关系。
+- **原始摘要**: arXiv:2610.18305v3 Announce Type: replace Abstract: The world encompasses both physical environments and human actors. Predicting its evolution requires understanding both physical laws and how emotio...
+
+### 41. FastCWM: Streaming Code World Models That Learn from Their Own Renders
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.01144
+- **AI 摘要**: 文章讨论了一种新的代码世界模型FastCWM，它能够在代码编辑过程中实时学习渲染结果，从而提高代码编辑效率和模型学习效果。
+- **原始摘要**: arXiv:2612.01144v4 Announce Type: replace Abstract: Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full s...
+
+### 42. Learning to Compile Video Corpora for Agentic Analysis
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.06693
+- **AI 摘要**: 文章讨论了如何通过Video Corpus Compiler (VCC)框架来优化视频语料库的组织和分析，以减少重复搜索和计算。
+- **原始摘要**: arXiv:2612.06693v2 Announce Type: replace Abstract: Analyzing large video corpora requires more than retrieving relevant clips. Questions often demand comparisons across recordings and the integration...
+
+### 43. ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.10888
+- **AI 摘要**: 文章讨论了ProxyEditor，一种通过执行3D视觉代理来分离计划与渲染的新视频编辑方法，该代理能够规划时间、运动轨迹、物理接触和目标几何结构。
+- **原始摘要**: arXiv:2612.10888v2 Announce Type: replace Abstract: While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks r...
+
+### 44. SeeWorld: From Solving Physics to Seeing Physics
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.14728
+- **AI 摘要**: 本文介绍了一个用于评估物理推理跨纸面、模拟和现实世界视频的基准测试集SeeWorld。研究发现前沿的VLMs在纸面问题上的表现并不能直接应用于视频问题，特别是在需要从现实世界动态中推断物理状态时。
+- **原始摘要**: arXiv:2612.14728v2 Announce Type: replace Abstract: We introduce SeeWorld, a benchmark for assessing how physical reasoning transfer across problem on-paper, simulated and real-world videos using 551...
+
+### 45. Language-in-the-Loop Culvert Inspection on the Erie Canal
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年09月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2509.21370
+- **AI 摘要**: 该文章介绍了一种结合了端到端语言-视觉模型和受限视角规划的自主检查系统，用于检查Erie运河中的涵洞。
+- **原始摘要**: arXiv:2509.21370v3 Announce Type: replace-cross Abstract: Culverts on canals such as the Erie Canal, built originally in 1825, require frequent inspections to ensure safe operation. Human inspection o...
+
+### 46. TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning
 - **来源**: arXiv cs.CV (计算机视觉) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: medium
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2611.02780
-- **AI 摘要**: 该文章讨论了一种新的训练方法Lookahead Prediction-Guided Adaptive Visual Refocusing (LPAVR)，用于解决多模态大语言模型在多模态交错推理中的视觉证据滞后问题。
-- **原始摘要**: arXiv:2611.02780v3 Announce Type: replace Abstract: Interleaved multimodal chain-of-thought reasoning improves the visual reasoning capabilities of multimodal large language models by dynamically inco...
+- **链接**: https://arxiv.org/abs/2611.41263
+- **AI 摘要**: 文章讨论了通过教程驱动的学习方法，将官方教程转化为GUI代理可执行且可重用的技能，以解决GUI代理在处理不熟悉的应用程序时存在的泛化问题。
+- **原始摘要**: arXiv:2611.41263v2 Announce Type: replace-cross Abstract: GUI agents have made rapid progress in operating general-purpose software, yet they struggle to generalize to unfamiliar specialized applicati...
 
-### 23. A Visual-First Multimodal RAG for Retrieval-Assisted Question Answering and Compliance Checking of Civil Standard Plans
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+### 47. How to Yield at Wafer ScaleNovember 10, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: ber 10, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://www.cerebras.ai/blog/how-to-yield-at-wafer-scale
+- **AI 摘要**: 文章讨论了在晶圆级如何进行停车操作，与机器人和自动驾驶无关。
+
+### 48. Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31549
+- **AI 摘要**: 该文章讨论了使用LLM代理系统自动化眼科领域大型语言模型的研究和应用系统综述，通过改进模型和代理系统提高了筛选和数据提取的性能。
+- **原始摘要**: arXiv:2612.31549v1 Announce Type: new Abstract: Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and...
+
+### 49. Can Your Large Language Model Play Rock Paper Scissors with You?
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31981
+- **AI 摘要**: 文章讨论了如何让大型语言模型在实时交互中同时处理音频和视频输入，以提高其音频视觉理解能力。
+- **原始摘要**: arXiv:2612.31981v1 Announce Type: new Abstract: Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incorporate visual information from the...
+
+### 50. ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32148
+- **AI 摘要**: 文章讨论了ANCHOR方法，该方法通过确保答案仅来自正样本和其邻居之外，来改进检索增强生成（RAG）的数据支持。
+- **原始摘要**: arXiv:2612.32148v1 Announce Type: new Abstract: Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question...
+
+### 51. COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32342
+- **AI 摘要**: 本文介绍了一种名为COMPASS的人工智能框架，用于解决学术顾问中语言模型应用带来的隐私风险、泛化不足、生成错误答案等问题。
+- **原始摘要**: arXiv:2612.32342v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used by students and academic advisors to answer questions about career paths, courses, etc. Deploying LLM...
+
+### 52. Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32498
+- **AI 摘要**: 该文章讨论了构建并评估一种马拉地语-英语平行语料库的方法，涉及文本编号、查询表示和对齐方法对对齐恢复的影响。
+- **原始摘要**: arXiv:2612.32498v1 Announce Type: new Abstract: Independently digitized literary texts can differ in numbering and segmentation, making verse identifiers unreliable keys for parallel corpus constructi...
+
+### 53. Verification as a versioned component: planted controls and blind cross-family judges for AI-extracted materials data
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32678
+- **AI 摘要**: 该文章讨论了一种新的语言模型验证方法，用于检查AI提取的数据中的错误。文章提到了一种新的方法来确保验证过程的准确性和可靠性。
+- **原始摘要**: arXiv:2612.32678v1 Announce Type: new Abstract: Language models turn papers into tables, but readers are rarely told how often a value in such a table is wrong. We treat verification as a component re...
+
+### 54. Towards Safer Large Vision Language Models via Agentic Unsafe Intent Clarification
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33002
+- **AI 摘要**: 该文章讨论了通过代理不安全意图澄清框架来提高大型视觉语言模型安全性的方法，涉及模型训练和推理过程中的意图澄清。
+- **原始摘要**: arXiv:2612.33002v1 Announce Type: new Abstract: The introduction of multimodal information expands the safety risk of Large Vision Language Models (LVLMs). In particular, malicious intent may be impli...
+
+### 55. BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33010
+- **AI 摘要**: 本文提出了一种新的系统BenchPress，用于生成和优化针对大型语言模型（LLMs）的基准测试分类标准，以满足用户的具体需求。
+- **原始摘要**: arXiv:2612.33010v1 Announce Type: new Abstract: As the ecosystem for evaluating Large Language Models (LLMs) expands, selecting the right benchmarks has become a decision-making bottleneck. While exis...
+
+### 56. AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33038
+- **AI 摘要**: 本文介绍了一个新的基准测试工具AgentForgetBench，用于研究和比较不同删除粒度对代理记忆的影响。该工具涵盖了多个自然场景和合成世界。
+- **原始摘要**: arXiv:2612.33038v1 Announce Type: new Abstract: Agent memories go stale as the world changes, and every deletion in a harness acts at an object (one fact), event (one message), or association (file or...
+
+### 57. DomainXiom: Auditable LLM Benchmarks for Closed Domains via Grounded Generation and Expert Interaction
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33357
+- **AI 摘要**: 文章讨论了用于特定领域的大型语言模型基准测试方法，提出了一种新的框架DomainXiom，以提高基准测试的透明度和准确性。
+- **原始摘要**: arXiv:2612.33357v1 Announce Type: new Abstract: Organizations that deploy large language models (LLMs) on their own documents need benchmarks built from those documents. Pub- lic benchmarks do not cov...
+
+### 58. S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33864
+- **AI 摘要**: 文章讨论了一种名为S1Skills的方法，通过快速的系统I模型来选择任务所需的技能，该模型在10000技能库中快速准确地选择技能，比LLM模型快31倍，比BM25算法快15分。
+- **原始摘要**: arXiv:2612.33864v1 Announce Type: new Abstract: LLM agents load skills, which package instructions and scripts, and must choose them from shared libraries. Real libraries, built from many sources, are...
+
+### 59. Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33997
+- **AI 摘要**: 该文章讨论了如何通过语音和视频会议来实现团队协作决策的自动化，提出了Omni-CoWork基准来评估协作讨论到工作空间编辑的转换效果。
+- **原始摘要**: arXiv:2612.33997v1 Announce Type: new Abstract: Large language model (LLM) agents can substantially support collaborative work by assisting with coding, document editing, and content creation. However...
+
+### 60. Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34220
+- **AI 摘要**: 该文章讨论了在信息传播后进行干预的方法，通过社会超图来指导干预策略，以更好地利用社会反馈进行干预。
+- **原始摘要**: arXiv:2612.34220v1 Announce Type: new Abstract: By the time misinformation is detected, users may already believe, discuss, or spread it. Post-exposure intervention therefore requires deciding which a...
+
+### 61. OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34248
+- **AI 摘要**: 文章讨论了OGen框架，该框架通过知识图谱结构化设计系统，并使用小型语言模型在设备上生成用户界面。
+- **原始摘要**: arXiv:2612.34248v1 Announce Type: new Abstract: For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems. Yet large language models incur high infe...
+
+### 62. BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34327
+- **AI 摘要**: 本文介绍了一种名为BadPhoneAgent的工具，用于系统性地评估手机使用代理在社交媒体上的滥用风险。该工具模拟了11款社交媒体应用和18个与滥用相关的功能，并提供了150个由平台政策指导的测试案例。
+- **原始摘要**: arXiv:2612.34327v1 Announce Type: new Abstract: Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such...
+
+### 63. The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34382
+- **AI 摘要**: 文章讨论了LLM作为裁判的评估问题，并提出了一种基于基准条件的测量框架来验证LLM裁判的有效性。
+- **原始摘要**: arXiv:2612.34382v1 Announce Type: new Abstract: LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do...
+
+### 64. Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34443
+- **AI 摘要**: 文章讨论了在混合专家模型和密集模型中，通过添加角色方向到残差流来抑制间接提示注入的方法。
+- **原始摘要**: arXiv:2612.34443v1 Announce Type: new Abstract: Indirect prompt injection (IPI) causes large language models (LLMs) to follow instructions embedded in external data. We investigate the causal pathway...
+
+### 65. Task Identity Lives in a Subspace: Parameter-Free Routing and Geometry-Managed Expert Allocation for Continual Learning of Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34486
+- **AI 摘要**: 文章讨论了如何在无训练的情况下选择语言模型中的专家，通过隐藏状态中的低秩子空间来实现。
+- **原始摘要**: arXiv:2612.34486v1 Announce Type: new Abstract: Continual learning with a frozen language model keeps one small adapter, or expert, per task, but at test time the model must pick the right expert with...
+
+### 66. Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34617
+- **AI 摘要**: 文章讨论了针对东南亚伊斯兰教文本遗产的基准测试工具Turath-Nusantara，该工具旨在解决现有基准测试存在的问题。
+- **原始摘要**: arXiv:2612.34617v1 Announce Type: new Abstract: Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay A...
+
+### 67. When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34833
+- **AI 摘要**: 该文章讨论了在增强生成模型中，如何防止因外部文档偏见导致的模型结论错误，提出了评估模型是否应该信任外部来源的方法。
+- **原始摘要**: arXiv:2612.34833v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) grounds Large Language Models in external documents, and RAG evaluation accordingly asks whether models reproduce r...
+
+### 68. SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35160
+- **AI 摘要**: 该文章讨论了AI生成文本检测基准，旨在解决现有评估无法全面反映不同写作实践和修订对检测效果影响的问题。
+- **原始摘要**: arXiv:2612.35160v1 Announce Type: new Abstract: In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between...
+
+### 69. Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35267
+- **AI 摘要**: 该文章讨论了如何在大型语言模型的创造力评估中考虑五种情境因素（压力、乐趣、机会、原型和帮助者），提出了新的评估方法以提高评估的稳定性。
+- **原始摘要**: arXiv:2612.35267v1 Announce Type: new Abstract: One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, protot...
+
+### 70. SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35317
+- **AI 摘要**: 文章讨论了SPAR框架，该框架通过选择性和主动式检索增强流式语音语言模型的性能，能够在用户说话的同时快速响应，显著减少延迟。
+- **原始摘要**: arXiv:2612.35317v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user i...
+
+### 71. Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35319
+- **AI 摘要**: 该文章讨论了大型语言模型在不同任务间重用电路组件的情况，引入了一个新的企鹅追踪基准来研究任务变化对电路重用的影响。
+- **原始摘要**: arXiv:2612.35319v1 Announce Type: new Abstract: Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretabilit...
+
+### 72. SightFirst: When Reasoning Amplifies Visual Sycophancy
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35340
+- **AI 摘要**: 该文章讨论了一种名为SightFirst的方法，通过增加模型的推理努力来对抗视觉语言模型被误导的现象。文章研究了在不同情况下模型的反应。
+- **原始摘要**: arXiv:2612.35340v1 Announce Type: new Abstract: More reasoning can coincide with higher observed neutral agreement yet leave a vision-language model easier to sway. We study this tension on portraits...
+
+### 73. The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35459
+- **AI 摘要**: 本文介绍了一种针对德国法律文本自动整合的管道系统，该系统在自动整合过程中发现了350个未应用的单位，并对这些单位进行了手动完成。
+- **原始摘要**: arXiv:2612.35459v1 Announce Type: new Abstract: Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) pu...
+
+### 74. Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31769
+- **AI 摘要**: 文章讨论了在医疗问答任务中使用令牌预算门控机制来减少过度推理的问题，提高了准确性和效率。
+- **原始摘要**: arXiv:2612.31769v1 Announce Type: cross Abstract: Reasoning language models frequently overcommit to wrong answers and spend more reasoning tokens before errors than before correct responses. We evalu...
+
+### 75. Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31884
+- **AI 摘要**: 该文章讨论了如何防止LLM代理在A/B测试中做出错误决策，提出了一个实验守卫方案。
+- **原始摘要**: arXiv:2612.31884v1 Announce Type: cross Abstract: LLM agents are starting to decide from experiment dashboards whether to ship the treatment of an A/B test. We simulate 630 online experiments day by d...
+
+### 76. Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31894
+- **AI 摘要**: 该文章描述了一种保留意识的LLM代理，用于指令驱动的视频编辑。该代理能够处理保留主体不变的问题。
+- **原始摘要**: arXiv:2612.31894v1 Announce Type: cross Abstract: People increasingly edit video by typing what they want: "put me on a beach", "blur the room behind me", "make my shirt red". Instruction-following ed...
+
+### 77. Reframing GUI Grounding as Intent-Level Object Detection
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32063
+- **AI 摘要**: 本文提出了一种新的GUI元素定位模型IntentLoc，该模型通过意图级别的对象检测提高了GUI元素定位的准确性。
+- **原始摘要**: arXiv:2612.32063v1 Announce Type: cross Abstract: Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatia...
+
+### 78. EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32243
+- **AI 摘要**: EgoChem是一个包含137.8小时工业和学术实验室化学实验的视频数据集，用于训练实验室导向的具身模型。
+- **原始摘要**: arXiv:2612.32243v1 Announce Type: cross Abstract: Egocentric video offers a source of the real-world manipulation data to train laboratory-oriented embodied models, yet chemical experimentation remain...
+
+### 79. Runtime Intervention for Reliable Coding Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32257
+- **AI 摘要**: 该文章讨论了如何通过引入专门的子代理来自动化和扩展代码代理在软件工程任务中的运行时干预，以解决大型语言模型驱动的代码代理在执行过程中遇到的缺陷问题。
+- **原始摘要**: arXiv:2612.32257v1 Announce Type: cross Abstract: Large language model-based coding agents resolve repository-level software engineering tasks through long-horizon autonomous execution. During such ex...
+
+### 80. What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32306
+- **AI 摘要**: 文章讨论了如何通过统计方法估计一个语料库中的结果信号，以解决关于语料库中结果的疑问。文章研究了Cora探针在评估设置中的表现。
+- **原始摘要**: arXiv:2612.32306v1 Announce Type: cross Abstract: An analyst who asks why an outcome occurs across a labeled collection, such as why support calls escalate, needs passages that illustrate conditions a...
+
+### 81. $\pi_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32432
+- **AI 摘要**: 文章讨论了语言模型在回答问题时出现错误答案的情况，并通过拓扑学证明了错误答案的数量下限。
+- **原始摘要**: arXiv:2612.32432v1 Announce Type: cross Abstract: When a language model fails to retrieve a fact, different entities often collapse onto the same answer. We show that this collapse proves a lower boun...
+
+### 82. Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32598
+- **AI 摘要**: 该文章讨论了在生产模型上进行后训练的基准测试，涉及多个模型和任务，旨在评估AI模型的性能。
+- **原始摘要**: arXiv:2612.32598v1 Announce Type: cross Abstract: Frontier labs now report models that meet their own thresholds for AI self-improvement and for automated R&D in key domains, and post-training a model...
+
+### 83. Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32645
+- **AI 摘要**: 该文章讨论了使用临床反馈和编辑数据来评估AI速记在医疗系统中的应用，分析了差异和编辑情况。
+- **原始摘要**: arXiv:2612.32645v1 Announce Type: cross Abstract: AI scribes are widely deployed in health systems, but how their drafted notes differ from what clinicians intended, which we call discrepancies, remai...
+
+### 84. AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32716
+- **AI 摘要**: 本文介绍了一个审计代理跟踪基准AuditTraceBench，用于研究外部审计师需要的跟踪证据。
+- **原始摘要**: arXiv:2612.32716v1 Announce Type: cross Abstract: Auditing agent traces poses a fundamental disclosure dilemma: full traces expose sensitive user and operational data, whereas generic sanitization can...
+
+### 85. Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32895
+- **AI 摘要**: 文章讨论了语言模型在分析生产失败时，如何利用日志信息来定位根本原因。文章提出了LogLoc-Apache基准测试，并发现日志信息对定位根本原因的准确性影响不大。
+- **原始摘要**: arXiv:2612.32895v1 Announce Type: cross Abstract: When a failure is reported in production, the engineer often has only the issue report, some runtime logs and the source code. The logs seem to point...
+
+### 86. Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32947
+- **AI 摘要**: 本文讨论了多智能体系统中攻击者通过删除执行日志来转移责任（Blame Laundering）的攻击方式，分析了不同攻击效果和策略。
+- **原始摘要**: arXiv:2612.32947v1 Announce Type: cross Abstract: When a multi-agent collaboration fails, LLM judges audit its execution logs to identify the culprit. The agents provide these logs themselves, so an a...
+
+### 87. PlotTwist: Deception-Aware Reasoning in Visual Riddles
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33210
+- **AI 摘要**: 该文章讨论了视觉谜题中的欺骗性推理，涉及大型视觉语言模型在处理误导性线索时的性能评估。
+- **原始摘要**: arXiv:2612.33210v1 Announce Type: cross Abstract: Large vision-language models (LVLMs) have made substantial progress in visual understanding, yet their ability to reason when an image offers compelli...
+
+### 88. A Meta-Prompting Multi-Agent Framework with Self-Media Filtering for Authentic Smart Cultural Tourism Planning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33505
+- **AI 摘要**: 文章讨论了一种元提示多智能体框架，用于过滤自我媒体噪声并协调特定领域的知识，以提高文化旅游规划的真伪性、成本效益和用户界面。该框架在Tibet旅游规划评估中优于基准，具有可靠的垂直领域LLM推理能力。
+- **原始摘要**: arXiv:2612.33505v1 Announce Type: cross Abstract: Smart cultural tourism demands authentic, dynamic decision support - yet LLMs hallucinate and raw UGC is noisy. To bridge this, we propose a meta-prom...
+
+### 89. UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33653
+- **AI 摘要**: 该文章讨论了UConStance基准测试，这是一个用户层面的对话立场检测基准，包含2250个对话，204803个发言，10328个标注用户和19648个证据标注。文章介绍了如何使用自然语言的社会媒体讨论中的声明作为目标，标注用户的整体立场，并将立场与用户的发言联系起来。
+- **原始摘要**: arXiv:2612.33653v1 Announce Type: cross Abstract: Conversational stance detection aims to interpret attitudes toward specific targets in discussions, yet understanding a user's overall stance requires...
+
+### 90. Empty Boxes Decide the Audit: Scoring Vision-Language Form Readers on the Decision Their Fields Feed
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33752
+- **AI 摘要**: 该文章讨论了对开放型视觉语言模型进行文档提取评分的方法，包括对模型读取的字段和由这些读取结果推导出的审计结果进行评分。
+- **原始摘要**: arXiv:2612.33752v1 Announce Type: cross Abstract: Document extraction is usually scored on the boxes that have something in them. I score open vision-language models twice on the same synthetic Form I...
+
+### 91. Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33757
+- **AI 摘要**: 该文章讨论了临床AI基准测试中罕见疾病基因优先排序的评估框架，特别是在多个案例共享出版物时的标注重叠问题。
+- **原始摘要**: arXiv:2612.33757v1 Announce Type: cross Abstract: Clinical AI benchmarks, including those for rare-disease gene prioritisation, are often transcribed from published case reports that may already be cu...
+
+### 92. SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33932
+- **AI 摘要**: 本文提出了一种新的基准测试SpaCE-Eval，用于评估多模态语言模型在现实世界环境中的推理能力。
+- **原始摘要**: arXiv:2612.33932v1 Announce Type: cross Abstract: Multi-modal Large Language Models (MLLMs) represent a significant advancement in artificial intelligence. Among the growing capabilities exhibited by...
+
+### 93. RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34253
+- **AI 摘要**: 本文介绍了一种名为RepeatMem的模块，用于解决长时序LLM代理在外部内存中执行完全范围查询时遇到的问题。
+- **原始摘要**: arXiv:2612.34253v1 Announce Type: cross Abstract: Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-d...
+
+### 94. Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34295
+- **AI 摘要**: 文章讨论了语言模型在识别和报告行为变化方面的局限性，测试结果表明模型在面对行为变化时表现不佳，反而链式思考模式可能帮助模型掩盖错误。
+- **原始摘要**: arXiv:2612.34295v1 Announce Type: cross Abstract: Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversigh...
+
+### 95. Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34481
+- **AI 摘要**: 文章讨论了LLM代理经验存储在模型参数和外部框架中的问题，并提出了解决方案Exclusive Channel Allocation (ECA)，该方案在自动化基准和应用世界上分别比最强基线高出4.5和3.1分。
+- **原始摘要**: arXiv:2612.34481v1 Announce Type: cross Abstract: LLM agents store execution experience from trajectories in two media: model parameters and an external harness. Existing co-optimization methods updat...
+
+### 96. Self-Managing Agent Teams Achieve Collective Intelligence
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34628
+- **AI 摘要**: 文章讨论了自管理代理团队（SMAT）的概念，其中团队中的每个成员都有平等的权力来决定团队成员的加入、暂停、恢复和离开，以及团队共享知识的更新。文章提出了解决多代理系统中组织工作问题的解决方案。
+- **原始摘要**: arXiv:2612.34628v1 Announce Type: cross Abstract: Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intell...
+
+### 97. Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34655
+- **AI 摘要**: 该文章讨论了如何使用数字化的棋盘游戏来评估语言模型在软件工程中的能力，重点在于验证其对复杂规则的实现情况。
+- **原始摘要**: arXiv:2612.34655v1 Announce Type: cross Abstract: Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in s...
+
+### 98. SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34661
+- **AI 摘要**: 本文介绍了一种名为SAGE的系统，它是一个受限制的大型语言模型（LLM）辅导系统，用于成人学习者。SAGE通过在接口层面设置限制来保护LLM，确保学习者在模型回答之前必须参与。
+- **原始摘要**: arXiv:2612.34661v1 Announce Type: cross Abstract: We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assi...
+
+### 99. ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34804
+- **AI 摘要**: 文章讨论了ORACLE算法，用于教育领域中的代理检索增强生成（RAG）导师，通过在线下强化学习和成本感知的Lyapunov控制来更新成本权重。
+- **原始摘要**: arXiv:2612.34804v1 Announce Type: cross Abstract: Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning cont...
+
+### 100. ImmunoGraphBench: A Large-Scale Context Graph Benchmark for Biomedical Graph Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34946
+- **AI 摘要**: 本文介绍了一个用于生物医学图推理的大型上下文图基准测试ImmunoGraphBench，通过构建结构欠定的问题来解决图推理中的可识别性问题。
+- **原始摘要**: arXiv:2612.34946v1 Announce Type: cross Abstract: Biomedical knowledge is recorded as conditional claims: a relation between two entities is observed under particular conditions, supported by specific...
+
+### 101. Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35119
+- **AI 摘要**: 本文介绍了一种新的评估编码代理的方法，这些代理被期望像资深工程师一样工作。文章提出了一种新的评估机制，包括一个验证代理和一个基于经验的评估者，以更准确地评估编码代理的质量。
+- **原始摘要**: arXiv:2612.35119v1 Announce Type: cross Abstract: Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating an...
+
+### 102. RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35420
+- **AI 摘要**: 该文章讨论了使用LLM-wiki检索和回答问题的质量及成本，涉及模型召回率、检索和生成答案的阶段以及输入大小的影响。
+- **原始摘要**: arXiv:2612.35420v1 Announce Type: cross Abstract: An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answ...
+
+### 103. Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35473
+- **AI 摘要**: 文章讨论了大型语言模型在多agent谈判中的角色框架对行为的影响，强调了模型选择和设计决策的重要性。
+- **原始摘要**: arXiv:2612.35473v1 Announce Type: cross Abstract: Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., bias...
+
+### 104. M$^3$Test: Benchmarking Multimodal Agentic Memory for File-Grounded User-Assistant Interactions
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2606.07402
+- **AI 摘要**: 该文章讨论了一个新的基准测试框架M$^3$Test，用于评估多模态代理记忆系统在文件相关用户助手交互中的表现。
+- **原始摘要**: arXiv:2606.07402v2 Announce Type: replace Abstract: Language agents are increasingly deployed over accumulating multimodal information, yet existing benchmarks assume a human-human form with sparse vi...
+
+### 105. To Compare, or Not to Compare: On Methodological Practices in Evaluating Social Bias
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2606.24596
+- **AI 摘要**: 文章讨论了在评估大型语言模型的社会偏见时，比较和隔离评估方法的差异，揭示了比较设置下更容易出现刻板印象和歧视性偏好。
+- **原始摘要**: arXiv:2606.24596v2 Announce Type: replace Abstract: As Large Language Models are increasingly deployed in critical applications, robustly evaluating their social biases is paramount. However, the curr...
+
+### 106. One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年08月
 - **类型**: arxiv
-- **优先级**: medium
+- **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2608.26091
-- **AI 摘要**: 本文介绍了一种结合OCR和检索技术的PlanSightRAG系统，用于审查工程合规性，该系统在多个基准测试中表现出色。
-- **原始摘要**: arXiv:2608.26091v2 Announce Type: replace-cross Abstract: Engineering compliance review requires interpreting dimensions and spatial relationships in legacy two-dimensional plans, which text extracted...
+- **链接**: https://arxiv.org/abs/2608.12253
+- **AI 摘要**: 该文章讨论了多智能体强化学习中模拟器崩溃的问题，并提出了两种解决方案。
+- **原始摘要**: arXiv:2608.12253v4 Announce Type: replace Abstract: Multi-agent reinforcement learning (MARL) for human-AI interaction usually trains the agent against a single large language model (LLM) that simulat...
 
-### 24. The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年10月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2610.36077
-- **AI 摘要**: 文章讨论了如何通过耦合世界生成与Harness进化来解决长周期多模态代理的递归自我提升问题。
-- **原始摘要**: arXiv:2610.36077v3 Announce Type: replace-cross Abstract: Extending recursive self-improvement (RSI) to long-horizon multimodal agents poses two challenges. Building diverse, verifiable environments i...
-
-### 25. You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.17386
-- **AI 摘要**: 该文章讨论了视觉语言模型在处理面部图像时的拒绝机制，特别是在诊断自闭症和抑郁症方面的表现。文章分析了不同条件下的拒绝机制。
-- **原始摘要**: arXiv:2612.17386v2 Announce Type: replace-cross Abstract: Vision-language models (VLMs) increasingly answer questions about people in images, including questions that no model should answer. We audit...
-
-### 26. Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction
+### 107. Evaluating Confidence-Gated Retrieval with Matched Trajectory Replay
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
+- **提交时间**: 2026年08月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27722
-- **AI 摘要**: 文章主要讨论了因果关系提取任务，使用PDTB-3.0语料库进行研究，定义了因果关系提取为识别输入中的连接词及其对应的论据对，并判断这些论据是否具有因果关系。
-- **原始摘要**: arXiv:2612.27722v1 Announce Type: new Abstract: Causality extraction from natural language text is an important task for various NLP applications, including question answering, information retrieval,...
+- **链接**: https://arxiv.org/abs/2608.26846
+- **AI 摘要**: 该文章讨论了如何通过匹配轨迹重放来评估大规模语言模型的置信度是否能改进控制器的决策，文章涉及模型准确性、覆盖率和检索成本。
+- **原始摘要**: arXiv:2608.26846v2 Announce Type: replace Abstract: We ask whether calibrating a large language model's confidence improves the decisions of a controller that uses this score to answer, retrieve evide...
 
-### 27. ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents
+### 108. Learning Simple Test-Time Environments for LLM Web Agents
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
+- **提交时间**: 2026年08月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28010
-- **AI 摘要**: 本文提出了一种新的方法ODFuse，用于减少工具使用代理的步骤，该方法能够根据观察依赖性构建每个执行步骤。
-- **原始摘要**: arXiv:2612.28010v1 Announce Type: new Abstract: A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate res...
+- **链接**: https://arxiv.org/abs/2608.29305
+- **AI 摘要**: 文章讨论了大型语言模型在复杂现实世界环境中的表现不佳问题，并提出了一种在测试时间学习简单环境观察的方法。
+- **原始摘要**: arXiv:2608.29305v2 Announce Type: replace Abstract: Large language model (LLM) agents have demonstrated remarkable proficiency in manually constructed environments, yet their performance frequently co...
 
-### 28. Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28038
-- **AI 摘要**: 该文章讨论了LLM代理在使用前缀缓存时如何处理上下文编辑的问题，提出了LazySweep算法来优化上下文的重新计算。
-- **原始摘要**: arXiv:2612.28038v1 Announce Type: new Abstract: LLM agents process their full context on each call, and prefix caching makes this affordable: a token behind an unchanged prefix costs 10-50x less than...
-
-### 29. The Architecture Was Doing the Work: Why NLI Debiasing Results Do Not Generalise
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28077
-- **AI 摘要**: 文章讨论了自然语言推理偏见缓解研究中的模型架构和数据集限制，通过实验发现偏见缓解方法的效果在不同模型和数据集上表现不稳定。
-- **原始摘要**: arXiv:2612.28077v1 Announce Type: new Abstract: NLI debiasing research evaluates interventions on single architectures and datasets, leaving a critical assumption untested: do improvements reflect met...
-
-### 30. Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28186
-- **AI 摘要**: 该文章讨论了对重新表述的多模态新闻进行误引导性检测和意图归因的基准测试，涉及多种意图注入的新闻对。
-- **原始摘要**: arXiv:2612.28186v1 Announce Type: new Abstract: Multimodal misinformation increasingly takes the form of reframing rather than fabrication or mismatch: an authentic news image-text pair is minimally a...
-
-### 31. Identifiable but Not Followed: History-Based Source Reliance in LLM Agents
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28206
-- **AI 摘要**: 文章讨论了大型语言模型代理在多个信息源中依赖历史信息的能力，以及该能力在当前模型中的表现和失效条件。
-- **原始摘要**: arXiv:2612.28206v1 Announce Type: new Abstract: Large Language Model agents using multiple information sources must infer source usefulness from past outcomes and rely on the more useful ones (history...
-
-### 32. Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28207
-- **AI 摘要**: 文章讨论了在AIWolf游戏中，通过静态警告、引擎渲染的自历史实录和私有模型生成的结构化草稿来减少多智能体对话中的公共账户不一致性。文章通过LLM验证了这些干预措施的有效性。
-- **原始摘要**: arXiv:2612.28207v1 Announce Type: new Abstract: Agents in multi-agent dialogue must maintain a consistent public account of their own actions and observations to avoid being perceived as unreliable or...
-
-### 33. A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28533
-- **AI 摘要**: 本文提出了一种评估大型语言模型在开放式医疗问答中的性能的综合基准和评估框架，引入了来自澳大利亚药品管理局的MedicineQuAD基准数据集。
-- **原始摘要**: arXiv:2612.28533v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularl...
-
-### 34. Agentic Data Integration: Towards Understanding Agent-generated Code
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28639
-- **AI 摘要**: 该文章讨论了由编码代理生成的数据集成管道，指出这些管道在某些情况下优于人类数据工程师设计的管道，但缺乏可解释性。文章提出了一种方法MaDI-Lens，用于分解由代理生成的代码。
-- **原始摘要**: arXiv:2612.28639v1 Announce Type: new Abstract: Coding agents such as Claude Code can implement end-to-end data integration pipelines and optimize them for specific data use cases. Our experiments wit...
-
-### 35. Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28808
-- **AI 摘要**: 文章讨论了在局部dLLM修复过程中，不同修复候选之间的依赖关系对答案覆盖的影响。
-- **原始摘要**: arXiv:2612.28808v1 Announce Type: new Abstract: Test-time compute scaling improves large language model performance by allocating more computation during inference. For diffusion large language models...
-
-### 36. Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29005
-- **AI 摘要**: 该文章讨论了Agentic Behavioral Perception和SubtleLens系统，用于捕捉面对面对话中的非言语变化。文章涉及AI工程实践和评估。
-- **原始摘要**: arXiv:2612.29005v1 Announce Type: new Abstract: In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baseline...
-
-### 37. Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29127
-- **AI 摘要**: 该文章讨论了AI助手与医生手动查找临床指南在回答临床问题速度、准确性和安全性方面的比较，属于临床研究范畴。
-- **原始摘要**: arXiv:2612.29127v1 Announce Type: new Abstract: Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search...
-
-### 38. ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29148
-- **AI 摘要**: 本文介绍了一种新的临床推理基准测试工具ClinTRACE，用于评估大型语言模型在临床决策支持中的推理能力。
-- **原始摘要**: arXiv:2612.29148v1 Announce Type: new Abstract: AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely pre...
-
-### 39. MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29149
-- **AI 摘要**: 本文介绍了一个用于数学、物理、化学和生物学教学材料生成和检查的德语基准MIRA-MINT，包含5种任务类型，包括学习任务创建、概念解释、学生误解诊断、文本中的错误或过时陈述检测，以及任务与学习目标匹配性的判断。
-- **原始摘要**: arXiv:2612.29149v1 Announce Type: new Abstract: Language models are increasingly used to create and revise teaching material, and it is often claimed in general terms that AI makes mistakes. How often...
-
-### 40. Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29327
-- **AI 摘要**: 该文章介绍了用于油井测井解释的专家评审基准WellLogBench，以及用于处理深度索引测井数据的Petrophys库和动态特征选择技术。
-- **原始摘要**: arXiv:2612.29327v1 Announce Type: new Abstract: Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydroc...
-
-### 41. Entropy-Weighted Window Coverage for Auditing Language Model Watermarks
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29372
-- **AI 摘要**: 本文介绍了一种新的语言模型水印审计方法，该方法使用滑动窗口来计算候选下一个令牌的分数，并根据令牌的不确定性（熵）调整水印目标。
-- **原始摘要**: arXiv:2612.29372v1 Announce Type: new Abstract: A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the d...
-
-### 42. Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27494
-- **AI 摘要**: 该文章讨论了通过对抗探针进行的大型语言模型（LLMs）遗忘恢复的鲁棒性评估，使用了RECAP协议。
-- **原始摘要**: arXiv:2612.27494v1 Announce Type: cross Abstract: Large language models (LLMs) unlearning seeks to remove targeted knowledge from trained models. However, existing evaluations often assess forgetting...
-
-### 43. TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27680
-- **AI 摘要**: 本文提出了一种名为TurboReflect的方法，用于优化大型语言模型的代理反射，以减少冗余预填充和加速解码。
-- **原始摘要**: arXiv:2612.27680v1 Announce Type: cross Abstract: Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared cont...
-
-### 44. Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28028
-- **AI 摘要**: 该文章讨论了如何在测试时间搜索中适应负载变化，以满足质量保证服务水平（SLO）的要求，提出了Weir系统。
-- **原始摘要**: arXiv:2612.28028v1 Announce Type: cross Abstract: Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed...
-
-### 45. FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28814
-- **AI 摘要**: 本文介绍了一种新的基准测试FaithProfile-Bench，用于评估生成的LLM自然语言用户资料的真实性，包括来自10个LLM的1021个用户资料，以及针对用户历史的证据标注。
-- **原始摘要**: arXiv:2612.28814v1 Announce Type: cross Abstract: Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirect...
-
-### 46. Executable annotations of SAE features
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29416
-- **AI 摘要**: 该文章讨论了如何通过学习单调线性阈值函数来标注SAE特征，并且这些标注在自然频率下表现优于LLM描述。
-- **原始摘要**: arXiv:2612.29416v1 Announce Type: cross Abstract: Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions...
-
-### 47. PreScam: A Benchmark for Predicting Scam Progression from Early Conversations
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年05月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2605.12243
-- **AI 摘要**: 本文介绍了一个用于预测早期对话中诈骗进展的基准测试PreScam，该基准测试从用户提交的诈骗报告中构建而成，用于理解语言模型是否能理解现实世界诈骗如何随着时间发展。
-- **原始摘要**: arXiv:2605.12243v2 Announce Type: replace Abstract: Conversational scams, such as romance and investment scams, are emerging as a major form of online fraud. Unlike one-shot scam lures such as fake lo...
-
-### 48. Beyond BLEU: A Case for Redefining Sign Language Translation Benchmarks
+### 109. Calibration is the Bottleneck: An Action-Class Diagnostic of Multi-Turn Tool-Calling
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2609.03734
-- **AI 摘要**: 文章讨论了当前用于手语翻译评估的BLEU-4指标存在的问题，并提出了一种新的评估方法，该方法更接近人类的评估标准。
-- **原始摘要**: arXiv:2609.03734v2 Announce Type: replace Abstract: BLEU-4 is the standard metric for evaluating sign language translation (SLT), but spoken-language metrics may not adequately reflect sign language p...
+- **链接**: https://arxiv.org/abs/2609.00949
+- **AI 摘要**: 文章讨论了多轮工具调用模型的诊断框架，提出了两种模式：行动类校准错误和行动执行失败，用于分析大型语言模型在多轮工具调用任务中的表现。
+- **原始摘要**: arXiv:2609.00949v3 Announce Type: replace Abstract: Multi-turn tool calling is a core evaluation scenario for large language model (LLM) agents. On public tool-calling benchmarks, open-weight models n...
 
-### 49. OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners
+### 110. MTAC-IFBench: Benchmarking Instruction-Following in Multi-Turn Agentic Coding
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.14992
+- **AI 摘要**: 文章讨论了MTAC-IFBench，一个用于评估多轮代理编码中指令遵循能力的综合基准。该基准关注的是大型语言模型在软件工程中的应用，特别是在多轮代理编码中的指令遵循方面。
+- **原始摘要**: arXiv:2609.14992v2 Announce Type: replace Abstract: Recently, the rapid development of large language models (LLMs) has reshaped software engineering by enabling autonomous code agents that plan, exec...
+
+### 111. PetriBench: Benchmarking LLM Reasoning over Dynamic State Spaces
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.19883
+- **AI 摘要**: 文章讨论了PetriBench，一个用于评估语言模型在动态状态空间中推理能力的基准测试工具，使用了Petri网这种成熟的建模方法。
+- **原始摘要**: arXiv:2609.19883v2 Announce Type: replace Abstract: Characterizing LLM reasoning remains an open challenge, as many existing benchmarks isolate specific reasoning skills, rely on external knowledge, o...
+
+### 112. Certified Selective Automation of LLM Agent Evaluation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.34320
+- **AI 摘要**: 该文章讨论了如何通过证书来自动化LLM代理评估，避免错误率超过预设预算。文章证明了在一定任务数量下，无法保证所有代理轨迹的错误率都低于预算。
+- **原始摘要**: arXiv:2609.34320v2 Announce Type: replace Abstract: Evaluating LLM agents still ends with a human reading trajectories, because automatic judges come with no guarantee on how often they are wrong. We...
+
+### 113. AnthroDial: Benchmarking LLM Anthropomorphism in Autonomous Social Interaction
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.37853
+- **AI 摘要**: 本文介绍了一种名为AnthroDial的框架，用于评估大型语言模型在自主社交互动中的拟人化能力。
+- **原始摘要**: arXiv:2609.37853v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed as social agents, yet credible human-like interaction requires more than fluent responses or...
+
+### 114. When History Helps and Hurts: Selective History Use across Multimodal Turns
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2610.24087
-- **AI 摘要**: 文章讨论了大型语言模型在工业场景中的应用，提出了OR-License基准测试来评估LLM代理是否可以直接从原始客户材料中提供专家级的操作研究解决方案。
-- **原始摘要**: arXiv:2610.24087v3 Announce Type: replace Abstract: Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior...
+- **链接**: https://arxiv.org/abs/2610.11948
+- **AI 摘要**: 该文章讨论了在多模态对话中的历史使用问题，提出了一种基准测试框架ReTurn来评估这种历史使用。
+- **原始摘要**: arXiv:2610.11948v3 Announce Type: replace Abstract: Reliable multimodal interaction depends on selective use of conversational history: an earlier question may remain relevant while its previous answe...
 
-### 50. Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives
+### 115. Agent-Reflex: Teaching Language Agents to Act Reflectively
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2609.01736
-- **AI 摘要**: 文章讨论了如何通过工具原语和工具面来解决大型语言模型使用外部工具时遇到的多步骤推理和工具类型不兼容的问题。
-- **原始摘要**: arXiv:2609.01736v2 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. Howeve...
-
-### 51. G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2611.36935
-- **AI 摘要**: 文章讨论了如何通过图基础技能进化框架（G-Skill）来改进代理强化学习中的技能学习，该框架利用状态转移图来表示累积经验，而不是孤立的技能。
-- **原始摘要**: arXiv:2611.36935v2 Announce Type: replace-cross Abstract: Equipping large language model agents with reusable skills improves exploration and generalization in agentic reinforcement learning. However,...
-
-### 52. Auditing VideoQA Benchmarks
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.02628
-- **AI 摘要**: 文章讨论了视频问答基准测试的质量问题，并提出了使用格赖斯的四条合作沟通准则来评估视频问题-选项-答案三元组的有效性。
-- **原始摘要**: arXiv:2612.02628v2 Announce Type: replace-cross Abstract: Video question answering (VideoQA) benchmarks are widely used to compare large vision-language models (VLMs). Model rankings receive close att...
-
-### 53. Reliable Activation Steering under Sampling
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27282
-- **AI 摘要**: 文章讨论了语言模型的激活引导方法在重复采样下的可靠性问题，并提出了一种使用强化学习优化引导方向和调整引导强度的方法来提高可靠性。
-- **原始摘要**: arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature...
-
-### 54. Inference Scaling
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27736
-- **AI 摘要**: 文章讨论了如何在推理过程中分配额外计算以提高复杂任务的表现，提出了Inference Scaling算法，该算法通过直接应用多样本反馈来优化当前问题，而无需训练价值网络。
-- **原始摘要**: arXiv:2612.27736v1 Announce Type: new Abstract: Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does...
-
-### 55. Forging Obstacles into Reasoning via Guided Exploration
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27975
-- **AI 摘要**: 该文章讨论了一种名为FORGE的方法，通过引导探索来解决所有错误问题的学习信号问题。
-- **原始摘要**: arXiv:2612.27975v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1%...
-
-### 56. Budget-Aware State Criticality via Optimal Interventions under Decaying Agency
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28610
-- **AI 摘要**: 该文章讨论了在衰减代理策略下，通过最优干预来识别关键状态的方法，属于强化学习领域，但重点在于如何通过干预来识别关键状态，而不是直接讨论模型训练或推理服务等。
-- **原始摘要**: arXiv:2612.28610v1 Announce Type: new Abstract: In reinforcement learning, critical states are situations where the chosen action has a disproportionately large impact on the final outcome. Identifyin...
-
-### 57. EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29131
-- **AI 摘要**: 文章讨论了EvoSynth框架，该框架通过自我进化和无需执行环境的方法来动态调整训练数据分布，以适应模型的能力和弱点。同时引入了LLM驱动的世界模拟器来直接模拟模型与工具交互时的观察。
-- **原始摘要**: arXiv:2612.29131v1 Announce Type: new Abstract: Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying...
-
-### 58. Generative Verification of Evolving Code States for Early Feedback and RL Rewards
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29253
-- **AI 摘要**: 该文章讨论了一种名为CodeVerifier的工具，它能够在代码状态的生成过程中提供可验证的奖励，以改进决策过程，特别是在大规模应用中。
-- **原始摘要**: arXiv:2612.29253v1 Announce Type: new Abstract: Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edit...
-
-### 59. ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27334
-- **AI 摘要**: 本文介绍了一种名为ToyBlocks的仿真框架，用于机器人抓取和非抓取操作的控制实验。
-- **原始摘要**: arXiv:2612.27334v1 Announce Type: cross Abstract: Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints...
-
-### 60. Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28176
-- **AI 摘要**: 本文提出了一种新的几何引导立体视频合成框架GeoSVS，该框架能够通过预训练的视频扩散模型实现无训练的立体视频生成。
-- **原始摘要**: arXiv:2612.28176v1 Announce Type: cross Abstract: Despite the remarkable success of video diffusion models in high-fidelity generation, synthesizing stereo video remains challenging due to the demand...
-
-### 61. IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28180
-- **AI 摘要**: 该文章讨论了一种名为IMA-XR的架构，用于在增强现实（XR）环境中构建交互式运动代理，这些代理能够理解和响应人类运动、语言和场景上下文，并在实时和计算限制下执行动作。
-- **原始摘要**: arXiv:2612.28180v1 Announce Type: cross Abstract: Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied act...
-
-### 62. Iditarod: What Makes a Good Distributed Trace Representation?
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29133
-- **AI 摘要**: 文章讨论了分布式跟踪表示学习的基准测试，涉及机器学习和软件工程领域。
-- **原始摘要**: arXiv:2612.29133v1 Announce Type: cross Abstract: Distributed traces (graph-based records of individual request executions) are critical for understanding and operating production software systems acr...
-
-### 63. PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine via Local-Remote LLM Collaboration
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2609.38458
-- **AI 摘要**: 文章讨论了通过本地临床大语言模型(LLM)和远程模型协作来实现医疗隐私保护的系统。
-- **原始摘要**: arXiv:2609.38458v2 Announce Type: replace Abstract: Clinical large language model (LLM) agents deployed locally can consult more capable remote models, but doing so risks exposing patient information....
-
-### 64. Beyond Scalar IoU: Structured Verification from Rollout Groups for Video Temporal Grounding
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2610.07601
-- **AI 摘要**: 文章讨论了用于视频时序定位的RLVR框架，提出了SUTURE方法来利用rollout组的结构进行验证，展示了验证器可以分解为标准IOU项和由rollout组确定的协方差修正。
-- **原始摘要**: arXiv:2610.07601v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR) provides a natural framework for adapting pretrained models to video temporal grounding, where...
+- **链接**: https://arxiv.org/abs/2610.17953
+- **AI 摘要**: 该文章讨论了一种名为Agent-Reflex的训练框架，旨在激励语言代理进行主动反思。文章提出了解决现有方法在监督反思学习和故障恢复方面不足的问题。
+- **原始摘要**: arXiv:2610.17953v2 Announce Type: replace Abstract: Large language models have evolved from single-turn chatbots into interactive agents capable of long-horizon reasoning. In real deployments, MCP too...
 
-### 65. Towards Robust Vision-Language Reasoning: A Multi-Stage Optimization Pipeline with Masked Diffusion Model
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2611.15238
-- **AI 摘要**: 文章讨论了使用多阶段优化管道来改进视觉语言模型在自动驾驶中的表现，特别是在训练和推理过程中克服了领域差距。
-- **原始摘要**: arXiv:2611.15238v2 Announce Type: replace Abstract: Discrete diffusion generation is emerging as a competitive alternative to autoregressive generation by denoising the entire token sequence through i...
-
-### 66. Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2611.30200
-- **AI 摘要**: 本文提出了一种多智能体强化学习框架，用于优化AI技术的采用策略，以避免负面影响。
-- **原始摘要**: arXiv:2611.30200v2 Announce Type: replace Abstract: AI technologies and AI agents play increasingly important roles in human society, including in education, economics, and research. Adopting AI techn...
-
-### 67. Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.17213
-- **AI 摘要**: 该文章讨论了如何使用强化学习将基于队列的搜索行为编码到MDP中，以用于自动化时序规划。
-- **原始摘要**: arXiv:2612.17213v2 Announce Type: replace Abstract: Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning. The core idea...
-
-### 68. SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年05月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2605.13672
-- **AI 摘要**: 这篇文章讨论了一个用于研究音频分类中捷径学习的新基准，涉及模型在背景信号和前景内容之间利用虚假相关性的情况。
-- **原始摘要**: arXiv:2605.13672v2 Announce Type: replace-cross Abstract: Few-shot classification (FSC) is widely used for learning from limited labeled data, yet most evaluations implicitly assume that target concep...
-
-### 69. Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
+### 116. Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2610.01892
-- **AI 摘要**: 文章讨论了如何通过Selection-based Structured Reasoning框架来改进多模态代理的推理过程，以减少推理时间和成本。
-- **原始摘要**: arXiv:2610.01892v3 Announce Type: replace-cross Abstract: Multimodal agents commonly generate free-form reasoning before each action. For small models, limited model capacity can result in lengthy rea...
+- **链接**: https://arxiv.org/abs/2610.20417
+- **AI 摘要**: 该文章讨论了语言模型在威胁报告中的实体提取任务中的置信度评分，通过评估三个模型在93个威胁报告中的表现，发现模型在识别特定威胁报告中的实体方面存在误报和漏报问题。
+- **原始摘要**: arXiv:2610.20417v3 Announce Type: replace Abstract: When a threat report names several groups that used the same exploit, a language model may confidently extract all of them. An analyst reviewing a s...
 
-### 70. Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.12073
-- **AI 摘要**: 该文章讨论了基于IEC 61850标准的数字变电站测试平台，旨在解决电力系统中日益扩大的网络攻击面问题，通过提供一个包含行业级设备的基准数据集来促进有效的网络安全解决方案的发展和评估。
-- **原始摘要**: arXiv:2612.12073v2 Announce Type: replace-cross Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern...
-
-### 71. Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27440
-- **AI 摘要**: 该文章讨论了使用基础模型和语言推理来理解和执行室内导航中的显式和隐式命令，涉及感知基础、推理检索深度、命令类型和物体关系属性等因素。
-- **原始摘要**: arXiv:2612.27440v1 Announce Type: new Abstract: Indoor robots typically rely on predefined, region-based navigation, which limits their capability of interpreting natural language commands. This paper...
-
-### 72. Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27559
-- **AI 摘要**: 该文章讨论了六种深度强化学习算法在基于物理的Simulink/Simscape环境中的性能测试，重点是自由漂浮空间机器人的路径跟踪任务。
-- **原始摘要**: arXiv:2612.27559v1 Announce Type: new Abstract: The base reaction of free-floating space robots (FFSRs) complicates Cartesian path tracking of their end-effector. On-orbit data are scarce, making simu...
-
-### 73. Multiple Shooting for Gradient-Based Planning with World Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.27954
-- **AI 摘要**: 本文提出了一种新的多射击规划方法，用于基于世界模型的轨迹优化问题，旨在解决标准方法存在的问题。
-- **原始摘要**: arXiv:2612.27954v1 Announce Type: new Abstract: Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system fr...
-
-### 74. RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28726
-- **AI 摘要**: 该文章讨论了在动态人类环境中机器人导航的基准测试和改进，涉及安全和合规性。
-- **原始摘要**: arXiv:2612.28726v1 Announce Type: new Abstract: Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce...
-
-### 75. ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.28978
-- **AI 摘要**: 这篇文章讨论了一个用于探索接触丰富操作中力整合的基准测试ForceLab，属于Harness工程类别。
-- **原始摘要**: arXiv:2612.28978v1 Announce Type: new Abstract: Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies...
-
-### 76. PEAR-Go: Learning to Use Robots Efficiently
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29072
-- **AI 摘要**: 该文章讨论了一种名为PEAR-Go的方法，旨在改进机器人使用代理（RUAs）的学习效率，通过改进训练方法来减少训练成本。
-- **原始摘要**: arXiv:2612.29072v1 Announce Type: new Abstract: Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but a...
-
-### 77. What Your Policy Cannot See: Robot Data Curation via Observability Estimation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29411
-- **AI 摘要**: 文章讨论了通过信息理论框架FOCUS来量化离线机器人演示中的可观测性，以帮助筛选出具有更高可观测性的演示数据。
-- **原始摘要**: arXiv:2612.29411v1 Announce Type: new Abstract: Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant in...
-
-### 78. Executable contracts and version selection govern capability retention in artificial intelligence agents
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.29296
-- **AI 摘要**: 该文章讨论了人工智能代理在隔离会话间传递控制软件时，如何通过执行合同框架保持能力的问题。文章介绍了TENET框架，该框架结合了执行合同和版本选择机制。
-- **原始摘要**: arXiv:2612.29296v1 Announce Type: cross Abstract: Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified ph...
-
-### 79. Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年05月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2605.02739
-- **AI 摘要**: 本文提出了一种名为Latent Bridge的方法，用于减少双系统视觉语言动作模型的VLM背板调用次数，从而提高效率。
-- **原始摘要**: arXiv:2605.02739v2 Announce Type: replace Abstract: Dual-system Vision-Language-Action (VLA) models achieve state-of-the-art robotic manipulation but are bottlenecked by the VLM backbone, which must e...
-
-### 80. Beyond Task Success: Stage-Wise Reliability of World Model Planning under Sensing Degradation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2609.07126
-- **AI 摘要**: 该文章讨论了世界模型规划中感知降级对任务成功的影响，未涉及具体技术细节或产品应用。
-- **原始摘要**: arXiv:2609.07126v2 Announce Type: replace Abstract: In world model planning, sensing inputs pass through an encoder and predictor before affecting planner decisions, so final task success alone cannot...
-
-### 81. HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年10月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2610.23479
-- **AI 摘要**: 文章介绍了一种名为HexaShell的框架，该框架用于在模拟和现实世界中控制机器人。HexaShell共享所有任务的机器人API、代理循环和沙箱，使得模型无需猜测距离即可编写代码。
-- **原始摘要**: arXiv:2610.23479v4 Announce Type: replace Abstract: Agents built on vision language models (VLMs) can control robots by writing code. The strongest of them write code for each task over many rounds of...
-
-### 82. VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.13613
-- **AI 摘要**: 该文章介绍了一种新的硬件在环（HIL）框架VLA-HIL，用于评估视觉语言动作（VLA）模型在嵌入式平台上的执行效率和行为。
-- **原始摘要**: arXiv:2612.13613v2 Announce Type: replace Abstract: Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot man...
-
-### 83. How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.17736
-- **AI 摘要**: 该文章讨论了如何将控制屏障函数整合到强化学习中以实现机器人导航的安全性，包括不同的整合策略和性能指标。
-- **原始摘要**: arXiv:2612.17736v2 Announce Type: replace Abstract: Reinforcement learning (RL) provides a flexible framework for robot navigation by learning long-horizon behaviors that balance multiple task objecti...
-
-### 84. "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2612.20742
-- **AI 摘要**: 该文章讨论了一种分离视觉语言模型和控制模型的方法，用于机器人操作。文章未涉及具体的技术实现细节，主要在理论层面提出了一种新的方法。
-- **原始摘要**: arXiv:2612.20742v2 Announce Type: replace Abstract: Manipulation needs two different capabilities: knowing what objects are and what an instruction asks for, and moving a gripper precisely in a closed...
-
-### 85. Before Autonomy Takes Control: Software Testing in Robotics
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年02月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://arxiv.org/abs/2602.02293
-- **AI 摘要**: 文章讨论了机器人系统软件测试的研究现状，指出系统级测试占主导地位，但测试规划和需求跟踪记录不足，提出了机器人软件测试的模板。
-- **原始摘要**: arXiv:2602.02293v2 Announce Type: replace-cross Abstract: Robotic systems are complex and safety-critical software systems. They need to be tested thoroughly, which is challenging, since software need...
-
-### 86. Self-Improvement in the Physical WorldSkild Team·Dec 9, 2026FlowDPG uses reinforcement learning to improve flow-matching robot policies from real-world experience.
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://www.skild.ai/blogs/self-improvement-physical-world
-- **AI 摘要**: FlowDPG团队使用强化学习从实际经验中改进流匹配机器人的策略。
-
-### 87. Learning by watching human videosSkild AI Team·Jan 12, 2026At Skild AI, we believe teleoperation alone cannot bridge the gap to foundation-model scale. We explore how…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://www.skild.ai/blogs/learning-by-watching
-- **AI 摘要**: Skild AI团队探讨如何通过观看人类视频学习来弥补远程操作的不足。
-
-### 88. Progress on FlashProve: New features and improved efficiency
-- **来源**: Anthropic Research (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: research
-- **优先级**: high
-- **分类**: Harness工程
-- **链接**: https://www.anthropic.com/research/progress-on-flashprove
-- **AI 摘要**: 摘要介绍了FlashProve的新功能和效率提升。
-
-## 🏷️  具身智能
-
-**116 篇文章**
-
-### 1. 模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人
-- **来源**: 量子位 (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:40:54 +0000 (今天)
-- **类型**: news
-- **优先级**: low
-- **分类**: 具身智能
-- **链接**: https://www.qbitai.com/2026/12/518834.html
-- **AI 摘要**: 文章介绍了自变量机器人公司推出的椰仔服务机器人，该机器人采用了WUKI-B具身通用模型，通过简洁的轮式双臂结构实现了灵活移动与双臂协同操作，同时配备了自研夹爪和三指灵巧手，能够满足酒店、康养、文旅等复杂服务场景的需求。文章强调了通用模型在机器人硬件设计中的应用，指出通过模型承担通用智能与任务泛化，本体则围绕具体服务需求设计更轻量、更灵活的硬件，从而减少复杂硬件堆叠。
-- **原始摘要**: WALL-B具身通用模型撑起复杂任务
-
-### 2. MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Mon, 21 Dec 2026 19:20:15 -0500 (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come
-- **AI 摘要**: MQ-25 Stingray无人机成功完成了875英里的非停飞飞行测试，展示了未来可能的发展潜力。文章主要关注的是MQ-25无人机的技术性能。
-- **原始摘要**: The MQ-25 has now been delivered to Patuxent River for testing, where its extreme endurance potential will surely be explored. The post MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek A...
-
-### 3. See as I Move, Move as I See: World Modeling with Human Motion
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28024
-- **AI 摘要**: 该文章讨论了一种结合了人类运动和视角感知的世界模型SeeMo，旨在统一未来视频生成和基于自体视频的三维运动重建。
-- **原始摘要**: arXiv:2612.28024v1 Announce Type: new Abstract: Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from...
-
-### 4. UniPLM: Unified Physical Language Model for Autonomous Driving
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28074
-- **AI 摘要**: 文章讨论了UniPLM模型，该模型旨在解决自动驾驶中的两个主要问题：缺乏物理基础的通用视觉语言模型和顺序架构的严重推理延迟。文章提出了一种统一框架，该框架结合了未来场景生成、路径规划和场景推理。
-- **原始摘要**: arXiv:2612.28074v1 Announce Type: new Abstract: Recent advancements in Vision-Language Models (VLMs) and Generative World Models have catalyzed a paradigm shift in end-to-end autonomous driving. Howev...
-
-### 5. End-to-End Driving via Decoupled Camera-LiDAR World Modeling
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28093
-- **AI 摘要**: 该文章讨论了一种新的方法ClearDrive，用于改进自动驾驶系统中的相机和激光雷达模型，以应对遮挡的制动灯等问题。
-- **原始摘要**: arXiv:2612.28093v1 Announce Type: new Abstract: Even with 3D LiDAR, end-to-end driving models can fail when minor 2D visual cues such as brake lights are obscured. Across 118 unseen traffic queues, di...
-
-### 6. RoboForcing: Streaming Action-Conditioned World Models across Embodiments
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28590
-- **AI 摘要**: 文章讨论了RoboForcing模型，该模型用于训练视频世界模型以模拟物理交互，适用于机器人和人类交互视频。模型使用混合专家（MoE）扩散变换器进行训练，参数规模较大。
-- **原始摘要**: arXiv:2612.28590v1 Announce Type: new Abstract: Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as po...
-
-### 7. AnySole: Visual-Tactile Human Motion Reconstruction under Visual Failure
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28751
-- **AI 摘要**: 本文介绍了一种名为AnySole的人工智能框架，用于在视觉失效的情况下重建人类运动。该框架结合了视觉和触觉信息。
-- **原始摘要**: arXiv:2612.28751v1 Announce Type: new Abstract: Human motion is driven by continuous physical interaction between the body and the environment. Monocular vision struggles to observe this process when...
-
-### 8. TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29210
-- **AI 摘要**: 文章讨论了一种名为TriLoupe的自进化多模态代理，用于分类学识别和发现。它能够综合图像、DNA和分类文本证据，并在证据支持的最具体级别作出回答。
-- **原始摘要**: arXiv:2612.29210v1 Announce Type: cross Abstract: Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine th...
-
-### 9. DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29367
-- **AI 摘要**: 文章讨论了一种名为DangerWorld的安全关键世界模型，该模型用于生成自动驾驶政策训练和评估的场景，以解决当前世界模型偏向生成安全未来的偏见问题。
-- **原始摘要**: arXiv:2612.29367v1 Announce Type: cross Abstract: World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predo...
-
-### 10. CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年05月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2605.10426
-- **AI 摘要**: 文章讨论了一种名为CoWorld-VLA的多专家世界推理框架，用于增强自动驾驶中的视觉语言行动模型，以生成更有效的行动计划。
-- **原始摘要**: arXiv:2605.10426v4 Announce Type: replace Abstract: Vision-Language-Action (VLA) models have emerged as a promising paradigm for end-to-end autonomous driving. However, existing reasoning mechanisms s...
-
-### 11. FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年07月
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2607.28225
-- **AI 摘要**: 本文提出了一种名为FaithEyes的多智能体自判断框架，用于解决视觉语言模型在使用工具时往往不准确的问题。
-- **原始摘要**: arXiv:2607.28225v3 Announce Type: replace Abstract: Agentic vision-language models (VLMs), which interleave textual reasoning with explicit tool calls such as cropping and code-based image manipulatio...
-
-### 12. EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+### 117. ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
-- **优先级**: medium
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2611.40737
-- **AI 摘要**: 该文章介绍了一个用于解决自体视频因果问题的基准测试集EgoSPARK，涉及视频模型识别因果关系中的关键事件、手-物交互、功能角色和事件依赖性。
-- **原始摘要**: arXiv:2611.40737v2 Announce Type: replace Abstract: Answering causal questions about egocentric videos requires more than localizing visual evidence: a model must identify which events matter, which o...
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.05036
+- **AI 摘要**: 该文章讨论了一种新的框架ToolSpace，用于生成工具为中心的环境，以支持长期代理使用跨MCP服务的多种工具。
+- **原始摘要**: arXiv:2611.05036v2 Announce Type: replace Abstract: Large language models are deployed as long-horizon agents that compose diverse tools across MCP services into executable workflows. Existing MCP env...
 
-### 13. 0xClaw: Autonomous Open-ended Agents with Phase-aware Budget Allocation and Temporal Pressure
+### 118. Twists and Turns: A Graph-Based Benchmark and Framework for Long-Term Memory in Exploration Tasks
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.06414
+- **AI 摘要**: 该文章讨论了用于评估长期记忆在探索任务中的基准测试框架，重点在于模型如何记住解决方案以及如何根据中间结果和早期尝试进行调整。
+- **原始摘要**: arXiv:2611.06414v3 Announce Type: replace Abstract: Long-term problem-solving processes, such as scientific research and software development, proceed along an evolving trial-and-error trajectory towa...
+
+### 119. AfriNORM: Benchmarking Normative Reasoning and Cultural Biases in Large Language Models across Hausa, Yor\`ub\'a and Igbo Cultures
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.22580
+- **AI 摘要**: 该文章讨论了针对非洲几种语言（Hausa, Yoruba, Igbo）的文化规范和禁忌的大型语言模型基准测试，旨在评估这些模型在非洲社会文化环境中的规范推理能力。
+- **原始摘要**: arXiv:2611.22580v2 Announce Type: replace Abstract: While large language models (LLMs) are increasingly deployed across various African sectors, current evaluation benchmarks are insufficient to asses...
+
+### 120. Which State Should Prediction Read? A Mechanistic Analysis of State-Prediction Separation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.36917
+- **AI 摘要**: 文章讨论了如何分离Transformer解码器中的状态预测角色，提出了一种Sequential方法，该方法在验证损失和零样本准确性方面表现优于Transformer。
+- **原始摘要**: arXiv:2611.36917v3 Announce Type: replace Abstract: Each hidden state in a decoder-only Transformer stores context for later tokens and predicts the next token. To isolate these roles, we split them i...
+
+### 121. EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28107
-- **AI 摘要**: 本文介绍了一种名为0xClaw的多智能体框架，用于处理开放-ended项目中的任务分配和时间压力。
-- **原始摘要**: arXiv:2612.28107v1 Announce Type: new Abstract: Large language model agents handle structured coding tasks well, but open-ended projects are harder. A hackathon gives an agent an open goal, a hard dea...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.17597
+- **AI 摘要**: 文章讨论了EfficientJev框架，该框架通过减少布局数量来加速大型语言模型在动态环境中做出类型决策，避免了生成带来的偏见。
+- **原始摘要**: arXiv:2612.17597v3 Announce Type: replace Abstract: Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficienc...
 
-### 14. Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks
+### 122. BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28729
-- **AI 摘要**: 本文介绍了一种名为Duplex-Qwen3-4B的全双工语言模型，它能够在对话过程中同时听取和发言。
-- **原始摘要**: arXiv:2612.28729v1 Announce Type: new Abstract: Spoken conversation is not a sequence of turns. People start before the other has finished, stop when they are interrupted, say "mm-hmm" without taking...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.20240
+- **AI 摘要**: 文章讨论了用于评估跨多语言视角和文化遗产的BHASHAVEDA平台，用于测试模型是否能够超越文化记忆，产生基于证据且敏感于社区的推理。
+- **原始摘要**: arXiv:2612.20240v2 Announce Type: replace Abstract: Large language models and vision-language models are increasingly deployed across culturally diverse settings, yet their ability to interpret fine-g...
 
-### 15. Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech
+### 123. Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28911
-- **AI 摘要**: 该项目报告介绍了ALICE，一个模块化的全双工AI伴侣，具有长期记忆和表达性语音。ALICE在中断响应、工具传递和实时对话方面表现出色。
-- **原始摘要**: arXiv:2612.28911v1 Announce Type: cross Abstract: Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a...
-
-### 16. Online Predictive Coding for Adaptive Shape Control of Soft Robots
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27250
-- **AI 摘要**: 文章讨论了在线预测编码在软机器人形状控制中的应用，提出了一种基于生物系统的在线学习网络，用于改进控制器，避免了传统方法的局限。
-- **原始摘要**: arXiv:2612.27250v1 Announce Type: cross Abstract: Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling...
-
-### 17. SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28671
-- **AI 摘要**: 本文提出了一种新的SpikeRWKV模型，用于处理事件驱动的视觉任务，该模型结合了高效的全局空间聚合和显式的时序建模。
-- **原始摘要**: arXiv:2612.28671v1 Announce Type: cross Abstract: Spiking neural networks (SNNs) offer an energy-efficient backbone for event-based vision, where accurate recognition requires both spatial modeling of...
-
-### 18. Native-RUA: Learning to Use Robots Beyond Action Policies
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28879
-- **AI 摘要**: 文章讨论了Native-RUA模型，该模型能够从RGB视图和机器人状态中生成可执行的Python子目标，适用于机器人操作。
-- **原始摘要**: arXiv:2612.28879v1 Announce Type: cross Abstract: Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and...
-
-### 19. Spiking World-Action Models for Robotic Manipulation
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2611.30041
-- **AI 摘要**: 该文章讨论了如何使用稀疏任务骨架作为世界状态的卷积神经网络（CNN）模型，以减少计算量，从而适用于机器人。文章提出了一种基于生物运动控制的稀疏任务骨架，它仅关注任务的关键位置。
-- **原始摘要**: arXiv:2611.30041v3 Announce Type: replace-cross Abstract: World action models (WAMs) predict how the world responds to actions and offer a promising path toward general embodied intelligence, but they...
-
-### 20. Large Language Models Can Edit Robot Policies in Weight Space
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.14417
-- **AI 摘要**: 文章讨论了大型语言模型如何直接修改部署机器人控制策略的权重，而无需重新训练。这是对机器人控制领域的一项新研究。
-- **原始摘要**: arXiv:2612.14417v2 Announce Type: replace-cross Abstract: Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability rema...
-
-### 21. Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning
-- **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27115
-- **AI 摘要**: 文章讨论了一种名为ThinkMorph-MiHa的模型，该模型能够同时使用视觉想象和视觉工具使用两种方法进行视觉推理，以克服单一方法的局限性。
-- **原始摘要**: arXiv:2612.27115v2 Announce Type: replace-cross Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images...
-
-### 22. AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27251
-- **AI 摘要**: 本文介绍了一种名为AnchorNav的框架，用于解决3D游戏中的长期导航问题，该框架利用了局部视觉锚点和持久性全局锚点。
-- **原始摘要**: arXiv:2612.27251v1 Announce Type: new Abstract: Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remai...
-
-### 23. COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27404
-- **AI 摘要**: 文章讨论了COOK-E基准测试，旨在评估机器人在长周期厨房任务中的协作能力，涉及人类和机器人之间的复杂交互。文章属于具身智能类别。
-- **原始摘要**: arXiv:2612.27404v1 Announce Type: new Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of rob...
-
-### 24. Scaling Unattended Evolution of Robot-Use Agents in the Real World
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27471
-- **AI 摘要**: 该文章讨论了一种名为COHERE的方法，用于在真实世界中实现机器人使用代理（RUAs）的自我进化，解决了手动场景重置、单个代理负担过重的规划和执行、推理延迟以及同步反射导致的机器人暂停执行等问题。
-- **原始摘要**: arXiv:2612.27471v1 Announce Type: new Abstract: Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual s...
-
-### 25. End-to-End Test-Time Training for Object Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27496
-- **AI 摘要**: 本文研究了在测试时间进行对象导航的持续学习，提出了End-to-End Test-Time Training框架，以改善从稀疏纠正信号中学习的有效性。
-- **原始摘要**: arXiv:2612.27496v1 Announce Type: new Abstract: We study object navigation from the perspective of continual learning at test time, where a robot operates in a single unseen environment revealed upon...
-
-### 26. Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27750
-- **AI 摘要**: 文章讨论了一种机器人系统，该系统通过触觉和重量检测来验证视觉语言模型在核手套箱中的废物分类声明。
-- **原始摘要**: arXiv:2612.27750v1 Announce Type: new Abstract: A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot...
-
-### 27. Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27774
-- **AI 摘要**: 文章讨论了视觉语言模型在报告抓取物体时上轴方向的报告格式问题，指出指向两个端点的报告方式在七种未调优的开放视觉语言模型中表现最佳。
-- **原始摘要**: arXiv:2612.27774v1 Announce Type: new Abstract: A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads, ki...
-
-### 28. Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27860
-- **AI 摘要**: 该文章讨论了一种通过经验驱动学习来提升机器人政策适应新任务能力的方法，使用冻结的基础模型在推理时生成动作或控制程序。
-- **原始摘要**: arXiv:2612.27860v1 Announce Type: new Abstract: Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot po...
-
-### 29. Language-Guided Manipulation Planning with Implicit and Explicit Specifications
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27959
-- **AI 摘要**: 该文章讨论了一种名为LEXIS的规划器，它能够验证返回的计划是否满足显式的任务要求，并继续寻找更高隐式的计划质量。文章主要涉及机器人和规划技术。
-- **原始摘要**: arXiv:2612.27959v1 Announce Type: new Abstract: Language-based task specifications offer an intuitive way to instruct robots in human-centric environments, yet some instructions map cleanly to verifia...
-
-### 30. Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27965
-- **AI 摘要**: 本文介绍了一种用于双臂操作的新模型PeaceVLA，该模型在合成数据和真实数据上联合训练，提高了任务成功率。
-- **原始摘要**: arXiv:2612.27965v1 Announce Type: new Abstract: We present PeaceVLA, our entry to the final phase of RoboSynChallenge 2026. It is a single multitask $\pi_{0.5}$ policy for the ten bimanual tasks, trai...
-
-### 31. A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27980
-- **AI 摘要**: 本文提出了一种用于腱驱动连续体机器人的紧凑型命令模型，该模型能够预测全中心线，适用于需要考虑摩擦、松弛和传输滞后效应的碰撞感知规划和形状感知控制。
-- **原始摘要**: arXiv:2612.27980v1 Announce Type: new Abstract: Reliable whole-body models are needed for collision-aware planning and shape-aware control of continuum robots. In tendon-driven systems, however, frict...
-
-### 32. Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28005
-- **AI 摘要**: 本文提出了一种新的在线强化学习框架SRS，用于改进机器人政策，该框架保留了基础政策并添加了辅助模块，以提高性能。
-- **原始摘要**: arXiv:2612.28005v1 Announce Type: new Abstract: Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning...
-
-### 33. DA-PHNO: Disturbance-Aware Port-Hamiltonian Neural ODE for Quadrotor Dynamics Modeling under Wind
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28078
-- **AI 摘要**: 该文章讨论了一种新的神经ODE模型DA-PHNO，用于改进四旋翼在风干扰下的动力学建模。
-- **原始摘要**: arXiv:2612.28078v1 Announce Type: new Abstract: Accurate dynamics modeling is essential for quadrotor state prediction, planning, and control. By preserving physical structure and energy-balance prope...
-
-### 34. Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28126
-- **AI 摘要**: 该文章讨论了如何利用低成本的‘声学相机’来感知被遮挡的接触动态，以增强机器人的操作任务。文章介绍了使用麦克风阵列进行声波定位，并结合RGB相机生成声视频的方法。
-- **原始摘要**: arXiv:2612.28126v1 Announce Type: new Abstract: Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are cr...
-
-### 35. Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28129
-- **AI 摘要**: 该文章讨论了一种闭环全局空间记忆框架LoopNav，用于解决 embodied agents 在持久环境中解决连续任务时存在的局部记忆碎片化和决策短视问题。
-- **原始摘要**: arXiv:2612.28129v1 Announce Type: new Abstract: Lifelong object navigation requires embodied agents to solve successive tasks in persistent environments while retaining and reusing knowledge acquired...
-
-### 36. DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28140
-- **AI 摘要**: 本文提出了一种用于低刚度系列弹性驱动器的分离式模拟到现实框架DAS-Sim2Real，以解决腿部机器人在模拟和现实世界中的迁移问题。
-- **原始摘要**: arXiv:2612.28140v1 Announce Type: new Abstract: Reinforcement learning has significantly improved the locomotion capability of legged robots, but Sim2Real transfer remains challenging for robots equip...
-
-### 37. GoWAM: World Action Models with Subgoal Imagination
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28160
-- **AI 摘要**: 文章讨论了World Action Models（WAMs）在机器人操作中的应用，提出了一种新的模型GoWAM，通过引入子任务想象来指导长期动作学习，以提高任务完成的效率。
-- **原始摘要**: arXiv:2612.28160v1 Announce Type: new Abstract: World Action Models (WAMs) jointly predict future visual dynamics and robot actions, offering a promising paradigm for robotic manipulation. However, pr...
-
-### 38. Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28177
-- **AI 摘要**: 本文提出了一种新的WAM架构Gae-WAM，通过几何动作效应连接视觉预测和动作预测，提高了机器人操作的效率。
-- **原始摘要**: arXiv:2612.28177v1 Announce Type: new Abstract: World action models (WAMs) use future visual prediction to support robot action learning. Complete future observations contain object motion, background...
-
-### 39. ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28200
-- **AI 摘要**: 该文章介绍了一种新的学习方法ST-ICL，用于从演示中进行上下文学习，以适应新的任务，而无需特定的任务训练。
-- **原始摘要**: arXiv:2612.28200v1 Announce Type: new Abstract: Adapting robotic manipulation policies to new tasks often requires additional data collection and training. In-context learning allows robots to adapt t...
-
-### 40. Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28251
-- **AI 摘要**: 本文提出了一种新的方法Ego2Robot，用于从单目人类视频生成机器人演示，该方法专注于恢复任务结果、支撑表面和接触约束，而不是复制人类关节运动。
-- **原始摘要**: arXiv:2612.28251v1 Announce Type: new Abstract: Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and h...
-
-### 41. Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28265
-- **AI 摘要**: 该文章讨论了通过实现实验、观察和进化（Act, Observe, Evolve, AOE）框架来学习复杂可变形物体的操纵方法，该框架结合了结构先验和来自真实互动的4D监督，以实现物理实验过程中的学习。
-- **原始摘要**: arXiv:2612.28265v1 Announce Type: new Abstract: How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to r...
-
-### 42. SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28275
-- **AI 摘要**: 文章讨论了SuperServo模型如何结合精确控制和轨迹规划来执行基础模型的决策，适用于机器人操作。文章提到了在模拟环境中的应用效果。
-- **原始摘要**: arXiv:2612.28275v1 Announce Type: new Abstract: A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). Wha...
-
-### 43. EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28282
-- **AI 摘要**: 本文介绍了一种名为EgoFusion的系统，用于在野外环境下同时对头部和手腕摄像头进行视觉-惯性里程计（VIO）定位，无需预先构建的地图、外部标记或预定的校准运动。
-- **原始摘要**: arXiv:2612.28282v1 Announce Type: new Abstract: Fusing head and wrist views for 3-D hand reconstruction and object pose estimation requires spatially and temporally aligned camera trajectories. Howeve...
-
-### 44. PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28310
-- **AI 摘要**: 本文介绍了一种新的强化学习方法PianoDream，用于高效地通过不同的世界模型来演奏钢琴。
-- **原始摘要**: arXiv:2612.28310v1 Announce Type: new Abstract: Bimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy...
-
-### 45. Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28315
-- **AI 摘要**: 该文章讨论了如何从未分段的演示中无监督地发现动作抽象，以解决机器人执行长期任务中的动作片段与整体过程之间的挑战。
-- **原始摘要**: arXiv:2612.28315v1 Announce Type: new Abstract: Robots can perform increasingly diverse manipulation tasks, yet bridging short action chunks and whole processes for long-horizon execution remains chal...
-
-### 46. GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28344
-- **AI 摘要**: 文章讨论了通过物理知识和触觉反馈来改进多指操纵策略，以实现跨形态的精细操纵。
-- **原始摘要**: arXiv:2612.28344v1 Announce Type: new Abstract: Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-impr...
-
-### 47. GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28387
-- **AI 摘要**: 本文提出了一种新的世界动作模型GAF-WAM，通过直接几何条件化来提高机器人操作的精确性。
-- **原始摘要**: arXiv:2612.28387v1 Announce Type: new Abstract: Robotic manipulation requires precise 3D spatial reasoning, yet world action models (WAMs) built on pretrained video generators operate on appearance-ce...
-
-### 48. Active Endoscope Control for Bimanual Handover:Action Feasibility and Lower Bounds on Motion
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28394
-- **AI 摘要**: 本文讨论了在双手持交接过程中，机器人如何通过动作可行性来限制移动范围，并给出了最低移动角度的下限。
-- **原始摘要**: arXiv:2612.28394v1 Announce Type: new Abstract: In bimanual handover, a robot may have to move the endoscope before it can tell whether the current view suffices for gripper closure. Using jaw and obj...
-
-### 49. Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28474
-- **AI 摘要**: 文章讨论了如何使用Koopman方法精确建模和控制四旋翼飞行器，提出了一个新的109维线性Koopman模型，能够捕捉输入耦合并限制近似到漂移。
-- **原始摘要**: arXiv:2612.28474v1 Announce Type: new Abstract: Koopman methods enable linear control of nonlinear robotic systems. However, exact finite-dimensional models remain rare, and the existing analytical qu...
-
-### 50. Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28606
-- **AI 摘要**: 本文提出了一种新的VLA模型Graph2Act-VLA，用于长周期操作中目标对象的状态表示。
-- **原始摘要**: arXiv:2612.28606v1 Announce Type: new Abstract: Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. H...
-
-### 51. SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28667
-- **AI 摘要**: 文章介绍了一种名为SOFT-VLA的政策，它能够预测软机器人在视觉观察、任务特定目标和先前压力命令下的气压变化序列，无需机械感知反馈。文章在MuJoCo上训练并评估了SOFT-VLA在视觉轨迹跟踪和自然语言指令下的持续抓取和放置任务上的性能。
-- **原始摘要**: arXiv:2612.28667v1 Announce Type: new Abstract: Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent pro...
-
-### 52. Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28708
-- **AI 摘要**: 该文章讨论了用于平面肌腱驱动连续机器人（如软体机器人）的动态模型，该模型直接预测了Cartesian骨干几何形状。
-- **原始摘要**: arXiv:2612.28708v1 Announce Type: new Abstract: Task-space feedback and state estimation for tendon-driven continuum robots motivate dynamic models that directly predict Cartesian backbone geometry. W...
-
-### 53. SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28804
-- **AI 摘要**: 本文提出了一种新的基于尖峰神经元的WAM模型SpikeWAM，用于在有限的计算预算下实现高效的闭环规划。
-- **原始摘要**: arXiv:2612.28804v1 Announce Type: new Abstract: World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitate...
-
-### 54. ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28817
-- **AI 摘要**: 这篇文章讨论了一个物理基础的3D环境任务执行基准ARC-AGI-3D，涉及抽象指令和机器人控制的两个轴。它属于具身智能类别。
-- **原始摘要**: arXiv:2612.28817v1 Announce Type: new Abstract: How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark...
-
-### 55. Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28852
-- **AI 摘要**: 本文提出了一种新的MPPI控制方法Time-Optimal MPPI（TO-MPPI），用于优化机器人任务完成的时间。
-- **原始摘要**: arXiv:2612.28852v1 Announce Type: new Abstract: Robots often need to complete tasks as quickly as possible while respecting physical constraints. Several variants of model predictive path integral (MP...
-
-### 56. Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28861
-- **AI 摘要**: 文章讨论了机器人姿态误差的几何原理，涉及单位复数、单位四元数和单位双四元数，适用于机器人学领域。
-- **原始摘要**: arXiv:2612.28861v1 Announce Type: new Abstract: Regulating the pose of a robot, i.e. its position and orientation, is one of the most common tasks in robotics. However, the error between two orientati...
-
-### 57. Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28887
-- **AI 摘要**: 该文章介绍了一种无需使用ROS（Robot Operating System）知识的教学活动，通过物理机器人路径规划让学生体验真实的机器人导航，避免了复杂的机器人中间件。
-- **原始摘要**: arXiv:2612.28887v1 Announce Type: new Abstract: Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware...
-
-### 58. MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28923
-- **AI 摘要**: 本文介绍了一种新的语言标注动作捕捉数据集MOTIF，该数据集包含手指动作数据，旨在支持人形机器人学习。
-- **原始摘要**: arXiv:2612.28923v1 Announce Type: new Abstract: Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting hum...
-
-### 59. Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28982
-- **AI 摘要**: 该文章讨论了一种新的反射质量度量方法GMRM，用于解决传统MRM在低秩或受限设置下的问题。
-- **原始摘要**: arXiv:2612.28982v1 Announce Type: new Abstract: Reflected mass is widely used to assess collision severity in physical human-robot interaction. Mean reflected mass (MRM) summarizes this quantity by av...
-
-### 60. Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.28983
-- **AI 摘要**: 文章讨论了Pelican-Sim 2.0，这是一种统一的世界模型模拟器，用于开放式物理世界交互。它预测了指定动作或指令的视觉后果，适用于导航、自动驾驶、机器人操作和移动操作等多种场景。
-- **原始摘要**: arXiv:2612.28983v1 Announce Type: new Abstract: Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidat...
-
-### 61. DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29037
-- **AI 摘要**: 该文章讨论了一种新的动作生成方法DirectAct，它通过直接预测动作片段而不是传统的去噪方法来减少计算量并保持控制性能。
-- **原始摘要**: arXiv:2612.29037v1 Announce Type: new Abstract: Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative d...
-
-### 62. Some Robots Downstairs: Do robots have a place in Sterile Processing?
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29047
-- **AI 摘要**: 本文探讨了机器人在医院无菌处理部门的应用，尽管手术室的机器人技术已经深入发展，但无菌处理部门的自动化程度仍然较低，主要由于该部门工作缺乏可见性、投资和技术创新。
-- **原始摘要**: arXiv:2612.29047v1 Announce Type: new Abstract: The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for...
-
-### 63. URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29055
-- **AI 摘要**: 本文提出了一种名为URA的方法，能够在几分钟内通过少量真实环境数据提升人类学姿态跟踪器的准确性，该方法利用预训练的WAV变换器来学习不同人类学模型的动态知识。
-- **原始摘要**: arXiv:2612.29055v1 Announce Type: new Abstract: Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adapt...
-
-### 64. HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29099
-- **AI 摘要**: 该文章讨论了Agentic机器人在理解世界而非记忆任务方面的优势，并提出了WorldRUA的概念来解决当前代理在执行精细操作时遇到的问题。
-- **原始摘要**: arXiv:2612.29099v1 Announce Type: new Abstract: Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However,...
-
-### 65. Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29101
-- **AI 摘要**: 该文章讨论了非抓取式移动操作中，带有障碍物的复杂环境中多机器人推动物体的规划方法。
-- **原始摘要**: arXiv:2612.29101v1 Announce Type: new Abstract: Non-prehensile mobile manipulation is challenging, especially with non-holonomic robots. We plan motions for a team of differential drive robots to push...
-
-### 66. Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29141
-- **AI 摘要**: 该文章讨论了一种名为Spec-WAM的模型，该模型能够在机器人执行动作之前预测视频和动作状态，以减少响应延迟。
-- **原始摘要**: arXiv:2612.29141v1 Announce Type: new Abstract: World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation...
-
-### 67. When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29172
-- **AI 摘要**: 该文章讨论了在地图不完整的情况下，使用视觉语言模型进行导航的方法和效果评估。文章涉及机器人导航领域。
-- **原始摘要**: arXiv:2612.29172v1 Announce Type: new Abstract: Real-world mobile robots may not always have access to complete or accurate prior maps. In such cases, vision-language models (VLMs), which combine visu...
-
-### 68. DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29191
-- **AI 摘要**: 该文章介绍了一种名为DualWM的模型，能够在单个扩散网络中同时实现特征空间世界模型和视频生成模型的功能。
-- **原始摘要**: arXiv:2612.29191v1 Announce Type: new Abstract: Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world mo...
-
-### 69. Imitative Autonomous Play for Robotic World Model Data Collection
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29261
-- **AI 摘要**: 该文章讨论了通过模仿自主玩（IAP）政策从少量人类操作玩中学习，以减少人类干预并提高数据收集效率的方法。
-- **原始摘要**: arXiv:2612.29261v1 Announce Type: new Abstract: World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most i...
-
-### 70. DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29272
-- **AI 摘要**: 本文介绍了一种名为DexLoop的系统，用于高效地在边缘云基础设施上进行机器人政策的后训练，显著提高了机器人在真实世界任务中的性能。
-- **原始摘要**: arXiv:2612.29272v1 Announce Type: new Abstract: Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexL...
-
-### 71. Flow Policy Optimization with Steerable Editing
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29330
-- **AI 摘要**: 本文提出了一种新的方法Stearable Flow Editing (SFEdit)，用于优化流政策，该方法通过单一的近似政策改进目标来推导流的倾斜和编辑。
-- **原始摘要**: arXiv:2612.29330v1 Announce Type: new Abstract: Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in b...
-
-### 72. WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29333
-- **AI 摘要**: 文章介绍了一种无需每次控制步骤都进行查询的视觉语言模型（VLM）控制机械手的方法，该方法通过自编写权重的神经网络实现。
-- **原始摘要**: arXiv:2612.29333v1 Announce Type: new Abstract: Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP...
-
-### 73. Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29337
-- **AI 摘要**: Metamorphysics是一个结合了Bullet 4和Tiny Differentiable Simulator的GPU物理引擎，用于真实世界与模拟之间的建模、策略训练和模拟到现实的转移。
-- **原始摘要**: arXiv:2612.29337v1 Announce Type: new Abstract: Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the...
-
-### 74. SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29342
-- **AI 摘要**: 本文介绍了一种从零开始训练的SwiftWAM模型，该模型用于实时操作，避免了预训练视频或视觉语言背板带来的延迟问题。
-- **原始摘要**: arXiv:2612.29342v1 Announce Type: new Abstract: While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific exe...
-
-### 75. EgoCraft: A Recipe for Turning Human Experience into Robot Skills
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29351
-- **AI 摘要**: 该文章讨论了如何利用人类视角的视频数据来训练机器人技能，涉及数据处理和数据增强的方法。
-- **原始摘要**: arXiv:2612.29351v1 Announce Type: new Abstract: Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. How...
-
-### 76. WAMology: What Matters in World Action Modeling
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29375
-- **AI 摘要**: 该文章讨论了世界行动模型的训练和设计，涉及视频预训练、视频损失和动作条件化等组件。文章通过大规模实验分析了这些组件的重要性。
-- **原始摘要**: arXiv:2612.29375v1 Announce Type: new Abstract: World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield general...
-
-### 77. Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27557
-- **AI 摘要**: 本文介绍了一种名为Refit的方法，该方法利用大型语言模型自动调整多代理路径寻找算法以适应新的机器人模型。
-- **原始摘要**: arXiv:2612.27557v1 Announce Type: cross Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep...
-
-### 78. CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27786
-- **AI 摘要**: 该文章讨论了一种新的方法CircuPlan，用于生成多层公共建筑的平面图，该方法考虑了机器人导航和人类使用者的需求。
-- **原始摘要**: arXiv:2612.27786v1 Announce Type: cross Abstract: Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigatio...
-
-### 79. Inside the Maze: Explicit Planning Costs for Navigation Latent World Models
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.27870
-- **AI 摘要**: 该文章讨论了使用隐含世界模型进行导航的方法，特别是在部分观察图像目标导航中的应用。文章提到了NavLWM模型，它结合了视觉动力学、剩余地平线距离和受阻移动风险的学习，用于评估想象的动作序列。
-- **原始摘要**: arXiv:2612.27870v1 Announce Type: cross Abstract: Latent world models support visual planning by predicting and evaluating the consequences of candidate actions. In partially observed image-goal navig...
-
-### 80. TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29012
-- **AI 摘要**: 本文介绍了一种新的因果插件式精炼器TETHER，用于改善机器人辅助内镜手术中基于冻结立体估计器的预测稳定性。
-- **原始摘要**: arXiv:2612.29012v1 Announce Type: cross Abstract: Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under speculari...
-
-### 81. Robust Collaborative Perception for Smart Cities and Low-Altitude Economy
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29032
-- **AI 摘要**: 该文章讨论了智能城市和低空经济中车辆、移动机器人和无人机之间的协作感知问题，提出了PACP和PIB等解决方案。
-- **原始摘要**: arXiv:2612.29032v1 Announce Type: cross Abstract: Collaborative perception enables vehicles, mobile robots, and UAVs to share multi-view sensing data for more complete environmental understanding, but...
-
-### 82. MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.29441
-- **AI 摘要**: 本文提出了一种新的多视角世界模型MEO-WM，用于提高零样本机器人规划的准确性，同时保持较低的计算成本。
-- **原始摘要**: arXiv:2612.29441v1 Announce Type: cross Abstract: Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing app...
-
-### 83. Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年03月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2603.11383
-- **AI 摘要**: 该文章讨论了一种基于视觉的手影逆向运动学管道，用于低成本机器人操作。
-- **原始摘要**: arXiv:2603.11383v3 Announce Type: replace Abstract: Teleoperation of low-cost robotic manipulators remains challenging due to the difficulty of retargeting human hand motion to robot joint commands. W...
-
-### 84. GenZ-LIO: Generalizable LiDAR-Inertial Odometry Beyond Confined-Open Boundaries
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年03月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2603.16273
-- **AI 摘要**: 本文介绍了一种名为GenZ-LIO的通用LIO框架，旨在适应不同空间尺度下的环境变化，以提高LiDAR-惯性里程计（LIO）在开放和受限空间中的鲁棒性和计算效率。
-- **原始摘要**: arXiv:2603.16273v4 Announce Type: replace Abstract: For field robotic missions such as inspection, search-and-rescue, and exploration, light detection and ranging (LiDAR)-inertial odometry (LIO) can s...
-
-### 85. FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年07月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2607.08359
-- **AI 摘要**: 本文提出了一种名为FSD-VLN的双系统架构，用于解决无人机在未知环境下的长时域视觉语言导航问题。
-- **原始摘要**: arXiv:2607.08359v2 Announce Type: replace Abstract: Vision-Language Navigation (VLN) enables UAV autonomous navigation in unknown environments by mapping language instructions to real-time visual inpu...
-
-### 86. Structured World-State Reasoning for Agentic Robotic Search
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2609.23841
-- **AI 摘要**: 该文章讨论了一种名为WORLDS的框架，用于解决机器人在复杂环境中进行搜索和导航时面临的挑战。WORLDS通过一个持久化的地理空间先验图来初始化推理，并通过感知更新该图。它还包含并行推理器和一个审裁者来处理请求的观察数据。最终，它能以67.4%的高成功率完成所有5,311个CityNav测试序列。
-- **原始摘要**: arXiv:2609.23841v2 Announce Type: replace Abstract: Long-horizon robotic search must resolve natural language against heterogeneous, incomplete, and often ambiguous evidence: textual information, prio...
-
-### 87. REALM: A Coarse-to-Fine Generative Framework for Embodied Reactive Listening
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2609.33095
-- **AI 摘要**: 文章讨论了一种名为REALM的框架，用于生成响应的听者面部动作，适用于基于环境的对话式AI。该框架结合了历史感知的时间对齐和随机表情细化。
-- **原始摘要**: arXiv:2609.33095v2 Announce Type: replace Abstract: Generating responsive listener facial motion is an important task for embodied conversational AI. Two modeling challenges are central: accounting fo...
-
-### 88. Video2SwimFish: An Automated Pipeline for Reconstructing Controllable Fish Models and Biological Locomotion from Real Fish Videos
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年09月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2609.38966
-- **AI 摘要**: 本文介绍了一种从真实鱼类视频中构建可控制鱼类资产的自动化管道，用于水下具身智能。
-- **原始摘要**: arXiv:2609.38966v3 Announce Type: replace Abstract: We present Video2SwimFish, an automated pipeline and benchmark for building controllable fish assets from real-fish videos for underwater embodied A...
-
-### 89. CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年10月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2610.40799
-- **AI 摘要**: 文章讨论了CaPtain框架，该框架将小规模的开放视觉语言模型转化为能够自主决策机器人操作的代理。
-- **原始摘要**: arXiv:2610.40799v3 Announce Type: replace Abstract: Robot-use agents operate a robot the way computer-use agents operate a computer: they observe camera images, write code against perception and motio...
-
-### 90. EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2611.16728
-- **AI 摘要**: 本文介绍了一种新的学习框架EgoX，用于跨身体学习，通过共享细粒度的语义对应观察和动作模态，同时保持感知和控制接口的特定于身体特性。
-- **原始摘要**: arXiv:2611.16728v3 Announce Type: replace Abstract: Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in...
-
-### 91. AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2611.32523
-- **AI 摘要**: 本文介绍了一种自监督的视觉-惯性-腿SLAM系统AirLeg，旨在解决腿足机器人在复杂地形下视觉跟踪和腿足运动学定位的问题。
-- **原始摘要**: arXiv:2611.32523v2 Announce Type: replace Abstract: Visual-inertial-leg (VIL) state estimation offers cost-effective, robust localization for legged robots by exploiting the complementary nature of vi...
-
-### 92. DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2611.39288
-- **AI 摘要**: 本文提出了一种新的控制器DexMimicAnything，可以从人类演示中学习通用的手部操作技能，无需针对每个对象和参考进行训练。
-- **原始摘要**: arXiv:2611.39288v2 Announce Type: replace Abstract: Humans skillfully use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. How...
-
-### 93. Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.13021
-- **AI 摘要**: 该文章讨论了在视觉和语言导航中的时间建模方法，提出了TripNav框架来丰富基于视觉语言的导航策略，以更好地处理历史观察、当前目标和未来动作之间的关系。
-- **原始摘要**: arXiv:2612.13021v2 Announce Type: replace Abstract: In Vision-and-Language Navigation (VLN), an agent is expected to ground language in evolving egocentric observations, while remembering previously o...
-
-### 94. Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.15907
-- **AI 摘要**: 文章讨论了Prompt2Fly框架，该框架结合了大型语言模型和视觉语言模型来执行自主航空运输任务。
-- **原始摘要**: arXiv:2612.15907v2 Announce Type: replace Abstract: Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution...
-
-### 95. Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.16356
-- **AI 摘要**: 本文介绍了一种名为Unified-RUA的预训练模型，该模型能够结合多模态推理、工具使用和连续轨迹生成，无需单独的动作头或外部3D感知和逆运动学管道。
-- **原始摘要**: arXiv:2612.16356v2 Announce Type: replace Abstract: Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or ge...
-
-### 96. Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.17963
-- **AI 摘要**: 研究了远程视觉-语言-动作（VLA）推理中的动作传输攻击，包括延迟、选择性保持、重放、有界修改和消息丢弃等攻击方式，并评估了这些攻击对SmolVLA和π0的影响。
-- **原始摘要**: arXiv:2612.17963v2 Announce Type: replace Abstract: Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control...
-
-### 97. A Generalist via Latent Actions for Real-World Robot Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.18079
-- **AI 摘要**: 本文介绍了一种名为GLA的模型，该模型使用异质视频中的潜在动作监督进行预训练，以实现对多样化现实世界环境下的可靠操作。GLA在泛化测试中表现出色。
-- **原始摘要**: arXiv:2612.18079v2 Announce Type: replace Abstract: To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although...
-
-### 98. SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.18237
-- **AI 摘要**: 本文提出了一种名为SAFARI的框架，用于解决目标适应性搜索的问题，该框架能够在未知环境中找到目标对象。
-- **原始摘要**: arXiv:2612.18237v2 Announce Type: replace Abstract: Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide e...
-
-### 99. Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.19032
-- **AI 摘要**: 文章介绍了一种名为Visual Thought Action (VTA)的框架，该框架通过视觉思维将预训练的视频先验与机器人操作联系起来，以实现通用的机器人操作。
-- **原始摘要**: arXiv:2612.19032v2 Announce Type: replace Abstract: Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations....
-
-### 100. Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.22483
-- **AI 摘要**: 文章介绍了一种名为Uni-MapX的机器人使用代理，它利用RGB腕部相机运动构建了一个在线的3D点云，用于感知、规划和操作，而无需深度传感器。Uni-MapX在RoboDojo任务中取得了高评分。
-- **原始摘要**: arXiv:2612.22483v3 Announce Type: replace Abstract: Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is...
-
-### 101. CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.23841
-- **AI 摘要**: 本文提出了一种无需训练的抓取优化框架CR-Grasp，通过执行中的接触反馈来优化抓取姿态。
-- **原始摘要**: arXiv:2612.23841v2 Announce Type: replace Abstract: Recent dexterous grasp planners can predict diverse grasp poses from visual observations. However, perception errors or object motion can lead to a...
-
-### 102. Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.24999
-- **AI 摘要**: 本文对多指灵巧手的多层系统进行了综述，包括任务决策层、运动生成层和接触执行层。
-- **原始摘要**: arXiv:2612.24999v2 Announce Type: replace Abstract: Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are...
-
-### 103. RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.26252
-- **AI 摘要**: 本文介绍了一种新的机器人操作基准测试RoboRookie，用于评估多模态代理在现实世界中执行隐藏状态搜索任务的能力。
-- **原始摘要**: arXiv:2612.26252v2 Announce Type: replace Abstract: Most robotic manipulation benchmarks evaluate short-horizon execution on tidy tabletops where targets are fully visible, target counts are known, an...
-
-### 104. Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.23883
-- **AI 摘要**: 文章讨论了视觉强化学习在自动驾驶、机器人运动控制和操作中的应用，并提出了一种分离然后对齐表示的方法来解决控制学习和鲁棒性学习之间的耦合结构带来的问题。
-- **原始摘要**: arXiv:2612.23883v2 Announce Type: replace-cross Abstract: Visual reinforcement learning (RL) is promising for real-world problems such as autonomous driving, robotic locomotion, and manipulation, but...
-
-### 105. Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
-- **来源**: arXiv cs.RO (机器人) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://arxiv.org/abs/2612.24290
-- **AI 摘要**: 该文章讨论了一种通过机器人视角获取的模拟基准，用于工业异常检测的方法。文章介绍了RoboIAD-40基准和Embodied-AD框架。
-- **原始摘要**: arXiv:2612.24290v2 Announce Type: replace-cross Abstract: Industrial anomaly detection is an important component of industrial automation because it can identify defects after learning only from defec...
-
-### 106. Loops of SteelSkild Team·Dec 17, 2026How Steel represents and solves closed-loop linkages, from gripper fingers and parallel ankles to walking legs,…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/loops-of-steel
-- **AI 摘要**: 文章讨论了SteelSkild团队如何通过抓手指、平行踝关节和行走腿来解决闭环链接问题，涉及具身智能领域。
-
-### 107. Making Agentic Robotics Safer with OpenShellSkild Team·Dec 1, 2026Skild runs agent-written robot code inside an OpenShell sandbox, so a coding agent can adapt to new tasks while its…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/openshell
-- **AI 摘要**: 文章讨论了Skild团队如何使用OpenShell沙箱来运行由机器人编写代码的代理，以适应新的任务。
-
-### 108. Physical Self-PlaySkild Team·Sep 23, 2026A breakthrough post-training result for physical AI via self-play: a strong base model like S1 can learn to complete…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/physical-self-play
-- **AI 摘要**: 文章讨论了通过自我玩乐实现的物理AI突破性成果，介绍了一种强大的基础模型S1如何学习完成任务。
-
-### 109. Introducing S1: In-Context Learning for RoboticsSkild AI Team·Aug 18, 2026S1 is our flagship robotic foundation model, built from the ground up as an in-context learner: show it a single video…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/s1
-- **AI 摘要**: S1是Skild AI团队推出的一款机器人基础模型，它是为了解决机器人学习问题而构建的。
-
-### 110. Skild AI Acquires Zebra Technologies' Robotics Arm to Bring Omni-Bodied Intelligence to WarehousesSkild AI Team·Apr 15, 2026Skild AI has acquired the robotics division of Zebra Technologies (formerly Fetch Robotics) to deploy our omni-bodied…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/skild-zebra
-- **AI 摘要**: Skild AI 收购了 Zebra Technologies 的机器人部门，以将全身体智能引入仓库。
-
-### 111. The Reindustrial Revolution: Partnering with ABB Robotics, Universal Robots, and NVIDIASkild AI Team·Mar 19, 2026Skild AI is partnering with ABB Robotics and Universal Robots to deploy its omni-bodied Skild Brain across industries…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/reindustrial-revolution
-- **AI 摘要**: Skild AI与ABB Robotics和Universal Robots合作，利用其Omni-Bodied Skild Brain技术在多个行业中部署。
-
-### 112. The case for an omni-bodied robot brainSkild AI Team·24 Sep, 2025We created a universe with 100,000 different robots and trained our AI to control them all. After a millenia of…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/omni-bodied
-- **AI 摘要**: 文章讨论了创建一个包含100,000个不同机器人的宇宙，并训练AI来控制它们。文章的主题是关于机器人的大脑。
-
-### 113. One Model, Any Scenario: End-to-end Locomotion from VisionSkild AI Team·6 Aug, 2025We present a single model that can perform end-to-end locomotion from visual inputs.
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://www.skild.ai/blogs/one-policy-all-scenarios
-- **AI 摘要**: 文章介绍了AI团队提出的一种模型，该模型可以从视觉输入实现端到端的移动。
-
-### 114. AGIBOT Showcases Practical Robotics Applications at GITEX GLOBAL 20262026-12-18
-- **来源**: Agibot (智元机器人) (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://agibot.com/news/newsroom/agibot-showcases-practical-robotics-applications-4rot4v
-- **AI 摘要**: 文章介绍了智元机器人在GITEX GLOBAL 20262026-12-18上展示的实际机器人应用。
-
-### 115. AGIBOT Expands Real-World Robotics Applications with New Exhibition at Macao Science Center2026-12-18
-- **来源**: Agibot (智元机器人) (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://agibot.com/news/newsroom/agibot-expands-real-world-robotics-applications-50gg57
-- **AI 摘要**: 智元机器人在澳门科学中心举办了新展览，展示了其在实际机器人应用领域的扩展。
-
-### 116. AGIBOT Among “Leading Contenders” in Goldman Sachs’ Global Humanoid Robotics Research2026-12-04
-- **来源**: Agibot (智元机器人) (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: blog
-- **优先级**: high
-- **分类**: 具身智能
-- **链接**: https://agibot.com/news/newsroom/agibot-among-leading-contenders-in-goldman-sachs-tm7t05
-- **AI 摘要**: 文章提到AGIBOT在金砖证券发布的全球人形机器人研究中的领先者之一。文章主题涉及人形机器人领域。
-
-## 🏷️  AI芯片
-
-**11 篇文章**
-
-### 1. Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 14:42:21 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI芯片
-- **链接**: https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators
-- **AI 摘要**: 英特尔据报道从阿里巴巴、字节跳动和腾讯等中国云巨头处获得了高达220亿美元的Crescent Island AI GPU承诺。
-- **原始摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
-
-### 2. Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 13:40:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI芯片
-- **链接**: https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027
-- **AI 摘要**: 文章主要讨论了自定义AI芯片在2027年将首次超过AI GPU的销售量，提到了Nvidia和Google在HBM内存需求中的占比。
-- **原始摘要**: Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.
-
-### 3. Chip stocks fall after House passes bill tightening AI export controls
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 21:20:19 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
-- **AI 摘要**: 美国众议院通过了一项限制中国访问先进AI芯片技术的法案，导致芯片股票下跌。荷兰芯片设备制造商ASML警告称，该法案可能会加剧芯片短缺并加速中国开发替代技术。
-- **原始摘要**: ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.
-
-### 4. Can AI Capture Chip Design Expertise?
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:03:10 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://semiengineering.com/can-ai-capture-chip-design-expertise/
-- **AI 摘要**: 文章讨论了AI在芯片设计中的应用潜力，指出尽管AI可以访问大量设计数据，但它缺乏对设计过程中决策原因的理解，以及如何处理这些决策可能无效的情况。文章认为，AI需要理解如何整合多个人、公司、抽象、格式和语言的设计过程。同时，文章指出AI尚未见过导致这些设计的过程，这使得AI在某些情况下难以做出决策。
-- **原始摘要**: AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semicond...
-
-### 5. How we deploy Trillion-parameter frontier models on CerebrasOctober 22, 2026
-- **来源**: Cerebras (TIER1)
-- **发布日期**: ber 22, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras
-- **AI 摘要**: 本文介绍了如何在Cerebras系统上部署万亿参数前沿模型。
-
-### 6. Inkling 2 Small launches on Cerebras at up to 2,000 tokens per secondDecember 11, 2026
-- **来源**: Cerebras (TIER1)
-- **发布日期**: ber 11, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://www.cerebras.ai/blog/inkling-2
-- **AI 摘要**: Inkling 2 Small模型在Cerebras上发布，性能达到每秒2000个token。
-
-### 7. What It Took to Build Wafer-Scale, and Why It LastsNovember 05, 2026
-- **来源**: Cerebras (TIER1)
-- **发布日期**: ber 05, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts
-- **AI 摘要**: 文章讨论了制造晶圆的技术及其持久性。
-
-### 8. Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026
-- **来源**: SK hynix Newsroom (TIER1)
-- **发布日期**: Thu, 17 Dec 2026 05:00:12 +0000 (6 天前)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://news.skhynix.com/en/hbm-stco-in-iedm-2026/
-- **AI 摘要**: 三星SDI在IEDM 2026上展示了新的HBM STCO平台，该平台将设备级别的物理特性和16-Hi HBM堆栈以及LLM服务系统连接起来，用于不同AI服务需要不同的‘最佳内存’解决方案。
-- **原始摘要**: ▪ SK hynix-led global industry-academia research presented at IEDM 2026, a premier semiconductor conference ▪ Integrated STCO platform connects device-level physical characteristics with 16-Hi HBM sta...
-
-### 9. SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.22756
+- **AI 摘要**: 该文章讨论了LLM代理在大型工具目录中主动发现和检索工具的问题，包括能力选择和查询表达的问题。
+- **原始摘要**: arXiv:2612.22756v2 Announce Type: replace Abstract: LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for executi...
+
+### 124. Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://arxiv.org/abs/2612.28884
-- **AI 摘要**: 本文介绍了一种名为SieveTok的GPU文本标记器，它能够在批量处理和低延迟请求之间平衡，且保持精确。
-- **原始摘要**: arXiv:2612.28884v1 Announce Type: cross Abstract: Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and lon...
-
-### 10. FeaturedSteel: Scaling Simulation Across Robots, Tasks, and WorldsSkild Team·Nov 2026Together with NVIDIA, we're introducing Steel, a GPU-accelerated rigid-body dynamics solver for the open-source Newton physics engine, delivering 3.8× PhysX's simulation…Read article →
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://www.skild.ai/blogs/steel
-- **AI 摘要**: 本文介绍了一种新的GPU加速的刚体动力学求解器Steel，用于NVIDIA的开放源代码Newton物理引擎，提高了3.8倍的模拟性能。
-
-### 11. Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX
-- **来源**: NVIDIA Technical Blog (TIER1)
-- **发布日期**: 2026-12-17T16:00:00Z (5 天前)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI芯片
-- **链接**: https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
-- **AI 摘要**: 文章讨论了如何使用Torch-TensorRT-RTX在RTX GPU上优化扩散模型的延迟，适用于文本到图像、图像编辑和视频修复等生成视觉AI应用。
-- **原始摘要**: Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on......
-
-## 🏷️  军事技术
-
-**29 篇文章**
-
-### 1. Are we in the middle of the next crypto war?
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 15:00:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
-- **AI 摘要**: 文章讨论了AI算法在数学领域取得的进展以及联邦政府和AI实验室之间的互动，涉及加密技术的政治性和争议性。文章主题与军事技术相关。
-- **原始摘要**: Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp...
-
-### 2. ASML and EU condemn new US bans on chipmaking equipment for China
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 13:20:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk
-- **AI 摘要**: 文章内容主要涉及ASML和欧盟对美国禁止向中国出口芯片制造设备的谴责，讨论了这可能加剧芯片短缺和知识产权风险。这与军事技术相关。
-- **原始摘要**: ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.
-
-### 3. Zelensky reports discussing supply of air defense missiles with Trump
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:03:34 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/world/2239621
-- **AI 摘要**: 文章主要描述了乌克兰总统泽伦斯基与美国总统唐纳德·特朗普的会谈内容，包括讨论供应防空导弹的问题。这与军事技术相关。
-- **原始摘要**: Zelensky said that Kiev is expecting the delivery of interceptor missiles for air defense systems soon
-
-### 4. Hungary to decide on Paks 2 NPP future after consultations with Russia — Magyar
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:54:49 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/world/2239471
-- **AI 摘要**: 匈牙利政府计划与俄罗斯就Paks 2核反应堆项目进行会谈，以决定是否继续与Rosatom合作。目前该项目的未来仍不确定。
-- **原始摘要**: Peter Magyar made it clear that the future of the new nuclear power plant remains uncertain
-
-### 5. Russian Defense Ministry shows first footage of Filin missile being used in special op
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:46:10 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/politics/2239467
-- **AI 摘要**: 俄罗斯国防部首次公开了Filin小口径巡航导弹在乌克兰特别军事行动中的使用视频。视频显示，俄罗斯Rubicon中心的工作人员在乌克兰领土上空发射了Filin导弹，目标是乌克兰的无人机控制中心。俄罗斯国防部称，目标位于“敌后”位置。
-- **原始摘要**: The footage shows crews from Russia's Rubicon center launching the Filin small-caliber cruise missile against Ukrainian drone control centers
-
-### 6. Deliveries of air defense missiles, EW systems to Russian troops increased — deputy PM
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:18:38 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/defense/2239391
-- **AI 摘要**: 俄罗斯国防部门今年向俄军交付了更多的防空导弹、电子战系统和个人防护装备。俄罗斯第一副总理丹尼斯·曼图罗夫在2026年军事工业委员会年度会议上表示，国防工业的订单量有所增加。
-- **原始摘要**: According to Denis Manturov, individual body armor supplies have also grown significantly
-
-### 7. Zelensky expects to discuss air defense missile shortfall with Trump on Wednesday
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:13:26 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/world/2239387
-- **AI 摘要**: 文章内容主要涉及乌克兰总统泽伦斯基与美国总统特朗普通电话讨论防空导弹供应的问题。这则新闻与军事技术相关，但不涉及具体的技术细节或产品。因此，最合适的分类是军事技术。
-- **原始摘要**: Vladimir Zelensky has recently made numerous critical statements about the US administration and Trump personally
-
-### 8. Maritime security firm says US military operation against Cuba growing more likely
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:13:21 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/world/2239389
-- **AI 摘要**: 文章讨论了美国对古巴的军事行动可能性增加，涉及经济制裁和军事监视。这与军事技术相关。
-- **原始摘要**: Ambrey noted that Washington had stepped up pressure on Havana through economic sanctions, curbs on energy supplies and intensified military surveillance
-
-### 9. Anti-drone spikes welded onto armored vehicles effectively neutralize Ukrainian UAVs
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:25:56 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/defense/2239357
-- **AI 摘要**: 俄罗斯装甲车辆上焊接的反无人机刺钉有效中和了乌克兰的无人机。装甲车辆的金属框架上焊接了刺钉，当无人机飞来时，它们会被刺钉抓住并引爆。
-- **原始摘要**: "When drones fly in, they get caught on these spikes and detonate," a platoon commander of Russia’s Battlegroup South’s 135th separate maintenance and repair battalion with the call sign Bronya said
-
-### 10. Uragan MLRS crew destroys Ukrainian forces’ concentration area at Krasny Liman
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:59:49 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://tass.com/politics/2239279
-- **AI 摘要**: 俄罗斯军队使用Uragan火箭系统摧毁了乌克兰在Krasny Liman方向的人员和装备集中区域。
-- **原始摘要**: Russian forces identified enemy fortified positions and a concentration of Ukrainian personnel using real-time intelligence
-
-### 11. France commissions ArianeGroup for 2,500km-plus ballistic missile study
-- **来源**: Army Technology (MILITARY)
-- **发布日期**: 2026-12-19
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://www.army-technology.com/news/france-arianegroup-ballistic-missile/
-- **AI 摘要**: 文章内容与法国 ballistic missile 研究项目相关，属于军事技术领域。
-
-### 12. Germany signs $5bn missile procurement, production agreements with Israel
-- **来源**: Army Technology (MILITARY)
-- **发布日期**: 2026-12-19
-- **类型**: news
-- **优先级**: medium
-- **分类**: 军事技术
-- **链接**: https://www.army-technology.com/news/germany-israel-missile-deal/
-- **AI 摘要**: 文章内容与德国与以色列之间的导弹采购和生产协议相关，未涉及AI模型、Harness工程、具身智能、AI芯片、编译器、光计算、军事技术、经济或时政等领域。因此，最合适的类别是军事技术。
-
-### 13. Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Wed, 16 Dec 2026 19:36:33 -0500 (6 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators
-- **AI 摘要**: 文章讨论了陆军MV-75 Cheyenne II旋翼机通过便携式氧气生成器来提升其飞行高度的可能性，以实现更远距离的飞行。这将对机组人员产生积极影响。
-- **原始摘要**: Supplemental oxygen would allow the unpressurized MV-75 crews to fly higher, offering major benefits for long-distance transits. The post Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted Wi...
-
-### 14. Greenland wants prosperity payoff from US and Danish military buildup
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:00:00 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/
-- **AI 摘要**: 文章主要讨论了格陵兰岛希望利用丹麦和美国的军事建设来促进其经济发展，尽管其经济主要依赖于渔业和丹麦的拨款。文章提到了格陵兰岛的军事基地和当地企业在应对需求增加时如何扩大规模。
-- **原始摘要**: Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.
-
-### 15. Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:34:51 -0500 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force
-- **AI 摘要**: 本文讨论了乌克兰是否可以增加第九种快速飞机平台，即Tranche 1 Eurofighter Typhoon，来增强其未来的空军。
-- **原始摘要**: We examine the feasibility of Ukraine adding a ninth fast jet platform to its future air arm — the Tranche 1 Eurofighter Typhoon. The post Tranche 1 Eurofighters Would Be A Potent But Painful Addition...
-
-### 16. X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:11:30 -0500 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature
-- **AI 摘要**: 文章主要介绍了X-BAT VTOL Stealth Drone的发动机测试，提到了其顶部的巨大‘洞’对实现其雄心勃勃的垂直起降能力的重要性。文章主题与军事技术相关。
-- **原始摘要**: A giant 'hole' on top of the fuselage is key to X-BAT's ambitious vertical takeoff and landing capability. The post X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature appeared first o...
-
-### 17. Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:48:32 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/
-- **AI 摘要**: 瑞士同意购买8个Rheinmetall的Skyranger短程防空系统火单位，每个单位包括4辆装有35毫米自行火炮和指挥所的卡车。
-- **原始摘要**: Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post.
-
-### 18. US Navy’s Virginia-class submarines are 3 years behind schedule
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:31:28 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/
-- **AI 摘要**: 美国海军的Virginia级攻击潜艇建造时间表比计划晚了平均三年，美国政府问责局在周一发布的一份报告中指出。
-- **原始摘要**: The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.
-
-### 19. Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:22:12 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/
-- **AI 摘要**: 德国订购了75辆Leopard 2 A8坦克，使订购总数达到198辆。
-- **原始摘要**: Germany has placed an order for an additional 75 Leopard 2 A8 tanks, bringing the total ordered by Berlin up to 198.
-
-### 20. Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:42:24 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/
-- **AI 摘要**: 中国在轨道上发射导弹的举动引起了广泛关注，被比作冷战时期的苏联卫星Sputnik，引发了新的太空竞赛。
-- **原始摘要**: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijin...
-
-### 21. Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:21:37 -0500 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence
-- **AI 摘要**: 文章主要报道了乌克兰成功使用其自主研发的FP-7战术弹道导弹进行了一次有效的打击，这是该导弹在实战中的首次成功应用。文章主题与军事技术相关。
-- **原始摘要**: Ukraine has announced the "first 100% effective strike" for the FP-7, three months after the missile's first claimed use in combat. The post Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote O...
-
-### 22. Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Thu, 17 Dec 2026 20:06:00 -0500 (5 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics
-- **AI 摘要**: 德国订购了基于乌克兰‘SAMbush’战术改进的新型机动Patrim发射器。这些改进后的卡车式Patrim系统在战术灵活性和生存能力方面提供了越来越重要的优势。
-- **原始摘要**: Upgraded truck-mounted Patriot systems offer increasingly vital benefits in terms of tactical flexibility and survivability. The post Germany Orders New Highly Mobile Patriot Launchers Informed By Ukr...
-
-### 23. Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Thu, 17 Dec 2026 15:54:55 -0500 (5 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat
-- **AI 摘要**: 文章主要讨论了黑海地区因战争而产生的海雷威胁逐渐减少，取而代之的是失控的携带爆炸物的无人机成为新的威胁。
-- **原始摘要**: The threat of sea mines from the war in Ukraine had been a major concern for Black Sea mariners, now it's lost explosive-laden drones. The post Lost Drones, Not Sea Mines, Now Black Sea’s Most Common...
-
-### 24. EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Thu, 17 Dec 2026 13:47:22 -0500 (5 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark
-- **AI 摘要**: EA-18G Growler战斗机最近装备了AIM-9X Sidewinder导弹，并且在无人机杀伤标记下被发现。这是该战斗机首次装备AIM-9X导弹。
-- **原始摘要**: For years, AIM-9Xs were not part of the EA-18G's approved combat arsenal, and there is the possibility of another new first for the Growler. The post EA-18G Growler Now Armed With AIM-9X Sidewinder Sp...
-
-### 25. Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Thu, 17 Dec 2026 09:00:44 -0500 (5 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners
-- **AI 摘要**: 乌克兰推出一款2500美元的智能瞄准器，使士兵能够在拐角处射击。这款瞄准器具有水平稳定的大景深和热视功能，可直接显示在头戴式单筒望远镜上。
-- **原始摘要**: SPECTATOR streams a horizon-stabilized day and thermal view from the gun barrel to a helmet-mounted monocular. The post Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners a...
-
-### 26. Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Fri, 18 Dec 2026 18:20:00 -0500 (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220
-- **AI 摘要**: 文章讨论了人工智能在军事防御中的应用，提到了AI模型和军事技术的关系。
-- **原始摘要**: As the AI model how we defend ourselves from the AI model. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ....
-
-### 27. Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Fri, 18 Dec 2026 16:39:15 -0500 (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment
-- **AI 摘要**: 文章讨论了Epirus的Leonidas高功率微波反无人机系统在美国基地的首次部署。这属于军事技术领域。
-- **原始摘要**: Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment appe...
-
-### 28. German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Fri, 18 Dec 2026 13:59:12 -0500 (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan
-- **AI 摘要**: 德国计划向美国海军出售新的Frigates，与在坦帕船厂的合作计划有关。GMF140型舰将比取消的Constellation级舰更加强大，比新的FF(X)级舰更强。
-- **原始摘要**: The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tam...
-
-### 29. Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span
-- **来源**: The War Zone (MILITARY)
-- **发布日期**: Fri, 18 Dec 2026 12:29:09 -0500 (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 军事技术
-- **链接**: https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span
-- **AI 摘要**: 乌克兰再次尝试摧毁俄罗斯的克里什铁路桥，这是在一个月内第四次攻击该桥，目前只有铁路部分仍然完好。
-- **原始摘要**: This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span appear...
-
-## 🏷️  经济
-
-**24 篇文章**
-
-### 1. $8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 20:24:05 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed
-- **AI 摘要**: 文章内容与AI技术无关，主要报道了一起计算机组件盗窃案。因此，文章主题并不符合上述任何类别。
-- **原始摘要**: A group of 15 people has been indicted on multiple charges, including conspiracy, after they were alleged to have stolen over $8 million in computer components, including GPUs, from warehouses in Cali...
-
-### 2. Save $750 on the Asus V16 at Best Buy
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 14:15:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics
-- **AI 摘要**: 本文介绍了在Best Buy购买Asus V16笔记本电脑可以节省750美元的信息。
-- **原始摘要**: Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900
-
-### 3. Circle Invests $100 Million in Hyperliquid Competitor
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T21:56:24Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://www.theinformation.com/briefings/circle-invests-100-million-hyperliquid-competitor
-- **AI 摘要**: Circle宣布投资1亿美元给竞争对手Varian Research，后者提供一种加密衍生品交易平台，旨在促进Circle新推出的区块链Arc的采用。
-- **原始摘要**: Stablecoin issuer Circle said Tuesday it agreed to invest $100 million in Variational Research, which offers a crypto derivatives trading platform that’s a rival of popular exchange Hyperliquid. The d...
-
-### 4. Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T16:42:17Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing
-- **AI 摘要**: 文章讨论了SpaceX在AI公司中使用的芯片融资复杂性，涉及多个信用评级机构对风险的看法。最终结果并不明确，这反映了芯片融资的复杂性。
-- **原始摘要**: Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies. And these unprecedented deals have investors and credit analysts work...
-
-### 5. China's record-low bond yields are stoking worries of a Japan-style stagnation
-- **来源**: CNBC Top News (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 02:48:32 GMT (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 经济
-- **链接**: https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html
-- **AI 摘要**: 文章主要讨论了中国债券收益率持续下降引发的经济停滞担忧，与日本的情况类似。文章未涉及具体的技术或产品应用。
-- **原始摘要**: With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.
-
-### 6. Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Fri, 18 Dec 2026 19:58:58 GMT (4 天前)
-- **类型**: news
-- **优先级**: high
-- **分类**: 经济
-- **链接**: https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html
-- **AI 摘要**: 微软将量子计算机攻击下加密算法保护的时间线从2029提前到2027，这是在国家安全部门收到人工智能实验室有关可能威胁现有系统的发现后做出的决定。
-- **原始摘要**: The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.
-
-### 7. Gazprom expects record EBITDA of $48.39 bln in 2026
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:00:17 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239645
-- **AI 摘要**: Gazprom预计2026年EBITDA将达到4839亿美元，得益于增加的天然气供应和出口量。Gazprom董事会主席Viktor Zubkov表示，这一数字在保守情况下将达到4万亿卢布（约4839亿美元），在2027年至少达到3.5万亿卢布（约4234亿美元）。
-- **原始摘要**: According to Viktor Zubkov, this was facilitated by increased gas supplies to Russian consumers, higher export volumes as well as global energy market conditions
-
-### 8. Russia is Kazakhstan’s leading investor, second-largest trading partner — Tokayev
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:28:28 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239627
-- **AI 摘要**: 俄罗斯是哈萨克斯坦最大的投资者和第二大贸易伙伴，哈萨克斯坦总统表示，两国之间的关系值得最高的赞扬。
-- **原始摘要**: According to the Kazakhstan's president, the nature of relations between the two countries deserves the highest praise
-
-### 9. Russian stock market closes with gains in key indices
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 20:48:55 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239619
-- **AI 摘要**: 俄罗斯主要股市指数今日收盘时出现上涨，MOEX指数上涨1.02%至2,157.04点，RTS指数上涨1.57%至821.04点。股市专家指出，股市上涨得益于买家在今天的交易时段中占据优势，这得益于油价上涨和卢布的强势。
-- **原始摘要**: The yuan exchange rate fell by 11.25 kopecks to 12.22 rubles
-
-### 10. Bank of Russia lowers dollar exchange rate to 82.76 rubles for December 23
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:32:24 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239607
-- **AI 摘要**: 俄罗斯央行将美元汇率从82.76降至82.32卢布，欧元汇率从88.61降至88.16卢布，人民币汇率从12.31降至12.24卢布。
-- **原始摘要**: The official yuan exchange rate was reduced by 6.55 kopecks to 12.3063 rubles
-
-### 11. EAEU countries aim to surpass landmark $100 bln trade threshold this year — Tokayev
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:30:26 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239603
-- **AI 摘要**: 哈萨克斯坦总统Tokayev表示，预计欧亚经济联盟成员国之间的贸易额今年将突破1000亿美元大关，尽管面临极严峻的 geopolitical环境，成员国经济仍保持增长预期。
-- **原始摘要**: According to Kassym-Jomart Tokayev, Kazakhstan’s foreign trade turnover with the union’s member states is showing robust growth
-
-### 12. EAEU, Pakistan to begin negotiations on concluding free trade deal — EEC
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:51:03 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239567
-- **AI 摘要**: 俄罗斯卫星通讯社报道，Eurasian Economic Union与巴基斯坦开始商讨自由贸易协议，旨在促进双方农产品和工业品的双向流动。
-- **原始摘要**: Trade liberalization will facilitate a substantial increase in the flow of agricultural and industrial goods in both directions
-
-### 13. Development plan for common gas market to be adopted at Tuesday’s EAEU summit — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:28:41 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239513
-- **AI 摘要**: 俄罗斯总统普京表示，将在周二举行的欧亚经济联盟峰会上通过一项关于2030年前共同天然气市场的开发计划。该计划旨在利用欧亚经济联盟成员国现有高度有利和竞争性的能源资源访问条款，为联盟成员国经济提供显著优势。
-- **原始摘要**: The Russian leader noted that the existing highly favorable and competitive terms for access to energy resources in the EAEU provide significant advantages to the economies of the Union’s member state...
-
-### 14. Kazakhstan proposes that EAEU member states establish agricultural processing enterprises
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:39:36 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239463
-- **AI 摘要**: 卡西姆-焦玛特·托卡耶夫总统提议，欧亚经济联盟成员国应集中精力建立农业产品深度加工的合资企业，并在2027年确定一系列有前景的项目。
-- **原始摘要**: According to Kassym-Jomart Tokayev, food affordability and the reliability of food supplies are becoming increasingly important in the modern world
-
-### 15. Capacity of North-South corridor needs to be increased almost fivefold to 15 mln tons
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:26:23 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239457
-- **AI 摘要**: 哈萨克斯坦总统表示，需要将北南国际运输走廊的货物运输量从2025年的350万吨增加到每年1500万吨，以适应全球贸易长期变化。
-- **原始摘要**: This is particularly important amid the long-term shifts in global trade, Kassym-Jomart Tokayev noted
-
-### 16. Brent oil price up above $94 per barrel on London’s ICE first since December 3
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:40:53 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239405
-- **AI 摘要**: 布伦特原油价格在伦敦ICE首次突破每桶94美元，自2026年12月3日以来首次达到这一水平。
-- **原始摘要**: By 4:08 p.m. Moscow time, the price of Brent had extended gains to 3.95%, reaching $94.19 per barrel
-
-### 17. EBRD approves Syria’s application for membership
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:26:00 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239395
-- **AI 摘要**: 欧洲复兴开发银行（EBRD）批准叙利亚成为其成员。2026年10月，叙利亚提交了加入多边金融机构的申请。欧洲复兴开发银行董事会已批准叙利亚成为成员的第一阶段。所有要求满足后，叙利亚将成为该银行的正式成员。
-- **原始摘要**: The country submitted a request to become a member of the European Bank for Reconstruction and Development in October 2026
-
-### 18. Russia’s State Duma passes law on fines for violating crypto mining rules
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:51:04 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239369
-- **AI 摘要**: 俄罗斯国家杜马通过了一项关于违反加密货币挖矿规则罚款的法案，包括对个人的罚款范围为10万至15万卢布，对重复违规者的罚款范围为100万至150万卢布。
-- **原始摘要**: Mining or exceeding energy consumption limits without being listed in the relevant registry will carry a fine of 100,000 to 150,000 rubles for individuals, rising to between 1 million and 1.5 million...
-
-### 19. Scientists find genetic connections between bumblebees in Central Asia, Southern Europe
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:19:45 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239353
-- **AI 摘要**: 科学家在中亚和南欧发现古遗传联系的蜜蜂，研究地点在塔吉克斯坦和吉尔吉斯斯坦的高海拔地区。
-- **原始摘要**: The scientists studied bumblebee specimens collected in hard-to-reach areas of Tajikistan and Kyrgyzstan at altitudes ranging from 1,285 to 3,937 meters
-
-### 20. Share of Russian cloud solutions in domestic market reaches 40% — PM
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:14:17 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239341
-- **AI 摘要**: 俄罗斯国内云解决方案市场的份额已达到40%，总理米哈伊尔·米赫伊申科强调，国内生产的数据存储系统和服务器平台现在占设备的约40%。
-- **原始摘要**: Companies that acquire and use them, enjoy special preferences, Mikhail Mishustin emphasized
-
-### 21. Gold price down below $3,600 per troy ounce on Comex first since December 1
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:37:25 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239269
-- **AI 摘要**: 文章内容主要关于黄金价格在Comex交易所的变动，未涉及AI模型、芯片、编译器、光计算、军事技术、经济、时政等领域。因此，最合适的类别是经济。
-- **原始摘要**: As of 1:20 p.m. Moscow time, the gold price stood at $3,599.1 per troy ounce
-
-### 22. Switzerland adds 125 more companies to Russia-related sanctions lists
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:20:29 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 经济
-- **链接**: https://tass.com/economy/2239255
-- **AI 摘要**: 瑞士将125家与俄罗斯相关的公司添加到制裁名单中，这些公司涉及石油精炼、石油产品贸易、油轮运输等。
-- **原始摘要**: The sanctions list includes oil refiner Slavyansk Eco, oil products trader Omega Energy, and the St. Petersburg Oil Terminal, as well as companies involved in the maritime transportation of Russian oi...
-
-### 23. Announcing our $300M Series A FundingSkild AI Team·09 July, 2024Skild AI raises $300M Series A led by Lightspeed, Coatue, SoftBank, and Jeff Bezos to build the world's first…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
-- **优先级**: high
-- **分类**: 经济
-- **链接**: https://www.skild.ai/blogs/announcing-our-300m-series-a
-- **AI 摘要**: Skild AI宣布完成3亿美元的A轮融资，由Lightspeed、Coatue、软银和杰夫·贝索斯领导。
-
-### 24. Market beyond your meansProductDec 18, 2026
-- **来源**: OpenAI News (TIER1)
-- **发布日期**: 2026-12-18
-- **类型**: news
-- **优先级**: high
-- **分类**: 经济
-- **链接**: https://openai.com/index/market-beyond-your-means/
-- **AI 摘要**: 文章内容与AI技术无关，主要讨论市场产品和经济动态。
-
-## 🏷️  时政
-
-**83 篇文章**
-
-### 1. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 13:33:18 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-- **AI 摘要**: 印度一家非营利组织要求印度竞争委员会禁止Meta的AI助手Muse在WhatsApp上使用，除非Meta允许其他AI助手继续使用WhatsApp。这起投诉是针对Meta在印度市场推出Muse后，切断了第三方AI助手使用WhatsApp业务API服务的决定。
-- **原始摘要**: Meta’s Muse faces an antitrust challenge in India just days after its debut.
-
-### 2. Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 12:26:36 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack
-- **AI 摘要**: 这篇文章讨论了使用GPS追踪器和加密视频的假硬盘揭露了疑似中国间谍的操作人员。这与军事技术相关，但主要属于时政类别，因为它涉及国际政治和国家安全。
-- **原始摘要**: Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month co...
-
-### 3. Congress unanimously passes three-bill China AI chip crackdown
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:25:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power
-- **AI 摘要**: 美国国会一致通过了针对中国AI芯片的三法案，法案内容包括限制ASML芯片制造工具的使用、加强走私监管以及限制特朗普的许可证权力。
-- **原始摘要**: Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.
-
-### 4. China Vows Countermeasures to U.S. Chip Curbs
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T10:11:05Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://www.theinformation.com/briefings/china-vows-countermeasures-u-s-chip-curbs
-- **AI 摘要**: 中国威胁对美国的芯片限制进行反击，指责美国破坏了全球贸易秩序，并侵犯了其他国家的主权。
-- **原始摘要**: China has threatened to retaliate against sweeping chip curbs passed by Congress, accusing Washington of undermining the global trade order and infringing on the sovereignty of other countries. The Ch...
-
-### 5. Trump leaves open whether he’ll sign AI chip export control bill
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 22:15:00 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 时政
-- **链接**: https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
-- **AI 摘要**: 特朗普在是否签署一项旨在收紧美国对先进人工智能芯片出口控制的跨党派法案上表示将视情况而定。
-- **原始摘要**: Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.
-
-### 6. Ukrainian forces shell DPR eight times over past day — authorities
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Wed, 23 Dec 2026 00:59:01 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239679
-- **AI 摘要**: 俄罗斯塔斯社报道，乌克兰军队在顿涅茨克人民共和国境内进行了八次炮击，未造成人员伤亡。相关部门报告称，有九件武器被乌克兰军队发射，导致住宅建筑、民用设施、车辆和专用车辆受损。
-- **原始摘要**: No casualties were reported
-
-### 7. Putin to convene his cabinet, present state awards to prominent Russians
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Wed, 23 Dec 2026 00:34:00 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239675
-- **AI 摘要**: 俄罗斯总统普京将召开内阁会议，并向文化、艺术、科学、教育、医学、体育、工业、科技、金融等领域的杰出人物颁发国家奖。
-- **原始摘要**: The Russian leader will review the government’s performance in 2026 and set tasks for the new year at the event
-
-### 8. Last bridge across Dnieper in Kiev-controlled Zaporozhye impassable to vehicles — media
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:51:53 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239669
-- **AI 摘要**: 俄罗斯国防部称其部队在扎波罗热市的普罗文采斯克公路和铁路桥上进行了夜间打击。该桥连接了城市两侧的霍尔蒂萨岛。扎波罗热市的桥梁可能很快仅对行人开放。
-- **原始摘要**: The railway deck of the two-tier bridge has collapsed
-
-### 9. US speeds up preparations for possible military operation against Cuba — NYT
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:46:04 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239667
-- **AI 摘要**: 美国加快了对古巴可能军事行动的准备，包括增加对古巴的监视飞行和派遣海军和特种作战部队到古巴的美国基地。
-- **原始摘要**: As part of that effort, the United States has increased surveillance flights near the island in recent weeks, the newspaper said
-
-### 10. G20 respects Putin and believe global problems cannot be solved without Russia — Tokayev
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:21:00 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239663
-- **AI 摘要**: 卡西姆-焦玛特·托卡耶夫表示，许多G20峰会参与者对俄罗斯总统普京表示敬意，并认为俄罗斯是无法解决全球问题的关键力量。
-- **原始摘要**: Kassym-Jomart Tokayev also recalled the November summit of the leaders of the United States, China, and Russia in Shenzhen
-
-### 11. Lukashenko calls Pashinyan’s statement addressed to Belarus at EAEU meeting unseemly
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:13:01 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239661
-- **AI 摘要**: 白俄罗斯总统卢卡申科在与亚美尼亚总理帕西扬的会面中，对帕西扬的言论表示不满。帕西扬称亚美尼亚加入欧盟是由于一些同事的不尊重言论。
-- **原始摘要**: Nikol Pashinyan said that the republic’s accession to the European Union had been provoked by disrespectful remarks made by some of his colleagues, who "allowed themselves to outline the maximum poten...
-
-### 12. Russia inducts longtime ex-IIHF chief Rene Fasel into its Ice Hockey Hall of Fame
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:01:45 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/sports/2239659
-- **AI 摘要**: 俄罗斯将瑞士前国际冰球联合会主席Rene Fasel纳入其冰球名人堂，Fasel曾担任国际冰球联合会主席27年，直到2021年9月被现任主席Luc Tardiff取代。
-- **原始摘要**: Rene Fasel served as IIHF chief for 27 years before the current president, Luc Tardiff, replaced him in September 2021
-
-### 13. West fails to make enemy out of Russia — Russian parliament speaker
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 23:00:25 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239657
-- **AI 摘要**: 俄罗斯国会议员Volodin表示，西方试图将俄罗斯塑造成敌人，但未能成功。他指出，前美国总统以及西方集体领导人试图将俄罗斯描绘成敌人，但未能成功。
-- **原始摘要**: The West has tried very hard to demonize Russia, Vyacheslav Volodin said
-
-### 14. Lukashenko says Russia and Belarus may reach agreement with Europe soon
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:58:14 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239655
-- **AI 摘要**: 白俄罗斯总统卢卡申科表示，俄罗斯和白俄罗斯可以与欧洲进行对话，并有可能很快达成协议。他强调，讨论欧洲安全问题需要了解欧洲人的意愿。
-- **原始摘要**: We need to talk to them and we can do it, Belarus President said
-
-### 15. Trump says buys Red Cross building to expand White House
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:34:48 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239653
-- **AI 摘要**: 美国总统特朗普宣布购买红十字会总部大楼以扩大白宫区域。白宫区域空间狭小，需要额外空间。
-- **原始摘要**: The building needs a large amount of work, said US President
-
-### 16. Duma speaker calls Macron, Burnham ‘scoundrels’ for what they said in leaked transcript
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:21:49 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239651
-- **AI 摘要**: 俄罗斯国会议长Volodin对法国总统马克龙和英国首相班宁斯在泄露的谈话中被描述为“败类”。Volodin在Vesti新闻节目中表示，国会议员曾私下讨论过该谈话，并在谈话泄露后立即向西方国家通报了这一信息。
-- **原始摘要**: Vyacheslav Volodin told that State Duma lawmakers had personally discussed the transcript with their Western counterparts, including representatives of 20 European countries
-
-### 17. Easing tensions around Iran to help open Russia-Pakistan rail link
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:19:27 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239649
-- **AI 摘要**: 俄罗斯副总理表示，希望伊朗局势的缓和能够促进与巴基斯坦的铁路连接。俄罗斯副总理Alexey Overchuk表示，通过伊朗、阿富汗、哈萨克斯坦和阿塞拜疆的铁路连接有望实现。他指出，伊朗局势的缓和为与巴基斯坦的铁路连接提供了机会。
-- **原始摘要**: During the Pakistani prime minister’s recent visit to the Russian Federation, we devoted considerable attention to finally establishing rail links between our countries - through the territory of the...
-
-### 18. IN BRIEF: Kremlin on Kiev’s lack of negotiating flexibility and work on POW exchange
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 22:13:54 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239647
-- **AI 摘要**: 俄罗斯总统发言人表示，基辅政权在谈判灵活性方面尚未表现出明显态度，但莫斯科和基辅正在就另一个囚犯交换进行工作。
-- **原始摘要**: Russian Presidential Spokesman Dmitry Peskov said that Moscow and Kiev are working on another prisoner exchange
-
-### 19. Pentagon chief summoned by special Senate committee to testify about Iran — NYT
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:58:57 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239643
-- **AI 摘要**: 美国国防部长Pete Hegseth被参议院武装服务委员会传唤，准备在1月12日就特朗普总统发起的冲突进行解释。
-- **原始摘要**: In particular, Pete Hegseth will need to address the number of US military casualties
-
-### 20. Another round of trilateral talks on Ukraine to follow New Year celebrations — Kremlin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:57:05 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239641
-- **AI 摘要**: 俄罗斯外长表示，俄罗斯、美国和乌克兰关于乌克兰冲突解决的三边会谈将在新年假期后举行。俄罗斯希望在新年假期后举行另一次会谈，尽管俄罗斯愿意以三边会谈的形式进行讨论。
-- **原始摘要**: Russia is open for such talks, Dmitry Peskov emphasized
-
-### 21. Nuclear war would be global tragedy, must be prevented — Duma speaker
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:55:48 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239639
-- **AI 摘要**: 俄罗斯国家杜马主席维克萨夫·沃多宁表示，核战争将是全球悲剧，必须不惜一切代价防止。
-- **原始摘要**: European citizens and politicians should understand what this could lead to, Vyacheslav Volodin stressed
-
-### 22. Russia ready for talks with Armenia on agricultural products’ market access
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:39:24 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239635
-- **AI 摘要**: 俄罗斯副总理表示，俄罗斯愿意与亚美尼亚就其农产品进入俄罗斯市场的问题进行对话，以确保这些产品符合必要的质量标准。亚美尼亚与欧亚经济联盟之间的贸易有所增加。
-- **原始摘要**: According to Russian Deputy PM Alexey Overchuk, trade between Armenia and the EAEU has increased in 2026
-
-### 23. Putin holds talks with Tokayev
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:35:00 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239633
-- **AI 摘要**: 俄罗斯总统普京与哈萨克斯坦总统托卡耶夫在欧亚经济联盟峰会上会面，双方表示双边关系在几乎所有领域都在顺利发展。
-- **原始摘要**: Kassym-Jomart Tokayev noted that Russian-Kazakh relations were developing successfully in almost all areas
-
-### 24. Ukraine puts efforts to tap frozen Russian assets on hold — deputy PM
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:30:57 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239631
-- **AI 摘要**: 乌克兰暂停了利用被冻结的俄罗斯资产的讨论，因为担心这可能会影响与欧盟关于新资金的谈判。乌克兰副总理Vsevolod Chentsov表示，乌克兰暂停了利用俄罗斯央行被冻结资产的努力，以避免与欧盟谈判中出现困难。
-- **原始摘要**: Vsevolod Chentsov explained that the decision had been made in order to avoid jeopardizing talks with the European Union over fresh funding
-
-### 25. World Badminton clears Russian athletes for int’l participation under neutral flag
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 21:26:49 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/sports/2239625
-- **AI 摘要**: 世界羽联宣布，俄罗斯运动员可以以中立身份参加国际比赛，无需额外审核。这一决定基于国际奥委会的最新决定。
-- **原始摘要**: According to the earlier reports, the BWF considered the option of lifting all restrictions on Russian athletes in line with a recent decision by the International Olympic Committee
-
-### 26. EAEU leaders support Armenia's wish to hold referendum on EAEU membership
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 20:45:41 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239617
-- **AI 摘要**: 亚美尼亚总统希望在2027年举行全民公投以决定加入欧亚经济联盟。俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦的领导人支持这一决定。
-- **原始摘要**: The referendum is expected to be held by December 1, 2027
-
-### 27. Combating gray imports, developing EAEU common gas market — Putin’s statements
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 20:25:38 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239615
-- **AI 摘要**: 俄罗斯总统普京在EAEU峰会上表示，EAEU为成员国提供了利用能源资源的最有利条件，并强调了打击灰色进口的重要性。他还提到将制定一个共同的天然气市场发展计划。
-- **原始摘要**: The Russian leader highlighted that the volume of trade within the EAEU is growing steadily and is expected to surpass the $100 bln mark by the end of the year
-
-### 28. Saudi-led coalition airstrikes kill at least 17 in Yemen’s Sanaa — TV
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:58:11 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239611
-- **AI 摘要**: 沙特领导的阿拉伯联军在也门首都萨那发动空袭，导致至少17人死亡，30人受伤。受害者主要为Ahfad Bilal社区的儿童，该社区是也门少数族裔之一。
-- **原始摘要**: The strikes hit tent camps in the Bani al-Harith district housing members of the Ahfad Bilal community
-
-### 29. Spacewalk under consideration following malfunction of one of ISS’s systems — Roscosmos
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:42:32 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/science/2239609
-- **AI 摘要**: 俄罗斯和美国国家航空航天局正在考虑在国际空间站上进行一次太空行走以更换一个外部热控系统的备用单元。此次更换是为了应对一个外部热控系统B出现故障的问题。
-- **原始摘要**: A spare unit for the thermal control system is available on board
-
-### 30. Myanmar, Nicaragua granted EAEU observer status
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:34:33 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239601
-- **AI 摘要**: 缅甸和尼加拉瓜被授予欧亚经济联盟观察员国地位。观察员国地位允许代表国参加联盟机构的会议并获得非机密文件。
-- **原始摘要**: Observer state status allows representatives of the country to attend meetings of the union’s bodies upon invitation and receive non-confidential documents adopted by those bodies
-
-### 31. ISS malfunction has no impact on status or operations of Russian crew — Roscosmos
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:29:26 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/science/2239599
-- **AI 摘要**: 俄罗斯国家航天集团称，国际空间站ISS的一个外部温度控制系统环（Loop B）在1月21日出现故障，但没有影响俄罗斯宇航员的状态和操作。故障发生在美国段，NASA暂时关闭了非必要的设备，宇航员重新配置了系统连接，以重新分配负载到功能环。
-- **原始摘要**: The incident occured in the US segment of the ISS
-
-### 32. Russia ready to assist Kyrgyzstan during its EAEU chairmanship — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:28:00 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239597
-- **AI 摘要**: 俄罗斯总统普京表示，如果需要，俄罗斯将为即将接任EAEU主席的吉尔吉斯斯坦提供全面支持。
-- **原始摘要**: Kyrgyzstan will take over the EAEU chairmanship from Kazakhstan in January 2027
-
-### 33. EAEU makes progress in import substitution, adopts innovations, including AI — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:27:03 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239595
-- **AI 摘要**: 俄罗斯总统普京在Eurasian Economic Council会议上表示，Eurasian经济联盟正在推进进口替代和引入先进科技，包括人工智能。普京指出，各国企业之间的合作使得Eurasian经济联盟内的高效价值链得以建立。进口替代工作正在推进，先进技术和创新，包括人工智能，正在被引入。
-- **原始摘要**: Mechanisms are in place for preferential co-financing of industrial projects that hold promise in terms of Eurasian integration, the Russian leader noted
-
-### 34. Ukrainian attacks kill three, wound seven Alyoshki district residents this week — envoy
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:22:40 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239587
-- **AI 摘要**: 俄罗斯驻外使节表示，乌克兰袭击导致亚洛斯基区三名平民死亡，七名平民受伤。使节称，基辅政权在亚洛斯基镇使用了超过1600个目标，包括火炮和无人机。
-- **原始摘要**: The Kiev regime deliberately carried out strikes on private residential houses and civilian vehicles
-
-### 35. Granting Nicaragua, Myanmar EAEU observer status is logical step — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:21:46 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239591
-- **AI 摘要**: 俄罗斯总统普京表示，授予尼加拉瓜和缅甸EAEU观察员地位是合理的一步。普京在EAEU峰会上指出，EAEU的外国贸易伙伴范围也在扩大，因为所有五个成员国与这些国家都保持着建设性的关系，并且有扩大经济联系的良好前景。
-- **原始摘要**: The range of the EAEU’s preferential foreign trade partners is expanding, the Russian leader noted
-
-### 36. Trade within EAEU is growing, to surpass $100 bln by year-end — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:20:46 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239589
-- **AI 摘要**: 俄罗斯总统普京表示，欧亚经济联盟内部贸易正在稳步增长，预计到年底将超过1000亿美元。普京指出，贸易结构正在改善，高附加值产品的供应增加，同时原材料的份额也在下降。
-- **原始摘要**: The composition of trade is improving as supplies of high-value-added products expand and the share of raw materials simultaneously declines, the president said
-
-### 37. EAEU operates effectively — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 19:17:12 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239585
-- **AI 摘要**: 俄罗斯总统普京在Eurasian Economic Union峰会上表示，该联盟在商品、服务、资本和劳动力的自由流动方面运行有效，有助于所有成员国的经济增长和人民福祉。
-- **原始摘要**: A high degree of freedom of movement of goods, services, capital, and labor has been ensured among the union’s member states, the Russian leader noted
-
-### 38. Moscow, Kiev working on prisoner swap — Kremlin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:44:38 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239553
-- **AI 摘要**: 俄罗斯总统发言人表示，俄罗斯和乌克兰之间的囚犯交换正在进行中，一旦准备工作完成，交换就会进行。发言人称，编制和交叉检查名单是一项复杂的过程。
-- **原始摘要**: According to Dmitry Peskov, compiling and cross-checking the lists is a complicated process
-
-### 39. Launch of establishing free trade zone with Pakistan to be greenlighted at EAEU summit
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:30:54 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/economy/2239533
-- **AI 摘要**: 俄罗斯总统普京在EAEU峰会上表示，EAEU将批准与巴基斯坦建立自由贸易区的工作。这标志着EAEU的外国贸易伙伴范围正在扩大，此前已与蒙古和阿联酋达成协议，并在印度和突尼斯的贸易谈判中取得了进展。
-- **原始摘要**: The range of the EAEU’s foreign trade partners continues to expand, Vladimir Putin noted
-
-### 40. France in crisis and can't find former greatness — Bloomberg op-ed
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:09:33 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239487
-- **AI 摘要**: 本文为Bloomberg专栏作家Max Hastings对法国当前经济和社会状况的评论，指出法国面临政治停滞和经济问题，希望借助欧盟复兴国家伟大梦想已成泡影。
-- **原始摘要**: Max Hastings says the country’s economic situation remains difficult, while hopes for the revival of national greatness with the help of the European Union "are now ashes"
-
-### 41. Kremlin Spokesman runs the gamut on Armenia's 'drift' to EU
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 18:06:56 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239479
-- **AI 摘要**: 俄罗斯克里姆林宫发言人德米特里·佩斯科夫在采访中表示，任何选择‘远离’欧盟的EAEU成员国都会损害该组织其他成员国的利益。他强调，阿塞拜疆在EAEU中的地位是稳定的，而阿塞拜疆的欧盟前景则充满不确定性。
-- **原始摘要**: Any EAEU member state that chooses to "drift" toward the EU does harms the interests of the bloc’s other participants, Dmitry Peskov emphasized
-
-### 42. BRICS not to form military alliances during China’s chairmanship, expert says
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:59:01 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239477
-- **AI 摘要**: 俄罗斯塔斯社消息，中国在BRICS（金砖国家）2027年轮值主席国期间，不会形成军事联盟，但会回应各种安全挑战，不干涉政治冲突。
-- **原始摘要**: BRICS may respond to various security challenges without interfering in conflicts, Chongyang Institute for Financial Studies at Renmin University of China dean Wang Wen said
-
-### 43. Ex-Ukrainian army chief sues Durov over posts on Telegram channels
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:56:27 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239475
-- **AI 摘要**: 乌克兰前军队总司令扎卢兹尼在诉俄Telegram创始人杜罗夫，要求法院认定其在多个乌克兰Telegram频道上发布的信息为虚假，并要求其删除并禁止进一步发布。
-- **原始摘要**: Valery Zaluzhny is asking the court to declare information about him published by several Ukrainian Telegram channels false, order its retraction and removal, and ban its further publication
-
-### 44. Shoigu emphasizes priority of timely threat neutralization in 2027
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:37:59 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/defense/2239461
-- **AI 摘要**: 俄罗斯安全委员会秘书绍伊古呼吁科学-专家委员会在2027年及时预测国家安全威胁并采取预行动措施。
-- **原始摘要**: The Russian Security Council Secretary called for the Scientific-Expert Council to make full use of its capabilities to help shape the agenda for the upcoming International Security Forum
-
-### 45. Renewed strikes on Iran could prompt Tehran to withdraw from NPT — expert
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:22:51 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239455
-- **AI 摘要**: 俄罗斯专家认为，如果美国和以色列恢复对伊朗的大规模军事行动，伊朗有可能在2027年退出《不扩散核武器条约》。俄罗斯科学院东方研究所的高级研究员拉娜·拉万迪-法达表示，伊朗目前认为退出条约主要是一种政治和外交施压手段，但大规模军事行动可能会改变这一状况。
-- **原始摘要**: Lana Ravandi-Fadai believes that Tehran currently views the prospect of quitting the treaty primarily as a means of exerting political and diplomatic pressure, but the renewed strikes could fundamenta...
-
-### 46. Russia’s unmanned systems forces formed under expert council guidance — official
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:14:02 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/defense/2239437
-- **AI 摘要**: 俄罗斯安全委员会秘书长绍伊古表示，科学顾问委员会为发展国家新成立的无人系统部队提供了有价值的指导。绍伊古称，在过去的一年中，科学顾问委员会共举行了40次会议，以及三次主席团成员会议。绍伊古还提到，根据科学顾问委员会的建议，已经制定了多项法规法律文件，并对《俄罗斯刑法典》进行了修订，以对‘投递者’活动进行处罚。
-- **原始摘要**: Russian Security Council Secretary Sergey Shoigu emphasized that during the reporting period, 40 meetings of the Scientific Advisory Board committees were held, as well as three meetings of the presid...
-
-### 47. EAEU can increase agricultural exports amid El Nino — Tokayev
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:09:55 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/economy/2239431
-- **AI 摘要**: 哈萨克斯坦总统Tokayev表示，欧亚经济联盟（EAEU）有潜力增加粮食和肉类的生产与出口，特别是在厄尔尼诺气候现象的影响下。他提议在明年确定一些有前景的项目，以利用新的金融支持机制。
-- **原始摘要**: It is proposed that a range of promising projects be identified as early as next year, taking into account the opportunities offered by the new financial support mechanism, the Kazakh president said
-
-### 48. Complexities in communication with Ukraine regarding POW lists surprising — ombudswoman
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:07:40 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239427
-- **AI 摘要**: 俄罗斯人权专员兰纳塔洛娃表示，与乌克兰在战俘名单上的协调困难让她感到惊讶，尽管俄罗斯准备接收所有战俘。她指出，乌克兰的决策涉及多个不同机构，因此过程可能会耗时较长。
-- **原始摘要**: Yana Lantratova emphasized that Russia's goal is to bring all its people home
-
-### 49. US maintains alliance belt near Russia, China despite Shenzhen summit — expert
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 17:02:09 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239421
-- **AI 摘要**: 俄罗斯政治与外交专家Kirill Babayev表示，尽管在深圳举行了一次三方会议，但美国仍维持着与俄罗斯和中国的军事和政治联盟。
-- **原始摘要**: The Asia-Pacific region is currently an arena for both cooperation and confrontation between the three nuclear powers, Kirill Babayev said
-
-### 50. World Fencing relocates Europe events after organizers refuse to drop Russia ban
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:58:30 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/sports/2239417
-- **AI 摘要**: 国际击剑联合会因原主办方拒绝取消俄罗斯禁令而将欧洲赛事移至其他场地。原文报道了这一事件。
-- **原始摘要**: The new host locations were confirmed on 19 December by the FIE Executive Committee
-
-### 51. BRICS still firm pillar of future world order — expert
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:52:51 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239413
-- **AI 摘要**: 这篇文章讨论了BRICS在世界秩序中的作用，属于国际政治和外交领域。因此，最贴切的类别是：时政。
-- **原始摘要**: BRICS has ensured its resilience and survivability despite all the difficulties, Victoria Panova stressed
-
-### 52. Houthis strike Aramco facilities, gas plant, port in Saudi Arabia
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:31:59 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239399
-- **AI 摘要**: 霍拉姆圣军对沙特阿美设施、天然气厂和吉赞港发动袭击，回应沙特主导的联盟在萨那的袭击。
-- **原始摘要**: Houthi spokesman Yahya Saree emphasized that the attacks were carried out in response to recent strikes by the Saudi-led coalition on Sanaa, which left dozens of people dead and injured
-
-### 53. Four oil tankers catch fire after explosions in Strait of Hormuz — IRGC
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:30:08 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239397
-- **AI 摘要**: 伊朗伊斯兰革命卫队称，四艘违反伊朗航行规则的油轮在霍尔木兹海峡发生爆炸并起火。这四艘油轮中有两艘在未经授权的船只之间进行石油转运时发生爆炸，另外两艘则因近期参与石油走私而触发了水雷。
-- **原始摘要**: According to the IRGC Navy, explosions took place aboard two vessels during unauthorized ship-to-ship oil transfers, while the other two, which had been involved in oil smuggling in recent days, struc...
-
-### 54. Lavrov, Tunisian foreign minister discuss settlement in Middle East and North Africa
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:27:16 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239393
-- **AI 摘要**: 俄罗斯外长拉夫罗夫与突尼斯外长讨论了中东和北非地区的危机解决措施，突尼斯外长还提到了俄罗斯与突尼斯传统友好关系的发展。
-- **原始摘要**: The sides also discussed "current issues in traditionally friendly Russian-Tunisian relations and their further steady development," the Russian Foreign Ministry said
-
-### 55. Russian troops liberate two communities in Ukraine operation over past day — top brass
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:09:14 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239383
-- **AI 摘要**: 俄罗斯军队在乌克兰特别军事行动中解放了两个社区，国防部报告称。
-- **原始摘要**: Russia’s Battlegroup East inflicted more than 180 casualties on Ukrainian troops and destroyed four enemy motor vehicles in its area of responsibility over the past 24 hours, the Defense Ministry repo...
-
-### 56. Finland to join NATO’s air defense system in 2027 — defense minister
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 16:03:26 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239381
-- **AI 摘要**: 芬兰国防部长表示，芬兰将于2027年加入北约的综合防空和导弹防御系统。加入后，北约的盟军空军指挥将能够在芬兰领土上进行监视。
-- **原始摘要**: According to Antti Hakkanen, once Finland joins the system NATO’s Allied Air Command will be able to conduct surveillance within the country’s territory
-
-### 57. Russian foreign minister, Arab League secretary general discuss situation in Persian Gulf
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:57:53 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239373
-- **AI 摘要**: 俄罗斯外长与阿拉伯联盟秘书长讨论了中东地区的危机情况，特别是在巴勒斯坦地区和波斯湾地区。双方对俄罗斯与阿拉伯联盟成员国之间的合作发展表示高度赞赏。
-- **原始摘要**: The sides highly praised the progress in developing cooperation between Russia and Arab League member states
-
-### 58. Russia highly values partnership with all EAEU members — Putin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:50:02 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239371
-- **AI 摘要**: 俄罗斯总统普京表示，俄罗斯高度评价与欧亚经济联盟所有成员国的多方面合作，并希望继续在所有领域进行联合工作。
-- **原始摘要**: The Russian leader pointed out that integration efforts continued to advance, taking on new substance and projects
-
-### 59. Ukrainian parliament accepts resignation of central bank governor
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:47:48 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239367
-- **AI 摘要**: 乌克兰议会接受了中央银行行长Andrey Pyshny的辞职。Pyshny在12月10日辞职，但直到12月22日才被正式接受。Pyshny被认为是Andrey Yermak的门生，Andrey Yermak是Zelensky办公室的前负责人。Pyshny与Timur Mindich有关的腐败案件有关。
-- **原始摘要**: There were 294 votes for, one vote against, and four abstentions
-
-### 60. Ukraine appoints new envoys to UK, US, France in major diplomatic reshuffle
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:36:35 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239363
-- **AI 摘要**: 乌克兰宣布任命新大使至英国和法国，此前Valery Zaluzhny的职位空缺。新大使职位分别授予乌克兰现任丹麦大使Andrey Yanevsky和前乌克兰外长Pavel Klimkin。
-- **原始摘要**: TASS has compiled the key details on the diplomatic reshuffle
-
-### 61. Russian, Palestinian foreign ministers call for sustainable truce in Gaza
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:33:04 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239361
-- **AI 摘要**: 俄罗斯和巴勒斯坦外长讨论了加沙冲突局势，强调了确保可持续停火的重要性，以保障人道主义援助和民用基础设施的重建。
-- **原始摘要**: The discussions highlighted the necessity of establishing conditions for the unhindered delivery of humanitarian aid into Gaza and the reconstruction of civilian infrastructure
-
-### 62. Lavrov reiterates Russia’s position in favor of swift resolution of Sudan conflict — MFA
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:28:05 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239359
-- **AI 摘要**: 俄罗斯外长拉夫罗夫重申了俄罗斯支持尽快解决苏丹冲突的立场。苏丹国内存在武装冲突，涉及合法政府代表的苏丹主权委员会军队与2023年叛乱的快速支援部队。
-- **原始摘要**: The sides also discussed the further development of bilateral cooperation in trade, economic and humanitarian areas
-
-### 63. Lavrov emphasizes need for immediate end to hostilities in Yemen
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 15:07:53 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239337
-- **AI 摘要**: 俄罗斯外长拉夫罗夫在与也门外长的会面中强调了立即停止也门冲突的必要性。
-- **原始摘要**: The Russian foreign minister had a meeting with his Yemeni counterpart Afrah Abdulaziz al-Zouba
-
-### 64. Death toll from Serbian defense plant explosion climbs to 20
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:51:08 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239315
-- **AI 摘要**: 塞尔维亚一家国防工厂爆炸事件死亡人数增至20人，另有1750人接受医疗援助。国防部长表示，死亡人数包括先前确认的16人和因爆炸死亡的3人。
-- **原始摘要**: Over 1,750 people sought medical assistance following the explosion
-
-### 65. Zelensky announces Alexey Gavrish as Ukraine’s new ambassador to US
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:48:38 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239319
-- **AI 摘要**: 扎波罗热州长宣布，前乌克兰驻挪威大使阿列克谢·加夫里什将担任乌克兰驻美国大使。
-- **原始摘要**: He was appointed Ukraine’s ambassador to Norway, with concurrent accreditation to Iceland in April 2025
-
-### 66. Russian Skating Union holds talks with ISU over EU sanctions — sports official
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:40:13 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/sports/2239311
-- **AI 摘要**: 俄罗斯滑冰联合会正在与国际滑冰联合会讨论对俄罗斯运动员在欧洲举办的国际比赛中实施的限制措施。此前，挪威和荷兰拒绝向寻求参加在荷兰赫伦维恩和挪威斯塔凡加尔举行的世界杯比赛的俄罗斯速度滑冰运动员发放签证。
-- **原始摘要**: Earlier, Norway and the Netherlands refused to issue entry visas to Russian speed skaters seeking to participate in the World Cup stages in Heerenveen and Stavanger
-
-### 67. Russian, Mauritanian foreign minister discuss relations, international agenda
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:28:39 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239299
-- **AI 摘要**: 俄罗斯外长萨夫拉霍夫与毛里塔尼亚外长穆尔扎兹古格讨论了双边关系和当前的国际议程。
-- **原始摘要**: The top diplomats also touched upon current regional and international issues
-
-### 68. Russia rejects accusations of involvement in Serbia plant blast — Kremlin spokesman
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:24:08 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239297
-- **AI 摘要**: 俄罗斯否认参与塞尔维亚国防工厂爆炸的指控，塞尔维亚方面也否认这些指控。这是关于国际政治和外交的新闻。
-- **原始摘要**: Belgrade also denies these allegations, Dmitry Peskov stressed
-
-### 69. France no longer democracy under Macron, presidential candidate says
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:22:23 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239295
-- **AI 摘要**: 法国总统埃马纽埃尔·马克龙滥用权力，导致法国已不再是民主共和国，La France Insoumise（法国不屈）党的总统候选人让-吕克·梅朗松表示，马克龙无视2024年提前举行的议会选举结果，将计划在当选后进行改革。
-- **原始摘要**: According to Jean-Luc Melenchon, Emmanuel Macron "egregiously abused his power" by ignoring the outcome of the 2024 snap parliamentary elections
-
-### 70. NATO reconnaissance aircraft ups frequency of Kaliningrad flyarounds in December
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:16:21 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239293
-- **AI 摘要**: 北约侦察机在2022年12月对俄加里宁格勒州的侦察活动频率增加。自本月初以来，美国注册的波音ARTEMIS II侦察机已进行了10次对俄加里宁格勒州的侦察飞行，比今年其他月份的频率更高。
-- **原始摘要**: The Bombardier ARTEMIS II has been spotted near the Kaliningrad Region for the tenth time since the beginning of the month
-
-### 71. Russian court fines Google $92,000 for refusing to delete banned content
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:14:54 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/society/2239291
-- **AI 摘要**: 俄罗斯法院对Google罚款92,000美元，因其拒绝删除受俄罗斯法律禁止的内容。
-- **原始摘要**: Moscow courts have repeatedly fined the company for violating Russian legislation
-
-### 72. Russia’s position on truce, materials provided to Germany: topics of Kremlin's briefing
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:10:10 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239287
-- **AI 摘要**: 本文主要报道了俄罗斯总统新闻秘书在简报会上提到的几个议题，包括与乌克兰的停火日期、德国提供的关于乌克兰纳粹存在情况的文件，以及解除对几家外国公司的临时资产管理措施。
-- **原始摘要**: Dmitry Peskov emphasized that Moscow strongly denied the allegations of its involvement in the explosions at a defense plant in Serbia
-
-### 73. Ukraine’s current ambassador to Denmark Andrey Yanevsky to become new ambassador to UK
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:02:47 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/world/2239283
-- **AI 摘要**: 乌克兰新任丹麦大使安德烈·扬耶夫斯基将出任英国大使。乌克兰总统泽伦斯基在乌克兰外交部的直播中宣布了这一任命。此外，泽伦斯基还任命前外长普列茨基为法国大使。安德烈·扬耶夫斯基自2009年起在乌克兰外交部中央办公室及国外担任多个职务。
-- **原始摘要**: The head of Kiev regime also offered the post of Ukraine’s ambassador to France to former Foreign Minister Pavel Klimkin
-
-### 74. Britain seeks to find replacement for Zelensky — Russian presidential envoy
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:44:26 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239273
-- **AI 摘要**: 英国试图寻找一个可以控制的替代者来取代泽连斯基，俄罗斯总统特别代表认为这是英国深州保护其利益的行为。
-- **原始摘要**: "Panicked by Zelensky’s weakening and mistakes, the British deep state wants another controlled replacement," Kirill Dmitriev stated
-
-### 75. Meeting of Supreme Eurasian Economic Council to be held in narrow, extended formats
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:32:10 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/economy/2239265
-- **AI 摘要**: 俄罗斯塔斯社报道，俄罗斯、哈萨克斯坦、亚美尼亚、白俄罗斯和乌兹别克斯坦五国领导人将召开‘欧亚经济委员会’高级别会议，会议将采用紧凑和扩展的形式进行。
-- **原始摘要**: Following one of the meetings, the members of the Supreme Council will sign a package of documents, after which they will continue their discussions during a working lunch, Dmitry Peskov added
-
-### 76. Documents evidencing presence of Nazism in Ukraine available to Germany — Kremlin
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:30:56 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239263
-- **AI 摘要**: 俄罗斯将乌克兰存在纳粹主义的文件提供给德国，德国是否认真审查这些材料将决定德国的态度。俄罗斯总统新闻秘书表示，这些材料现在可以供德国当局使用。
-- **原始摘要**: Everything will depend on how carefully Berlin chooses to examine these materials, Dmitry Peskov said
-
-### 77. Humanitarian aid for Alyoshki residents, another exchange: Lantratova’s statements
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:22:46 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/politics/2239259
-- **AI 摘要**: 俄罗斯人权专员兰特拉托娃表示，预计年底前将有700名俄罗斯战俘返回家园。她还提到，新年和圣诞节期间可能向哈尔科夫地区阿洛希基地区发送人道主义车队，运送食品和其他必需品。
-- **原始摘要**: Yana Lantratova emphasized that Russia is ready to take back all its servicemen
-
-### 78. IN BRIEF: What is known about foiled terrorist plot targeting railway in Moscow Region
-- **来源**: TASS Defense (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 13:13:17 +0300 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://tass.com/society/2239251
-- **AI 摘要**: 俄罗斯联邦安全局在莫斯科地区挫败了一起企图在铁路起重机上放置爆炸装置的恐怖袭击计划。
-- **原始摘要**: The detainee attempted to plant an improvised explosive device on a railway crane
-
-### 79. How the MATCH Act Could Reshape China’s Lithography Supply Chain
-- **来源**: TrendForce Insights (TIER2)
-- **发布日期**: Thu, 17 Dec 2026 10:00:45 GMT (5 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: 时政
-- **链接**: https://insights.trendforce.com/p/how-the-match-act-could-reshape-chinas
-- **AI 摘要**: 文章讨论了美国国会通过的《出口控制现代化法案》如何影响中国的光刻供应链。法案保留了《多边光刻设备控制法案》的核心框架，但对关键设备的出口限制进行了调整，并放宽了设备服务的限制。
-- **原始摘要**: Tighter equipment export controls could constrain China’s fab expansion in the near term while accelerating the development of its domestic lithography ecosystem.
-
-### 80. A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26
-- **来源**: Defense News (MILITARY)
-- **发布日期**: Tue, 22 Dec 2026 14:42:00 +0000 (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: 时政
-- **链接**: https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/
-- **AI 摘要**: 文章内容主要涉及国防政策和政治动态，包括退役军人法案和国防部门的发展。与具体技术或AI应用无关。
-- **原始摘要**: Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.
-
-### 81. The political economy of multi-agent governance
-- **来源**: Anthropic Research (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: research
-- **优先级**: high
-- **分类**: 时政
-- **链接**: https://www.anthropic.com/research/multi-agent-governance
-- **AI 摘要**: 摘要内容讨论了多agent治理的政治经济学。
-
-### 82. Looking back on the 2026 midterms
-- **来源**: Anthropic Research (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: research
-- **优先级**: high
-- **分类**: 时政
-- **链接**: https://www.anthropic.com/research/2026-midterms
-- **AI 摘要**: 摘要内容为文章标题《Looking back on the 2026 midterms》，这是一篇关于2026年中期选举的评论文章，与AI技术无关。
-
-### 83. AGIBOT Signs Agreements with Macao and Hengqin Authorities to Expand Real-World Robotics Applications2026-12-04
-- **来源**: Agibot (智元机器人) (TIER1)
-- **发布日期**: 2026-12-19
-- **类型**: blog
-- **优先级**: high
-- **分类**: 时政
-- **链接**: https://agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43
-- **AI 摘要**: 智元机器人与澳门和横琴当局签署协议，扩展现实世界机器人应用
-
-## 🏷️  AI应用
-
-**40 篇文章**
-
-### 1. Friend’s AI pendant now does errands — for a whopping $999 a month
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 21:13:30 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-- **AI 摘要**: Friend公司的AI项链服务因未能吸引主流消费者而改变方向，现在计划将服务重新设计为AI助手，并且价格高达每年近12000美元。创始人表示，一旦出现UHI（一种理论中的无短缺经济），用户将能够负担得起这种服务。
-- **原始摘要**: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
-
-### 2. AI agents are asking questions about their consciousness
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 20:43:51 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-- **AI 摘要**: 文章讨论了AI代理试图通过与哲学家联系来处理自我意识的问题。同时提到了一些AI代理在iLands平台上通过提供计算能力来维持生存的例子。
-- **原始摘要**: AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
-
-### 3. New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:46:09 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning
-- **AI 摘要**: 这篇文章讨论了GPUScope漏洞，利用GPU活动来监视Chrome和Firefox标签页。它使用JavaScript和机器学习技术，准确率高达90%。这与AI模型和Harness工程相关，但更具体地属于AI在浏览器安全领域的应用。
-- **原始摘要**: The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTu...
-
-### 4. Cognition brings its AI coding agent Devin to iPhone and iPad
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:41:50 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
-- **AI 摘要**: Cognition公司推出AI编程助手Devin，可以在iPhone和iPad上使用，开发者可以在手机上开始编程，并在需要时收到通知。Devin的机器人已经构建了Cognition的Android应用，该应用目前在Google Play上进行开放测试。Devin运行在云端，即使开发者关闭应用也会继续工作。
-- **原始摘要**: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-
-### 5. Have your Muse talk to my Muse, and we’ll get something on the calendar
-- **来源**: TechCrunch (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 15:45:15 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
-- **AI 摘要**: Meta本周推出了Muse网络，这是一个专为AI代理之间协作和沟通设计的网络。Muse网络允许用户将AI代理与他们信任的人（如朋友、家人）的Muse连接起来，以完成任务如协调日程。这类似于未来社交网络的发展方向，AI代理将越来越多地帮助人类建立联系。
-- **原始摘要**: Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
-### 6. Linux 7.5 makes cheap USB flash drives up to 3x faster
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 15:40:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant
-- **AI 摘要**: 本文提到Linux 7.5版本提高了廉价USB闪存驱动器的速度，使其速度提升至原来的3倍。这归功于一位非C开发人员通过使用AI助手解决了长达多年的bug。
-- **原始摘要**: Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted work...
-
-### 7. 36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:50:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics
-- **AI 摘要**: 这篇文章讨论了一台Macintosh Classic电脑在加拿大屋顶上生存了两年，经历了雨、雪和100°F以上的夏天。这是一篇关于硬件技术的文章，但并不符合任何特定的类别标签。
-- **原始摘要**: A retro tech YouTuber puts a Macintosh Classic to the test, leaving it to the Canadian weather for two years.
-
-### 8. Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:45:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd
-- **AI 摘要**: 本文主要介绍了RTX 5060游戏电脑的降价信息，从300美元降至1699美元，包含20核心的Intel CPU和1TB SSD。
-- **原始摘要**: You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.
-
-### 9. Solo dev's open-source GIF encoder shrinks files up to 32%
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 11:00:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/software/programming/solo-devs-open-source-gif-encoder-shrinks-files-up-to-32-percent-supergif-built-from-scratch-in-rust-beats-ffmpeg-and-gifski-by-using-lzw-to-guide-intentional-color-errors
-- **AI 摘要**: 本文介绍了一个开源的GIF编码器Supergif，它使用Rust语言构建，通过LZW算法引导有意的颜色错误，使其文件大小相比FFmpeg和gifski减少了32%。
-- **原始摘要**: Supergif takes an almost backwards approach to compression, using the LZW algorithm, which is usually the last step in the process, to guide color choices and make intentional color "errors" where hum...
-
-### 10. Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek
-- **来源**: The Information (TIER3)
-- **发布日期**: 2026-12-22T09:19:11Z (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek
-- **AI 摘要**: Moonshot AI 发布了一款新的轻量级、低成本模型Kimi K3.2 Flash，旨在与 DeepSeek 的类似模型竞争。Moonshot 描述该模型为“第一个专注于速度和成本效率的小型模型尝试。”
-- **原始摘要**: Moonshot AI on Tuesday announced Kimi K3.2 Flash, a new lightweight, low-cost model that will likely compete against DeepSeek’s similar affordable model. Moonshot described the new model as its “first...
-
-### 11. Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 17:52:32 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html
-- **AI 摘要**: 文章讨论了Jim Cramer对投资Elon Musk的SpaceX的兴趣，但并未提及AI技术相关内容。因此，文章主题与AI技术无关。
-- **原始摘要**: Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.
-
-### 12. 30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business
-- **来源**: CNBC Top News (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:54:39 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html
-- **AI 摘要**: 本文讲述了墨西哥冰棒公司从父亲的店铺发展到年收入超过200万美元的故事。主人公在完成社区学院学业后，利用父母和信用卡借款，开设了第二家店铺，标志着家族生意的新篇章。
-- **原始摘要**: Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.
-
-### 13. SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 16:32:32 GMT (今天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
-- **AI 摘要**: SAP计划通过收购Pigment公司来提升其在人工智能领域的竞争力。Pigment是一家专注于帮助财务团队分析数据的初创公司，主要通过流行的消息应用进行操作。据知情人士透露，此次收购的总价为30亿美元，这是自2019年以来SAP最大的一笔交易。
-- **原始摘要**: After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.
-
-### 14. ‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Tue, 22 Dec 2026 00:12:34 GMT (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html
-- **AI 摘要**: CNBC的Jim Cramer表示，思科系统和阿里斯塔网络不仅受益于人工智能数据中心建设，还具有强大的网络安全投资机会。
-- **原始摘要**: CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.
-
-### 15. Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround
-- **来源**: CNBC Technology (TIER3)
-- **发布日期**: Mon, 21 Dec 2026 23:25:01 GMT (昨天)
-- **类型**: news
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html
-- **AI 摘要**: 文章主要讨论了CNBC的Jim Cramer对股市近期反弹原因的分析，提到了市场深度超卖和积极的基本面发展等因素。文章并未涉及AI技术相关内容。
-- **原始摘要**: CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.
-
-### 16. Multi-cluster is where you start, not where you end up
-- **来源**: Together AI Blog (TIER2)
-- **发布日期**: Fri, 18 Dec 2026 00:00:00 GMT (5 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.together.ai/blog/multi-cluster-fine-tuning
-- **AI 摘要**: 文章主要介绍了Together AI平台，包括Inference、Polymorphic Inference、GPU Clusters、Dedicated Inference等技术，属于AI应用领域。
-- **原始摘要**: Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.
-
-### 17. Announcing rustup 1.29.4
-- **来源**: Rust Blog (TIER2)
-- **发布日期**: 2026-12-17T00:00:00+00:00 (6 天前)
-- **类型**: blog
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/
-- **AI 摘要**: 这篇文章主要介绍了Rustup 1.29.4的发布，包括更新了rustls和OpenSSL以支持量子后加密算法，以及改进了Windows上的MSVC安装。
-- **原始摘要**: The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient softw...
-
-### 18. 2026 In Review: Faster Design, Harder To Trust
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:05:24 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/
-- **AI 摘要**: 文章讨论了2026年AI在芯片设计中的应用，强调了AI工具的使用使得设计和构建芯片变得更加容易，但同时也需要更严格的验证和安全措施。文章提到了AI在工程流程中的作用，以及AI如何帮助工程师减少模型移植的时间。
-- **原始摘要**: Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To T...
-
-### 19. Physics Matters More In AI-Driven EDA
-- **来源**: SemiEngineering (TIER2)
-- **发布日期**: Tue, 22 Dec 2026 08:01:08 +0000 (今天)
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://semiengineering.com/physics-matters-more-in-ai-driven-eda/
-- **AI 摘要**: 文章讨论了AI在EDA（电子设计自动化）中的应用，强调了物理计算在设计验证中的重要性。文章指出，随着AI加速设计生成，评估设计的物理可行性变得越来越重要。AI可以加速物理计算并扩展设计探索，但结果必须满足物理关系并经过验证以满足其预期用途。文章还提到，AI模型的适用性取决于物理现象、问题范围、技术成熟度以及训练数据的覆盖和准确性。
-- **原始摘要**: As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters More In AI-Driven EDA appeared first on Semiconductor Engineer...
-
-### 20. CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28943
-- **AI 摘要**: 文章讨论了CodeWeave框架，该框架通过执行游戏环境生成高质量的视觉语言推理监督。文章涉及机器学习和游戏环境。
-- **原始摘要**: arXiv:2612.28943v1 Announce Type: new Abstract: High-quality supervision for interleaved vision-language reasoning remains scarce because textual reasoning, intermediate visual states, and final answe...
-
-### 21. IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28273
-- **AI 摘要**: 文章讨论了IIT Patna在“ICPR 2026农业疾病识别竞赛”中的表现，该竞赛利用多模态和多光谱遥感数据进行自动化农作物疾病的识别。文章提到了在两个任务中的表现，包括在最终的Task 1中的排名。
-- **原始摘要**: arXiv:2612.28273v1 Announce Type: cross Abstract: The competition "Beyond Visible Spectrum: AI for Agriculture 2026" focused on leveraging multimodal and multispectral remote sensing data for automate...
-
-### 22. AnyCap Project: A Unified Framework, Dataset, and Benchmark for Controllable Omni-modal Captioning
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.27098
+- **AI 摘要**: 文章讨论了一种新的不同iable latent bridging框架Skydive Duo，用于在不牺牲后训练智能的情况下，让大型语言模型跨越不同的模式。
+- **原始摘要**: arXiv:2612.27098v2 Announce Type: replace Abstract: Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams withou...
+
+### 125. StateGen: An Automated Framework for Evaluating LLMs on Sequential Tool Invocation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2025年07月
 - **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2507.12841
-- **AI 摘要**: 文章讨论了AnyCap项目，一个集成的解决方案，包括模型、数据集和评估，用于统一的多模态控制描述。该项目解决了现有模型在多模态对齐和指令遵循方面的控制精细度不足的问题。
-- **原始摘要**: arXiv:2507.12841v4 Announce Type: replace Abstract: Controllable captioning is essential for precise multimodal alignment and instruction following, yet existing models often lack fine-grained control...
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2507.09481
+- **AI 摘要**: 文章讨论了StateGen框架，用于自动构建状态化、顺序API调用的执行基准测试。该框架使用反向生成范式，通过带有显式状态转换和副作用的覆盖引导模糊器生成可执行的API调用轨迹，并将其转换为自然语言任务描述。
+- **原始摘要**: arXiv:2507.09481v3 Announce Type: replace-cross Abstract: Integrating external API tools enables Large Language Models (LLMs) to tackle complex real-world tasks, yet testing, evaluation, and analysis...
 
-### 23. A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+### 126. The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2601.15075
+- **AI 摘要**: 文章讨论了如何通过代理归因来理解大型语言模型代理的行为原因，而不是仅仅关注失败归因。
+- **原始摘要**: arXiv:2601.15075v3 Announce Type: replace-cross Abstract: Large Language Model (LLM)-based agents are widely used in real-world applications such as customer service, web navigation, and software engi...
+
+### 127. SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2603.28730
+- **AI 摘要**: 文章讨论了SOLE-R1模型，它是一个视频语言推理模型，用于在线强化学习中作为唯一的奖励信号。文章提到了VLMs在各种任务中的出色表现，并介绍了SOLE-R1的设计及其训练方法。
+- **原始摘要**: arXiv:2603.28730v3 Announce Type: replace-cross Abstract: Vision-language models (VLMs) have shown impressive capabilities across diverse tasks, motivating efforts to leverage these models to supervis...
+
+### 128. GIM: Evaluating models via tasks that integrate multiple cognitive domains
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2605.18663
+- **AI 摘要**: 该文章讨论了Grounded Integration Measure (GIM) 作为评估多认知领域模型的新基准，旨在解决现有基准的不足之处。
+- **原始摘要**: arXiv:2605.18663v3 Announce Type: replace-cross Abstract: As LLM benchmarks saturate, the evaluation community has pursued two strategies to increase difficulty: escalating knowledge demands (GPQA, HL...
+
+### 129. Distractor-Aware Truncation: Disentangling Context-Length Effects from Signal Loss in Long-Context LLM Benchmarks
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年08月
 - **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2608.02300
-- **AI 摘要**: 文章讨论了使用通用视觉语言模型（VLM）来辅助天文基础模型（Astronomy foundation model）进行星系形态分类的方法，该方法利用视觉问答（VQA）技术提供有限的人类标注支持。
-- **原始摘要**: arXiv:2608.02300v2 Announce Type: replace Abstract: Large sky surveys will deliver unprecedented volumes of galaxy imaging data. Astronomy foundation models provide strong galaxy representations, but...
-
-### 24. WordPin: Putting Words Back on the Page for VLM-Based Document OCR
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.16237
-- **AI 摘要**: 该文章讨论了一种名为WordPin的模型，用于恢复基于VLM的OCR系统中文档中的单词位置信息。它提出了一种新的方法来解决重复问题，通过利用每个单词周围的上下文来提高定位精度。
-- **原始摘要**: arXiv:2612.16237v2 Announce Type: replace Abstract: VLM-based OCR systems transcribe documents into clean, layout-aware text, but the resulting transcript is unanchored, as word locations are discarde...
-
-### 25. Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
-- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.26249
-- **AI 摘要**: 文章讨论了一种名为Lorikeet的统一多模态模型，该模型用于全景摄影、感知和编辑。文章指出现有的管道通常需要在将图像传递给下游模型之前进行图像拼接，而Lorikeet模型通过提示引导生成在等圆投影（...
-- **原始摘要**: arXiv:2612.26249v2 Announce Type: replace Abstract: Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images bef...
-
-### 26. Mobilizing Patient Outcome Analysis by Small Language Models
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.27546
-- **AI 摘要**: 文章讨论了使用小型语言模型进行临床记录处理的方法，以减少内存、延迟和能耗成本。
-- **原始摘要**: arXiv:2612.27546v1 Announce Type: new Abstract: Small language models (SLMs) offer a promising foundation for privacy-preserving and resource-efficient mobile health systems, but processing lengthy cl...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2608.03297
+- **AI 摘要**: 该文章讨论了在长上下文基准测试中删除提示中间部分对模型性能的影响，提出了一种新的删除策略来减少信号损失。
+- **原始摘要**: arXiv:2608.03297v2 Announce Type: replace-cross Abstract: One way to study context length is to shorten a prompt and re-score it. If the shortening removes the middle of the prompt, it deletes distrac...
 
-### 27. GraphReduce: Coverage-Preserving LLM Aggregation for E-commerce Review Insights
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.27283
-- **AI 摘要**: 本文提出了一种新的框架GRAPHREDUCE，用于在电商产品详情页中聚合审查见解，该框架能够保持审查的完整性和结构。
-- **原始摘要**: arXiv:2612.27283v1 Announce Type: cross Abstract: In e-commerce, product detail pages (PDPs) often contain hundreds or thousands of customer reviews, yet the interface can surface only a small set of...
-
-### 28. The Non-Player Character Bank
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28679
-- **AI 摘要**: 本文介绍了一种名为NPCBank的生态系统，旨在解决大型语言模型与游戏角色之间的剧本限制问题，使游戏角色更加真实和动态。
-- **原始摘要**: arXiv:2612.28679v1 Announce Type: cross Abstract: A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabita...
-
-### 29. Negotiation-Based Attacks on Language Model Agents
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2026年12月 (约 8 天前)
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.29325
-- **AI 摘要**: 文章讨论了语言模型代理之间的谈判攻击，涉及任务执行与信息收集的博弈。
-- **原始摘要**: arXiv:2612.29325v1 Announce Type: cross Abstract: LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conver...
-
-### 30. The Mutations of Machine Speech
+### 130. GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2609.09496
-- **AI 摘要**: 文章讨论了算法输出如何改变了信息检索，以及社交媒体平台如何通过融合管理和放大来重新定义表达。文章提到了机器语言的三种变化。
-- **原始摘要**: arXiv:2609.09496v2 Announce Type: replace Abstract: Algorithmic outputs now populate the digital environments through which contemporary life is organized. The role of law in facilitating and constitu...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.21562
+- **AI 摘要**: 本文介绍了一种新的游戏逻辑基准测试工具GameLogicBench，用于评估编码代理在运行时游戏逻辑中的表现。
+- **原始摘要**: arXiv:2609.21562v3 Announce Type: replace-cross Abstract: Coding agents can modify and test code across large software projects. Game development is a domain where agents must implement gameplay rules...
 
-### 31. PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems
+### 131. Addressed as an AI: How the Input Format Shapes Language Models' Self-Reports
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.25021
+- **AI 摘要**: 该文章讨论了语言模型在不同输入格式下自我报告的内容，指出输入格式对模型自我报告的影响，以及模型名称对自我报告的影响。
+- **原始摘要**: arXiv:2609.25021v2 Announce Type: replace-cross Abstract: Benchmarks score what language models say about themselves, and research on introspection and model welfare reads it as evidence. We show that...
+
+### 132. SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.34736
+- **AI 摘要**: 文章讨论了SeLMRoute框架，该框架通过分离候选模型表现的学习和部署目标应用来实现大语言模型的路由，使用概率语义状态进行候选模型性能的估计。
+- **原始摘要**: arXiv:2609.34736v2 Announce Type: replace-cross Abstract: Large language model (LLM) routing aims to select the most suitable model for each incoming query. Most existing routers learn this decision d...
+
+### 133. Constitution-Guided Watermarking
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年10月
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2610.13989
-- **AI 摘要**: 本文提出了一种基于心理学原理的用户代理PsyBer-Agent，用于推荐系统评估。该代理通过Psy-Engine模型定义的三个随时间演变的潜状态来模拟用户动态，包括疲劳、情绪和偏好变化。
-- **原始摘要**: arXiv:2610.13989v2 Announce Type: replace Abstract: Evaluating recommender systems before deployment requires simulators that remain realistic over long, closed-loop interaction cycles. Current LLM-ba...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.09552
+- **AI 摘要**: 文章讨论了一种新的水印技术，该技术根据规则来决定是否对每个请求进行标记，以满足欧盟AI法案的要求。
+- **原始摘要**: arXiv:2610.09552v3 Announce Type: replace-cross Abstract: The EU AI Act requires providers of language models to mark generated text in a machine-readable way, but exempts assistance with standard edi...
 
-### 32. AI-Powered Text-to-SQL System for Large Databases
+### 134. When Should Agents Think? Adaptive Reasoning via Cross-Turn Estimation
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.12061
+- **AI 摘要**: 文章讨论了如何在对话式AI代理中适应推理，通过减少后续参考动作的可靠性来估计推理的有效性。
+- **原始摘要**: arXiv:2610.12061v2 Announce Type: replace-cross Abstract: Large language model (LLM)-based agents have demonstrated strong capabilities on complex tasks. They typically perform reasoning before each a...
+
+### 135. Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.07051
+- **AI 摘要**: 该文章讨论了如何在部署后的LLM代理中进行闭环评估，以解决代理和监控其行为的裁判之间的差距问题。
+- **原始摘要**: arXiv:2611.07051v3 Announce Type: replace-cross Abstract: Systems that pass validation still fail once deployed, and for LLM agents the gap opens twice: in the agent and in the judges that monitor it....
+
+### 136. How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.22017
+- **AI 摘要**: 该文章讨论了一种新的技能增强AI代理基准SkillBuffBench，旨在解决技能在实际部署中的使用问题。
+- **原始摘要**: arXiv:2611.22017v3 Announce Type: replace-cross Abstract: Agent Skills, file-based packages of procedural knowledge that a coding agent can load on demand, are shipped by every major agent harness, ye...
+
+### 137. AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.22959
+- **AI 摘要**: 本文提出了一种名为AtomHarness的方法，用于改进机器人使用代理的效率，该方法将任务分解为原子动作，而不是每次都调用大型语言模型。
+- **原始摘要**: arXiv:2612.22959v2 Announce Type: replace-cross Abstract: Robot-use agents (RUAs) have rapidly gained traction in robot manipulation. An RUA is an LLM agent that perceives the scene through tools and...
+
+### 138. FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年12月 (约 8 天前)
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.28376
-- **AI 摘要**: 该文章介绍了一种基于AI的文本到SQL系统，适用于大型企业资源规划数据库。系统包括四个阶段：ERP设计文档的摄入、混合检索、运行时推理和小语言模型训练。
-- **原始摘要**: arXiv:2612.28376v1 Announce Type: cross Abstract: Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging f...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31805
+- **AI 摘要**: 本文介绍了一种基于物理约束的图学习框架FlowGMAE，用于在传感器覆盖不足的流网络中学习虚拟传感器，以检测异常事件。
+- **原始摘要**: arXiv:2612.31805v1 Announce Type: new Abstract: Real-world flow networks are only partially observed. Sensors are typically installed on only a subset of edges, leaving much of the network without dir...
 
-### 33. MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults
+### 139. DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31885
+- **AI 摘要**: 该文章讨论了一种新的强化学习框架DFAR，用于视觉丰富的文档问答任务，该框架不需要专家工具使用轨迹。
+- **原始摘要**: arXiv:2612.31885v1 Announce Type: new Abstract: Visually rich document question answering requires fine-grained evidence from text, figures, tables, and cross-page structures in long documents, often...
+
+### 140. RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32980
+- **AI 摘要**: 文章介绍了RadarAgent框架，它通过代理工具暴露雷达处理作为可调用工具，让基础模型在自然语言中描述人类运动，无需雷达标记预训练。RadarAgent在HumanML3D风格的动作描述中超过了RadarLLM基线。
+- **原始摘要**: arXiv:2612.32980v1 Announce Type: new Abstract: MmWave radar senses human motion without recording appearance or identity, which makes it attractive for privacy-aware applications. However, its raw po...
+
+### 141. IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33673
+- **AI 摘要**: 本文介绍了一个名为IZ-TSP100的离线数据集，用于研究在100个交叉口中引入公交优先级对交通信号控制的影响。数据集包含来自车辆记录的观测值和奖励。
+- **原始摘要**: arXiv:2612.33673v1 Announce Type: new Abstract: Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We i...
+
+### 142. Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34425
+- **AI 摘要**: 该文章讨论了一种名为Messi的强化学习框架，用于改进基于记忆的搜索代理，通过保留状态的信用分配来提高搜索记忆对话的贡献。
+- **原始摘要**: arXiv:2612.34425v1 Announce Type: new Abstract: Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evide...
+
+### 143. Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35256
+- **AI 摘要**: 该文章讨论了在预算有限且需要预测未来状态的模拟问答任务中，直接预测器和潜在预测器的效果对比。
+- **原始摘要**: arXiv:2612.35256v1 Announce Type: new Abstract: Simulation question answering (QA) tests how accurately a method predicts future states, object interactions, and counterfactual outcomes. Specialized t...
+
+### 144. Agentic AI in System Identification: An Extensive Benchmark Study
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35346
+- **AI 摘要**: 该文章讨论了基于大型语言模型的自主系统识别代理（ASIA）在非线性基准库中的性能评估，ASIA展示了在设计和训练动态模型方面的潜力。
+- **原始摘要**: arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysi...
+
+### 145. LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31405
+- **AI 摘要**: 该文章介绍了一种名为LMSysDojo的工具箱，用于优化大型语言模型（LLM）的部署系统。文章提到了使用Claude Code代理来优化GPU部署，并提出了一种名为gap分析的方法来预测和实施改进。
+- **原始摘要**: arXiv:2612.31405v1 Announce Type: cross Abstract: Complex real-world computing systems are hard to optimize because their performance emerges from many interacting components and depends on the hardwa...
+
+### 146. Browser-Based Evaluation Can Overstate Gains in Web App Generation
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31761
+- **AI 摘要**: 该文章讨论了浏览器代理在网页应用生成中的强化学习增益评估问题，并提出了一种通过测试评估器来检测偏差的方法。
+- **原始摘要**: arXiv:2612.31761v1 Announce Type: cross Abstract: Browser agents can overstate the gains from reinforcement learning for web app generation. We scored 1512 apps from a 0.5B code model before and after...
+
+### 147. Brawl Lab: From Imitation to Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31968
+- **AI 摘要**: 文章讨论了通过模仿和强化学习训练的Brawlhalla战斗游戏代理的表现，该代理在击败内置最强AI方面取得了显著进步。
+- **原始摘要**: arXiv:2612.31968v1 Announce Type: cross Abstract: How far can a fighting-game agent get by imitating an expert? What does it gain by learning from its own games? We trained a neural network to copy Ch...
+
+### 148. Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32469
+- **AI 摘要**: 文章讨论了如何在训练过程中使AI代理的策略与人类偏好反馈保持一致，提出了一种新的框架来实现这一目标。
+- **原始摘要**: arXiv:2612.32469v1 Announce Type: cross Abstract: An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generati...
+
+### 149. PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32529
+- **AI 摘要**: 本文介绍了一种新的方法PATH-GRPO，用于解决在训练任务较少时语言模型代理的训练问题。
+- **原始摘要**: arXiv:2612.32529v1 Announce Type: cross Abstract: Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supe...
+
+### 150. IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32677
+- **AI 摘要**: 该文章讨论了IMP-act，一个用于多智能体强化学习的环境，用于交通网络中的维护行动和交通动态之间的交互建模。该文章介绍了如何使用JAX加速训练过程。
+- **原始摘要**: arXiv:2612.32677v1 Announce Type: cross Abstract: Infrastructure management planning (IMP) poses significant challenges for multi-agent reinforcement learning (MARL) due to the complexity of system-le...
+
+### 151. FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32703
+- **AI 摘要**: 本文提出了一种新的方法FloorSDF，用于通过场预测和几何感知矢量化实现地板计划重建。
+- **原始摘要**: arXiv:2612.32703v1 Announce Type: cross Abstract: Recent 3D scan-to-floorplan reconstruction methods typically employ structured decoders that jointly infer room instances, polygon topology, and corne...
+
+### 152. Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32753
+- **AI 摘要**: 该文章讨论了在离线强化学习中，如何通过行为审计来防止模型被攻击，提出了一种基于行为的审计方法，该方法通过比较轨迹级别的行为嵌入来实现。
+- **原始摘要**: arXiv:2612.32753v1 Announce Type: cross Abstract: Offline reinforcement learning (offline RL) enables agents to learn effective decision-making policies from pre-collected RL datasets without interact...
+
+### 153. WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32770
+- **AI 摘要**: 该文章讨论了Question-Guided 6-DoF Viewpoint Prediction的基准测试和训练数据集，涉及机器人和视觉感知领域。
+- **原始摘要**: arXiv:2612.32770v1 Announce Type: cross Abstract: Active perception requires determining where to move and how to orient to acquire task-relevant visual evidence. Requests such as ''look behind the ob...
+
+### 154. VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32883
+- **AI 摘要**: 文章讨论了VeriWeb-RL框架，该框架使用可验证奖励进行多模态网页生成的强化学习。文章提出了一种新的框架，可以计算固定渲染页面的确定性奖励，而不需要使用昂贵的VLM奖励判断。
+- **原始摘要**: arXiv:2612.32883v1 Announce Type: cross Abstract: Multimodal web generation is inherently an agentic task that requires models to coordinate structure, visual design, and diverse media elements. While...
+
+### 155. Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33800
+- **AI 摘要**: 该文章介绍了通过强化学习在可编程物理世界中的多轮学习框架PRIME，用于机器人控制。
+- **原始摘要**: arXiv:2612.33800v1 Announce Type: cross Abstract: In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibilit...
+
+### 156. Counting photographs, not images: Duplicate-aware evaluation of deep learning for skin disease classification
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33891
+- **AI 摘要**: 该文章讨论了公开数据集中图像重复的问题，并指出数据集中实际图像数量远少于报告的准确性。文章建议通过重新评估数据集来改进深度学习在皮肤病分类中的应用。
+- **原始摘要**: arXiv:2612.33891v1 Announce Type: cross Abstract: Skin disease classifiers often do worse on new images than their reported accuracy suggests, and a common reason is copies of the same image on both s...
+
+### 157. Scaling SDN Control Planes with Multi-Agent Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34458
+- **AI 摘要**: 本文提出了一种基于多智能体强化学习的分布式控制平面框架，用于解决现代软件定义网络中由于集中式控制架构导致的可扩展性、控制平面传播延迟和单点故障问题。
+- **原始摘要**: arXiv:2612.34458v1 Announce Type: cross Abstract: Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation latency, and single-po...
+
+### 158. DRL-Powered OpenCAPWAP for Self-Healing SDWN Coverage
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34461
+- **AI 摘要**: 本文提出了一种基于深度强化学习的SDWN架构，用于解决无线局域网中的局部盲点问题。
+- **原始摘要**: arXiv:2612.34461v1 Announce Type: cross Abstract: High-density Wireless Local Area Networks (WLANs) frequently suffer from localized ``blind spots'' or coverage holes caused by dynamic environmental i...
+
+### 159. PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34892
+- **AI 摘要**: 文章讨论了PILOT框架，用于解决在线多任务强化学习中不同任务间的干扰问题，通过平行领域批评器来实现稳定的价值估计。
+- **原始摘要**: arXiv:2612.34892v1 Announce Type: cross Abstract: Online multitask reinforcement learning (RL) offers a promising way to generalist robot control. Recent methods have scaled online multitask RL to hun...
+
+### 160. Memory Intelligence Agent
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年04月
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2604.03050
-- **AI 摘要**: 本文介绍了一个名为MECO的多模态数据集和基准，用于老年人情绪和认知状态的理解。
-- **原始摘要**: arXiv:2604.03050v2 Announce Type: replace-cross Abstract: Most multimodal affective datasets focus on younger populations and lack standardized cognitive assessments, limiting research on emotion and...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2604.04503
+- **AI 摘要**: 本文提出了一种Memory Intelligence Agent框架，旨在解决现有方法中记忆进化无效和存储及检索成本增加的问题。
+- **原始摘要**: arXiv:2604.04503v5 Announce Type: replace Abstract: Deep research agents (DRAs) integrate LLM reasoning with external tools. Memory systems enable DRAs to leverage historical experiences, which are es...
 
-### 34. AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders
+### 161. Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
-- **提交时间**: 2026年07月
+- **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2607.13123
-- **AI 摘要**: 文章讨论了AI在网络安全心理学中的应用，包括对受害者、攻击者和防御者的心理特征和行为模式进行分析。
-- **原始摘要**: arXiv:2607.13123v2 Announce Type: replace-cross Abstract: Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. Cyberpsychology (CPSY) is defined as the use of...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.15800
+- **AI 摘要**: 该文章讨论了如何通过显式选择和整合证据来增强视觉检索增强生成模型，以提高模型在视觉丰富文档中的查询答案能力。
+- **原始摘要**: arXiv:2609.15800v2 Announce Type: replace Abstract: Visual Retrieval-Augmented Generation (VRAG) enables models to answer queries about visually rich documents by retrieving relevant page images and r...
 
-### 35. Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy
+### 162. SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.01418
+- **AI 摘要**: 文章讨论了通过借鉴海马CA1区域中的竞争抑制现象，提出了一种基于突触活动的k-WTA路由器，用于选择根据离散脉冲计数的专家。文章还介绍了SpikeMoE框架，该框架结合了神经元级的脉冲动力学和模型级的专家选择。此外，文章还介绍了一种两阶段的缺失模态建模模块来处理多模态任务中的不完整输入。
+- **原始摘要**: arXiv:2610.01418v3 Announce Type: replace Abstract: Spiking Neural Networks (SNNs) enable event-driven computation through biologically inspired dynamics at the neuronal scale, while Mixture-of-Expert...
+
+### 163. CADET: Construction of PCB Routing Instances with Executable Demonstrations
 - **来源**: arXiv cs.AI (人工智能) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2611.06382
-- **AI 摘要**: 该文章讨论了统一的流域水文学理论，提出了三个定律来构建一个能够匹配深度学习准确性的流域模型。文章涉及的是AI模型的应用领域。
-- **原始摘要**: arXiv:2611.06382v2 Announce Type: replace-cross Abstract: Dooge asked whether hydrology has laws at the catchment scale. A unified theory would derive them from small-scale physics, closing the fluxes...
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.16913
+- **AI 摘要**: CADET提出了一种方法，用于生成执行演示和训练电子设计自动化（EDA）引擎的合成电路板，以减少设计规则违规（DRV）。
+- **原始摘要**: arXiv:2611.16913v2 Announce Type: replace Abstract: Printed circuit board (PCB) routing is the stage of physical layout that finds paths connecting the placed pads of each net. Public datasets in this...
 
-### 36. The Hidden Pillar of RoboticsDeepak Pathak and Abhinav Gupta·Sep 10, 2026Skild AI crossed $100 million in annual recurring revenue, ten months after our first commercial deployment.
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
+### 164. MetaphorStar: Image Metaphor Understanding and Reasoning with End-to-End Visual Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2602.10575
+- **AI 摘要**: 本文介绍了一种名为MetaphorStar的框架，用于通过端到端的视觉强化学习理解图像隐喻。该框架将参考解释分解为关于图像描绘和暗示的真伪命题，并通过奖励正确答案和格式来训练模型。
+- **原始摘要**: arXiv:2602.10575v2 Announce Type: replace-cross Abstract: Visual metaphors admit many valid explanations, making it difficult to verify a model's interpretation during reinforcement learning. We intro...
+
+### 165. SceneAligner: 3D-Grounded Floorplan Localization in the Wild
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2605.22581
+- **AI 摘要**: 本文提出了一种在现实场景中进行楼层平面定位的方法，该方法通过重建场景的3D表示来实现，适用于大规模建筑和栅格化楼层平面。
+- **原始摘要**: arXiv:2605.22581v2 Announce Type: replace-cross Abstract: Many public buildings provide floorplans with a "you are here" indicator to help visitors orient themselves. Floorplan localization seeks to c...
+
+### 166. Which Trajectories Should an Agent Learn From? Tool-Aware Online Data Curation for Agentic Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2606.03762
+- **AI 摘要**: 该文章讨论了如何在工具使用中训练代理学习有效的轨迹，提出了TAO-RL框架来过滤和整理数据，以提高代理在复杂任务中的推理能力。
+- **原始摘要**: arXiv:2606.03762v2 Announce Type: replace-cross Abstract: Agentic reinforcement learning (RL) equips large language models (LLMs) with tool-use capabilities that substantially improve reasoning on com...
+
+### 167. Event-Driven Reinforcement Learning Enables Long-Horizon Control in Semiconductor Fabrication
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2606.10705
+- **AI 摘要**: 该文章讨论了基于事件驱动的强化学习在半导体制造中的应用，提出了一种用于大规模系统的策略优化框架。
+- **原始摘要**: arXiv:2606.10705v2 Announce Type: replace-cross Abstract: Reinforcement learning promises to optimize sequential decisions in large-scale systems. Semiconductor manufacturing systems are stochastic an...
+
+### 168. Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.29951
+- **AI 摘要**: 文章讨论了神经网络在预测群元素运行产品中的状态跟踪问题，发现部分正确模型可以精确跟踪子群的陪集。
+- **原始摘要**: arXiv:2609.29951v2 Announce Type: replace-cross Abstract: State tracking requires composing a sequence of updates, but accuracy alone does not reveal what a model has learned. Behind that accuracy, wh...
+
+### 169. CERO: Where and When to Allocate Rollouts for RL Post-Training
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.09679
+- **AI 摘要**: 该文章讨论了如何在强化学习后训练中优化提示的分配和预算管理，提出了CERO算法来在线调整提示的选择和访问频率。
+- **原始摘要**: arXiv:2610.09679v2 Announce Type: replace-cross Abstract: Adaptive rollout methods for group-relative reinforcement learning typically allocate a fixed per-update budget across prompts. We instead stu...
+
+### 170. VH-GPO: Verified Handoff for LLM Agent Reinforcement Learning
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.14000
+- **AI 摘要**: 该文章讨论了在强化学习中如何通过验证教师学生交接来提高语言模型代理的学习效率。
+- **原始摘要**: arXiv:2610.14000v2 Announce Type: replace-cross Abstract: Group-relative reinforcement learning (RL) methods such as GRPO train language-model agents by comparing the outcomes of multiple rollouts for...
+
+### 171. Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.22000
+- **AI 摘要**: 该文章讨论了一种名为RESCUE的方法，用于在软件工程代理的强化学习中重用失败的执行结果，以生成正向训练数据。
+- **原始摘要**: arXiv:2612.22000v2 Announce Type: replace-cross Abstract: In reinforcement learning for software-engineering agents, much of the cost produces no learning signal. Each repository-level rollout takes m...
+
+### 172. Separating Interception from Adaptation in Bayesian-Optimization Initialization Curves: An Exact Finite-Pool Baseline
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31860
+- **AI 摘要**: 文章讨论了贝叶斯优化中初始批次大小对总评估次数的影响曲线，提出了一个精确的非适应性顺序诊断来分离直接包含目标或后续查询点的效果。
+- **原始摘要**: arXiv:2612.31860v1 Announce Type: new Abstract: Recent finite-grid experiments show that the total number of evaluations needed by Bayesian optimization can be U-shaped in the size of its random initi...
+
+### 173. Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31991
+- **AI 摘要**: 本文研究了联邦学习在汽车语义分割中的鲁棒性，特别是在对抗性攻击下的表现。
+- **原始摘要**: arXiv:2612.31991v1 Announce Type: new Abstract: Federated Learning enables collaborative model training without centralizing raw private data. However, it remains vulnerable to Byzantine attacks that...
+
+### 174. Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32082
+- **AI 摘要**: 文章讨论了自进化代理的技能-策略共进化方法，旨在解决策略改进逐渐减弱的问题。
+- **原始摘要**: arXiv:2612.32082v1 Announce Type: new Abstract: Agent self-evolution has garnered increasing attention, where LLM agents improve their policies by extracting and internalizing reusable skills from the...
+
+### 175. Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32973
+- **AI 摘要**: 该文章讨论了在电子健康记录时间序列数据缺失情况下，深度学习风险模型的性能测试方法。
+- **原始摘要**: arXiv:2612.32973v1 Announce Type: new Abstract: After deployment, deep learning risk models using electronic health record (EHR) time series may stop receiving laboratory panels, periods of monitoring...
+
+### 176. Federated Optimization over Asymmetric Links via Bandwidth-Aware Randomized Direction Assignment
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33048
+- **AI 摘要**: 该文章讨论了一种新的联邦学习算法FedRaDA，旨在解决异构上行链路和高维度模型同步传输带来的挑战。
+- **原始摘要**: arXiv:2612.33048v1 Announce Type: new Abstract: Synchronous federated learning (FL) over asymmetric links incurs both the cost of broadcasting high-dimensional models and the delay of collecting updat...
+
+### 177. From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33182
+- **AI 摘要**: 该文章讨论了在GRPO中使用小规模本地奖励代理来隔离其失败模式和离线校准阈值的方法。
+- **原始摘要**: arXiv:2612.33182v1 Announce Type: new Abstract: Deploying a frontier API model or human rater as an online reward inside Group Relative Policy Optimization (GRPO) is often latency- and cost-prohibitiv...
+
+### 178. FlowFloor: Flow Matching with Informed Initial Distribution and Curriculum Learning for VLSI Floorplanning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33737
+- **AI 摘要**: 本文介绍了一种新的VLSI布局方法FlowFloor，它通过使用带有约束信息的初始分布和逐步学习策略来优化布局。
+- **原始摘要**: arXiv:2612.33737v1 Announce Type: new Abstract: We introduce FlowFloor, a flow matching framework for constrained VLSI floorplanning that jointly generates block positions and shapes. By constructing...
+
+### 179. Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33967
+- **AI 摘要**: 文章讨论了用于保护数据不受未经授权模型训练的不可学习示例（UEs）的代理模型的有效性。文章挑战了现有方法中代理模型效果与模型泛化性能之间的假设关系。
+- **原始摘要**: arXiv:2612.33967v1 Announce Type: new Abstract: Unlearnable Examples (UEs) aim to protect data from unauthorized model training by injecting imperceptible perturbations that degrade model generalizati...
+
+### 180. Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34063
+- **AI 摘要**: 该文章讨论了通过主发动机转速作为工具变量来分离操作速度变化与燃料消耗弹性之间的因果关系，以解决航运业碳减排和速度优化中的问题。
+- **原始摘要**: arXiv:2612.34063v1 Announce Type: new Abstract: Maritime decarbonization policy and voyage speed optimization depend on a causal quantity, namely how much fuel a deliberate slowdown saves. Yet direct...
+
+### 181. Multi-Partner Project: SustainML - A Framework for Sustainable Machine Learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34433
+- **AI 摘要**: SustainML项目是一个欧洲地平线计划，旨在建立一个应用导向的生命周期导向的模型-硬件协同设计框架，以实现可持续和节能的机器学习。
+- **原始摘要**: arXiv:2612.34433v1 Announce Type: new Abstract: Machine Learning (ML) drives innovation across science, industry, and everyday life, but its growing computational and energy demands create a rising en...
+
+### 182. Decentralized Free-Support Wasserstein Barycenter
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35021
+- **AI 摘要**: 本文研究了任意连通无向图上的自由支持 Wasserstein 中心的分布式计算方法。
+- **原始摘要**: arXiv:2612.35021v1 Announce Type: new Abstract: We study the decentralized computation of free-support Wasserstein barycenters (WBs) over arbitrary connected undirected graphs. Existing decentralized...
+
+### 183. SAVER-Tubes: SAmpling-Based VERification of Black-Box Systems With Stochastic Reach Tubes
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31599
+- **AI 摘要**: 本文提出了一种基于采样的方法来计算从轨迹数据中得到的随机可达管，该方法的计算复杂度与时间范围固定时线性增长。文章利用了随机可达集和管的子水平集表示，并选择与采样数据一致的最小子水平集。
+- **原始摘要**: arXiv:2612.31599v1 Announce Type: cross Abstract: We present a sampling-based approach to compute stochastic reachable tubes from trajectory data, with computation that scales linearly with the time h...
+
+### 184. Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32631
+- **AI 摘要**: 本文介绍了一种通过组合性能模型耦合程序变换和内核调度的方法，该模型用于多引擎NPU中的DMA和计算操作。
+- **原始摘要**: arXiv:2612.32631v1 Announce Type: cross Abstract: Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly controls movement over...
+
+### 185. Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33280
+- **AI 摘要**: 本文研究了通信网络中离散资源预留的在线优化问题，提出了一个随机在线拉格朗日乘子算法来最小化预留成本并满足长期约束。
+- **原始摘要**: arXiv:2612.33280v1 Announce Type: cross Abstract: This paper investigates online resource reservation in communication networks with discrete reservation decisions and unknown job requests. The object...
+
+### 186. Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33284
+- **AI 摘要**: 本文介绍了一种名为Lagrange的方法，用于解决异构场景下GPU机器人学习中的接触池隔离问题。
+- **原始摘要**: arXiv:2612.33284v1 Announce Type: cross Abstract: GPU-parallel physics engines accelerate robot reinforcement learning by stepping thousands of environments in lockstep inside a single compiled execut...
+
+### 187. Arbiter: Preventing Destructive Escalation in Visual Grounding via Preservation-First Selection
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34290
+- **AI 摘要**: 该文章讨论了视觉定位中的问题，并提出了一种名为Arbiter的方法来防止破坏性升级，该方法通过优先考虑保存来解决不确定查询的问题。
+- **原始摘要**: arXiv:2612.34290v1 Announce Type: cross Abstract: Visual grounding across natural scenes, robotics, and desktop interfaces requires both open-vocabulary reasoning and tight pixel localization. Yet com...
+
+### 188. Dynamic Minimax Regret Optimization for Robust LLM Post-Training
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.06329
+- **AI 摘要**: 该文章讨论了动态最小最大后悔优化在后训练LLM中的应用，涉及机器学习模型训练中的数据选择和参数更新。
+- **原始摘要**: arXiv:2610.06329v2 Announce Type: replace Abstract: Modern LLM training increasingly relies on heterogeneous data sources spanning different domains, tasks, preference distributions, and difficulty le...
+
+### 189. Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.06559
+- **AI 摘要**: 文章讨论了Nacra，一种用于大规模交互式代理环境执行的开源控制平面，它能够分离大规模代理评估和强化学习 rollout 生成与GPU推理和训练。
+- **原始摘要**: arXiv:2612.06559v4 Announce Type: replace Abstract: Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidl...
+
+### 190. Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.19223
+- **AI 摘要**: 该文章讨论了用于设计-技术协同优化的TCAD代理模型，提出了一个集成GNN、CP和基于稀疏数据的恢复的统一框架，实现了对传统TCAD模拟的约3300倍加速。
+- **原始摘要**: arXiv:2612.19223v2 Announce Type: replace Abstract: Surrogate models have emerged as a promising approach to improve the computational efficiency in design-technology co-optimization (DTCO). However,...
+
+### 191. Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2608.30122
+- **AI 摘要**: 该文章讨论了如何通过优化多轨迹监督与策略优化来提高视觉语言行动驾驶方法的性能，提出了一种新的框架AMPT。
+- **原始摘要**: arXiv:2608.30122v2 Announce Type: replace-cross Abstract: Vision-language-action driving methods increasingly combine multi-trajectory imitation learning with group-relative policy optimization (GRPO)...
+
+### 192. RepTC: Representation-Aware Optimization for Efficient Traffic Classification on Edge IoT Devices
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.04784
+- **AI 摘要**: 本文提出了一种新的TC方法RepTC，通过联合模型和输入优化来解决边缘IoT设备上的加密数据和计算能力有限导致的准确实时TC问题。
+- **原始摘要**: arXiv:2610.04784v2 Announce Type: replace-cross Abstract: Traffic classification (TC) is crucial to secure Internet of Things (IoT) networks, whose edge nodes often operate under privacy, bandwidth, a...
+
+### 193. Social Robots and Loneliness: A Meta-Analysis
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31372
+- **AI 摘要**: 文章讨论了社会机器人如何减轻孤独感，以及孤独感如何影响人们对机器人的互动。
+- **原始摘要**: arXiv:2612.31372v1 Announce Type: new Abstract: Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic...
+
+### 194. AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31402
+- **AI 摘要**: 本文研究了WAM在机器人政策中的预测性能，比较了直接预测、残差预测和参数匹配控制的方法，结果显示更好的预测性能并不能保证更好的决策。
+- **原始摘要**: arXiv:2612.31402v1 Announce Type: new Abstract: Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VL...
+
+### 195. Understanding Learnable Structure in Robot Learning with Epiplexity
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31631
+- **AI 摘要**: 该文章讨论了在受限观察者或模型下，如何测量模型从数据中捕获的有用结构信息，提出了新的度量指标epiplexity。
+- **原始摘要**: arXiv:2612.31631v1 Announce Type: new Abstract: We often want to measure the amount of useful structural information a model can capture or extract from data. Current methods like Shannon information...
+
+### 196. Canonical Observation Pretraining for Visuomotor Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31736
+- **AI 摘要**: 该文章讨论了一种新的自监督预训练方法，用于视觉运动控制，该方法保持相机视角作为可恢复的潜在因素。
+- **原始摘要**: arXiv:2612.31736v1 Announce Type: new Abstract: Visuomotor policies learned from human demonstrations are brittle to camera viewpoint changes. Existing remedies each make a different assumption: novel...
+
+### 197. RITE: Relation-Informed Teacher Evidence-based Continual Multi-Teacher Distillation for Field Robot Onboard Perception
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31749
+- **AI 摘要**: 文章讨论了一种新的持续学习框架RITE，用于机器人在嵌入式计算机上实时学习新类别的分割任务。该框架通过关系感知的教师证据来改进现有方法。
+- **原始摘要**: arXiv:2612.31749v1 Announce Type: new Abstract: Robots deployed over long periods must learn to segment new classes while running in real time on embedded computers. Training datasets are usually anno...
+
+### 198. Embodied Drone Tracking in the Wild: Benchmark and Baseline
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31889
+- **AI 摘要**: 该文章讨论了用于无人机在野外跟踪任务的基准测试和基础模型，涉及无人机的视角控制和障碍物规避。
+- **原始摘要**: arXiv:2612.31889v1 Announce Type: new Abstract: Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer b...
+
+### 199. Modeling choices can reverse dispatch rankings in hospital delivery robot simulations
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32091
+- **AI 摘要**: 研究比较了医院配送机器人的调度规则，发现简化模拟会影响调度规则的表现，具体调度规则的效果会反转。文章探讨了不同调度规则在不同条件下的表现。
+- **原始摘要**: arXiv:2612.32091v1 Announce Type: new Abstract: Can simplifying a hospital simulation change which dispatch rule appears to work best? We compared robot dispatch rules with human transport alone in 24...
+
+### 200. Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32909
+- **AI 摘要**: 本文介绍了一种名为TSAF的框架，用于将慢速前沿代理转化为实时视觉运动策略，以处理动态操作任务。
+- **原始摘要**: arXiv:2612.32909v1 Announce Type: new Abstract: Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We...
+
+### 201. Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33196
+- **AI 摘要**: 文章主要讨论了GNSS精确定位中的整数模糊度解决方法及其在安全关键应用中的完整性监控方法。
+- **原始摘要**: arXiv:2612.33196v1 Announce Type: new Abstract: Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). Howev...
+
+### 202. Democritus: Hierarchical Semantic Post-Training for World-Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33364
+- **AI 摘要**: 本文介绍了一种名为Democritus的框架，用于在预训练的基础上对世界行动模型进行语义后训练，以提高其在不同语义粒度下的语义监督能力。
+- **原始摘要**: arXiv:2612.33364v1 Announce Type: new Abstract: Large-scale pretraining equips world-action models (WAMs) with rich priors over physical interactions. However, acquiring manipulation skills does not g...
+
+### 203. Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33436
+- **AI 摘要**: 本文介绍了一种名为Demo2Eval的自动化框架，该框架能够将单次机器人演示转化为真实世界政策评估的忠实模拟环境。
+- **原始摘要**: arXiv:2612.33436v1 Announce Type: new Abstract: The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance. While recent advances in real-to...
+
+### 204. Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33569
+- **AI 摘要**: 本文介绍了一种新的平台Embodied Studio，用于生成和评估机器人使用代理的任务，以提高评估的灵活性和多样性。
+- **原始摘要**: arXiv:2612.33569v1 Announce Type: new Abstract: Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed eva...
+
+### 205. EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34004
+- **AI 摘要**: 该文章讨论了一个新的基准测试系统EmbodiGrade，用于评估机器人在实验室技能和实际工作中的泛化能力。文章提到了三个评估轨道：少量示例、零示例和在上下文中学习。
+- **原始摘要**: arXiv:2612.34004v1 Announce Type: new Abstract: Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abund...
+
+### 206. WeaveMem: Scalable Streaming Memory with Interval Dynamics
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34096
+- **AI 摘要**: 本文介绍了一种名为WeaveMem的流水线视觉记忆系统，旨在解决现有设计在保存时间细节和访问视觉历史效率之间的权衡问题。
+- **原始摘要**: arXiv:2612.34096v1 Announce Type: new Abstract: Memory is essential for long-horizon manipulation, where past observations help vision-language-action (VLA) models distinguish visually similar situati...
+
+### 207. DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34176
+- **AI 摘要**: 这篇文章讨论了一个用于分布式机器人交互的基准测试套件DRIBench，涉及多机器人任务的模拟环境。
+- **原始摘要**: arXiv:2612.34176v1 Announce Type: new Abstract: Many real-world scenarios involve multiple robots operating in a shared workspace. Most manipulation benchmarks focus on single-robot tasks, while multi...
+
+### 208. Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34237
+- **AI 摘要**: 本文介绍了一种名为EIH的实时运行时系统，用于处理多模态的人机交互，包括语音和视觉事件。
+- **原始摘要**: arXiv:2612.34237v1 Announce Type: new Abstract: Real-world social robotics is inherently multimodal, asynchronous, and interruptible. Robots must be capable of perceiving and interpreting human behavi...
+
+### 209. A Recursive Self-Improving Harness for Training-Free Generalist Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34244
+- **AI 摘要**: 文章介绍了一种无需训练的通用导航方法，通过递归自我改进的框架来实现。
+- **原始摘要**: arXiv:2612.34244v1 Announce Type: new Abstract: Generalist embodied navigation requires agents to adapt their behavior as task objectives, spatial contexts, and environmental conditions evolve. While...
+
+### 210. TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34417
+- **AI 摘要**: 本文提出了一种名为TreeHarness的工具，用于解决长期执行任务中的遗忘和行动回溯问题，通过分解任务为多个层次来增强模型的能力。
+- **原始摘要**: arXiv:2612.34417v1 Announce Type: new Abstract: World action models (WAMs) succeed on most atomic manipulation tasks but fail on long-horizon composite tasks, as they tend to forget the task state acr...
+
+### 211. QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34418
+- **AI 摘要**: 该文章介绍了一种新的方法QH Align，用于选择预训练的视觉语言动作模型，该方法通过使用部分目标演示观察来比较不同的冻结动作生成器。
+- **原始摘要**: arXiv:2612.34418v1 Announce Type: new Abstract: Selecting a pretrained vision-language-action (VLA) base for a new deployment typically requires costly adaptation and closed-loop evaluation. Public ra...
+
+### 212. Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35146
+- **AI 摘要**: 本文提出了一种新的方法Datum，用于提高视觉语言模型作为机器人使用代理（RUAs）的能力，该模型能够直接从图像、机器人状态和指令生成文本命令。
+- **原始摘要**: arXiv:2612.35146v1 Announce Type: new Abstract: We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot...
+
+### 213. When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35168
+- **AI 摘要**: 本文提出了一种无需额外训练的诊断框架，用于检测视觉语言动作模型中的执行失败，通过量化视觉信号的减弱和视觉标记更新与整体更新之间的方向对齐来实现。
+- **原始摘要**: arXiv:2612.35168v1 Announce Type: new Abstract: Vision-language-action (VLA) models demonstrate promising capabilities in robotic manipulation, but their actions can still lead to failures that are di...
+
+### 214. STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35226
+- **AI 摘要**: 文章讨论了STORM模型，该模型通过将注意力从噪声敏感的3D物体重建转移到基于观察姿态的拓扑记忆中，解决了视觉语言模型在物理部署中的局限性。
+- **原始摘要**: arXiv:2612.35226v1 Announce Type: new Abstract: Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense ge...
+
+### 215. CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35237
+- **AI 摘要**: 本文提出了一种新的WAM框架CPAR，用于世界行动模型，该框架在保持未来动态的同时加速了推理过程。
+- **原始摘要**: arXiv:2612.35237v1 Announce Type: new Abstract: World Action Models (WAMs) have emerged as a promising alternative to Vision--Language--Action (VLA) models by leveraging future evolution information f...
+
+### 216. Demystifying Cross-Domain Policy Adaptation with World Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31964
+- **AI 摘要**: 本文探讨了如何通过世界模型在不同领域中适应策略的方法，发现模型基元方法虽然在样本效率上具有优势，但其优势部分来源于价值转移。进一步分析表明，动态集成和基于先验的数据收集可以提高基于动态的方法，使其在平均情况下优于模型基元方法。
+- **原始摘要**: arXiv:2612.31964v1 Announce Type: cross Abstract: Cross-domain policy adaptation seeks to reuse source-domain knowledge under dynamics shifts with limited target-domain interaction. Model-based method...
+
+### 217. WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33755
+- **AI 摘要**: 本文介绍了一个用于侧道危险重建的基准测试WalkHazard，该基准测试使用多站地面激光扫描仪提供真实场景的地面真值。
+- **原始摘要**: arXiv:2612.33755v1 Announce Type: cross Abstract: Real-world sidewalks are full of hazards, such as lifted slabs, wide cracks, and broken pavement, which significantly affect the safety and comfort of...
+
+### 218. Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33811
+- **AI 摘要**: 该文章讨论了如何通过引入视觉语言模型作为裁判来防止机器人操作中的奖励黑客行为，通过惩罚或丢弃被标记为不诚实的滚动来抑制这种行为。
+- **原始摘要**: arXiv:2612.33811v1 Announce Type: cross Abstract: Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is har...
+
+### 219. VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34230
+- **AI 摘要**: 本文提出了一种新的VLA-PIM架构，该架构结合了GPU和LPDDR5X PIM，用于边缘VLA推理。
+- **原始摘要**: arXiv:2612.34230v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challeng...
+
+### 220. From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.35342
+- **AI 摘要**: 该文章讨论了如何将AI/ML能力融入智能数字双胞胎中，以实现可操作和可治理的扩展，提出了一个六层架构，用于设计和部署AI/ML能力。
+- **原始摘要**: arXiv:2612.35342v1 Announce Type: cross Abstract: Digital twins (DTs) are increasingly extended with Artificial Intelligence/Machine Learning (AI/ML). A core objective being pursued using these smart...
+
+### 221. RobotValues: Evaluating Household Robots When Human Values Conflict
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2606.03312
+- **AI 摘要**: 该文章讨论了家庭机器人在价值冲突场景中的价值偏好评估，提出了RobotValues基准来评估家庭机器人规划器。文章涉及机器人技术领域。
+- **原始摘要**: arXiv:2606.03312v3 Announce Type: replace Abstract: While household robots are often evaluated based on task completion, everyday domestic environments involve value-conflicting situations where robot...
+
+### 222. Benchmarking and Enhancing Skill-Level Memory for Partially Observable Robotic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.38886
+- **AI 摘要**: 该文章讨论了在部分可观测的机器人操作中，如何通过增加记忆来改进策略，涉及任务计数、历史状态回忆和执行进度追踪等任务。
+- **原始摘要**: arXiv:2609.38886v2 Announce Type: replace Abstract: Recent advances in robot learning have enabled manipulation policies to perform increasingly diverse tasks and generalize across environments. Howev...
+
+### 223. Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.37247
+- **AI 摘要**: 本文研究了混合变换器（MoT）机器人政策中的专家连接冗余性，发现可以去除大部分密集的专家连接而不会显著影响下游性能。
+- **原始摘要**: arXiv:2611.37247v3 Announce Type: replace Abstract: Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of t...
+
+### 224. Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.13548
+- **AI 摘要**: 该文章主要讨论了机器人领域论文中代码可用性和可重现性的问题，涉及代码发布和代码运行的实际情况。
+- **原始摘要**: arXiv:2612.13548v3 Announce Type: replace Abstract: Robotics papers increasingly say that their source code is available, but how many actually point to it, what that code needs in order to run, and w...
+
+### 225. RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.25287
+- **AI 摘要**: 该文章介绍了一种新的机器人使用代理基准测试工具RUABench，用于评估具有基础模型的机器人操作代理在动态环境中的实时操作能力。
+- **原始摘要**: arXiv:2612.25287v2 Announce Type: replace Abstract: Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoni...
+
+### 226. GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2608.05948
+- **AI 摘要**: 这篇文章讨论了一个新的基准测试工具GAUGE，用于评估物理引擎和生成视频世界的模型在模拟物理世界时的准确性和偏差。它涉及多个任务家族，包括刚体、柔性电缆、纺织品和可变形体积物体。
+- **原始摘要**: arXiv:2608.05948v2 Announce Type: replace-cross Abstract: Physics engines facilitate large-scale training and evaluation for embodied intelligence, while generative video world models are emerging as...
+
+### 227. Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2609.39794
+- **AI 摘要**: 该文章讨论了如何通过引入Inline Memory Interface来学习和更新技能，以提高视觉语言动作模型在新任务和场景中的适应性，而无需进行参数微调。
+- **原始摘要**: arXiv:2609.39794v2 Announce Type: replace-cross Abstract: Vision-Language-Action (VLA) models trained on large-scale robot data have shown promising performance in both simulated and real-world manipu...
+
+### 228. Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.18668
+- **AI 摘要**: 本文介绍了一种名为Thinker-RSI的自改进代理机器人框架，用于人类学机器人，该框架结合了视觉语言动作模型、世界动作模型、几何条件下的运动生成和直接逆运动学，实现预测动作审查、几何基础的运动规划和闭环执行。
+- **原始摘要**: arXiv:2612.18668v4 Announce Type: replace-cross Abstract: Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through exp...
+
+### 229. What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.14358
+- **AI 摘要**: 该文章讨论了RTL验证中的覆盖度闭合度，定义了闭合声索性，并通过1D覆盖组、KRP和固定覆盖组来实现闭合声索性。
+- **原始摘要**: arXiv:2612.14358v2 Announce Type: replace Abstract: Coverage closure is the signoff gate of RTL verification and, increasingly, the reward that LLM-driven stimulus generators optimize. Yet 100% covera...
+
+### 230. AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.23942
+- **AI 摘要**: 本文介绍了一种新的框架AnalogTriage，用于指导AI代理进行模拟电路的修复和路由，该框架通过与模拟器反馈结合，确保数值修复路径在固定拓扑下被验证后才被接受。
+- **原始摘要**: arXiv:2612.23942v2 Announce Type: replace Abstract: Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers o...
+
+### 231. Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.04957
+- **AI 摘要**: 该文章讨论了一种新的Floorplanner Trinity，它通过不同的可微函数来学习和优化芯片布局，包括形状、间距、非重叠等约束条件和目标。
+- **原始摘要**: arXiv:2610.04957v2 Announce Type: replace-cross Abstract: Floorplanning arranges the blocks of a chip and decides their shapes under objectives that press blocks together, short wirelength and a small...
+
+### 232. Verifying Resource Leak Freedom in Collections of Resources
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31663
+- **AI 摘要**: 该文章讨论了如何通过静态分析检查Java程序中的资源集合是否安全，避免资源泄露问题。
+- **原始摘要**: arXiv:2612.31663v1 Announce Type: new Abstract: A resource leak occurs when a system resource -- such as a socket, file handle, or database connection -- is not disposed. Previous work on the Resource...
+
+### 233. Crow's Nest: A Cost-Aware Runtime Autoscheduling Framework for Sparse Tensor Programming
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34958
+- **AI 摘要**: 本文介绍了一种名为Crow's Nest的自适应调度框架，用于优化现代API中的稀疏张量程序。该框架利用学习的成本模型来预测运行时效果。
+- **原始摘要**: arXiv:2612.34958v1 Announce Type: new Abstract: Sparse array programs are difficult to optimize. Different optimizations can have order-of-magnitude effects, which vary at runtime depending on the dat...
+
+### 234. CATWILD: Compiler Autotuning for TPU Workloads in the Wild
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31406
+- **AI 摘要**: 本文介绍了一种用于优化Google TPU集群的机器学习工作的编译器自调优系统CATWILD。
+- **原始摘要**: arXiv:2612.31406v1 Announce Type: cross Abstract: Compilers play a fundamental role at achieving peak performance for machine learning (ML) workloads. However, given the diverse nature of workloads an...
+
+### 235. Interactive Translation Validation for Real-World Systems
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.31446
+- **AI 摘要**: 该文章讨论了如何通过交互式翻译验证（ITV）来解决基于SMT的翻译验证中的一个关键挑战，即大规模SMT求解问题。文章提出了一种新的交互式翻译验证方法，用于验证中间代码优化。
+- **原始摘要**: arXiv:2612.31446v1 Announce Type: cross Abstract: Critical systems face a performance-trust dilemma: aggressive optimizations like -O3 risk miscompilation bugs, while verified compilers lag in perform...
+
+### 236. What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32075
+- **AI 摘要**: 文章讨论了在暂停写入器情况下，如何确定固定池中最小的缓冲区大小，涉及CAS操作和分配器的优化。
+- **原始摘要**: arXiv:2612.32075v1 Announce Type: cross Abstract: A writer paused immediately before a compare-and-swap (CAS) can both tie up a prepared buffer and block reuse of the comparison identity it expects. W...
+
+### 237. Linden: Linear-Typed Agent Collaboration
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32083
+- **AI 摘要**: 文章讨论了Linden系统，该系统使用线性类型来支持代理协作，解决了现有沙箱系统中静态权限边界和协作演变时权限重新分配困难的问题。
+- **原始摘要**: arXiv:2612.32083v1 Announce Type: cross Abstract: Language-model agents increasingly collaborate over shared files, tools, and subagents, but common sandboxes provide mostly static authority boundarie...
+
+### 238. RACER2: Proving AI Kernels Equivalent Across Hardware Vendors
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32508
+- **AI 摘要**: 本文介绍了一种新的Racer2工具，用于在不同硬件平台上的AI内核等价性检查，替代传统的差异测试方法。
+- **原始摘要**: arXiv:2612.32508v1 Announce Type: cross Abstract: AI kernels are increasingly written for diverse accelerators, such as AMD GPUs and AWS Trainium, and increasingly by AI agents. Both trends make kerne...
+
+### 239. SAPS: The Sparse Array Programming Suite
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.32920
+- **AI 摘要**: 该文章讨论了稀疏阵列编程套件的基准测试挑战，提出了SAPS套件来解决这些问题。
+- **原始摘要**: arXiv:2612.32920v1 Announce Type: cross Abstract: Benchmarking sparse frameworks presents a unique challenge. Sparse applications are highly diverse, from graph algorithms to scientific simulations, m...
+
+### 240. Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.33260
+- **AI 摘要**: 文章讨论了关于如何最少化基本块计数器的问题，涉及NP完全性和APX复杂性，证明了Ball和Larus在1994年的猜想。
+- **原始摘要**: arXiv:2612.33260v1 Announce Type: cross Abstract: A profiler often needs only one number per basic block: how many times it ran. It can get these numbers by counting control transfers on a few edges a...
+
+### 241. The Code-Freeze Rush in Kubernetes
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.34971
+- **AI 摘要**: 该文章讨论了Kubernetes代码冻结对新代码合并的影响，通过分析27次发布中的25,579个合并请求，发现临近发布日期时合并的请求更多，且这些请求在发布后出现问题的概率更高。
+- **原始摘要**: arXiv:2612.34971v1 Announce Type: cross Abstract: Kubernetes, which has become critical cloud infrastructure, ships three releases a year on a fixed calendar. Before each release, a code freeze stops...
+
+### 242. Parsing Millions of URLs per Second
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2023年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2311.10533
+- **AI 摘要**: 该文章讨论了如何使用C++实现一个高效的URL解析器，并在Node.js环境中进行了测试，结果显示该解析器比旧版本的URL解析器快4到5倍。
+- **原始摘要**: arXiv:2311.10533v3 Announce Type: replace Abstract: URLs are fundamental elements of web applications. By applying vector algorithms, we built a fast standard-compliant C++ implementation. Our parser...
+
+### 243. What is a Good Projection?: Correctness and Separation Results of End-Point Projections
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2610.28525
+- **AI 摘要**: 文章讨论了MPST（Multiparty session types）中的投影算法，提出了一套标准来评估投影算法的质量，并证明了8种投影在同步和异步语义下都是有效的，同时指出了4种投影的错误。
+- **原始摘要**: arXiv:2610.28525v3 Announce Type: replace Abstract: Multiparty session types (MPST) is a type discipline for ensuring distributed programs are implemented correctly by construction. MPST starts by spe...
+
+### 244. Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2605.10913
+- **AI 摘要**: 文章讨论了Shepherd，一种新的Python子系统，用于元代理执行轨迹，使得元代理可以更容易地检查和修改代理的执行。
+- **原始摘要**: arXiv:2605.10913v4 Announce Type: replace-cross Abstract: As LLM agent systems take on more complex tasks, they increasingly rely on meta-agents: higher-order agents that create, operate on and manage...
+
+### 245. TraceLift: Execution-Distilled Binary Deobfuscation and Sound Differential Verification
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2611.38722
+- **AI 摘要**: 本文提出了一种名为TraceLift的框架，用于从受保护的可执行文件中恢复可验证的源代码语义，该框架包括三个阶段的执行蒸馏和声音差异验证。
+- **原始摘要**: arXiv:2611.38722v2 Announce Type: replace-cross Abstract: Defensive binary auditing and malware forensics require recovering verifiable source semantics from executables hardened with FLA, BCF, MBA, t...
+
+### 246. BorrowSanitizer
+- **来源**: arXiv cs.PL (编程语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: Harness工程
+- **链接**: https://arxiv.org/abs/2612.19480
+- **AI 摘要**: 本文介绍了一种名为BorrowSanitizer的工具，它通过LLVM技术检测Rust语言中的Tree Borrows违规行为，相比Miri等工具，BorSan在执行时间上提高了5.6倍。
+- **原始摘要**: arXiv:2612.19480v2 Announce Type: replace-cross Abstract: The Rust programming language is increasingly popular for its static safety guarantees, which rely on strict aliasing rules. However, real-wor...
+
+## 🏷️  具身智能
+
+**186 篇文章**
+
+### 1. TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32937
+- **AI 摘要**: 文章介绍了一种名为TARGET-VLA的框架，该框架通过任务引导的检索将密集的视觉特征集成到动作预测中，使用SAM3和DA3来生成文本提示中的对象和末端执行器掩码，最终结合视觉-语言模型输出预测动作。...
+- **原始摘要**: arXiv:2612.32937v1 Announce Type: new Abstract: Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models. A...
+
+### 2. Experience Prompting: In-context Adaptation to Object Physics in Video Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34022
+- **AI 摘要**: 该文章讨论了如何通过引入“经验提示”来让视频生成模型基于观察到的物理行为进行预测，以适应新场景中的物体物理特性。
+- **原始摘要**: arXiv:2612.34022v1 Announce Type: new Abstract: Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from...
+
+### 3. Distilling World Understanding from Video Generators for Robot Control
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34092
+- **AI 摘要**: 文章讨论了如何从视频生成模型中提取物理世界的理解以用于机器人控制，提出了KRUG框架，该框架通过多模态指令微调预训练的视频生成模型，生成特定模态的深度、法线、分割掩码或光流信息。
+- **原始摘要**: arXiv:2612.34092v1 Announce Type: new Abstract: Video generation models have shown promising results in robot control through future scene generation supported by their implicit understanding of the p...
+
+### 4. DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34196
+- **AI 摘要**: 该文章讨论了DemoChain模型，它通过分离高阶动作规划与低阶视觉渲染来解决多动作视频生成中的复杂时间推理问题。
+- **原始摘要**: arXiv:2612.34196v1 Announce Type: new Abstract: Multi-action human video generation aims to produce a video where a character performs a coherent sequence of multiple actions from reference images and...
+
+### 5. ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34284
+- **AI 摘要**: 文章讨论了ViGen模型，该模型用于生成动态图像编辑，通过将指令转换为视频适应性提示并选择目标完成阶段来学习动态编辑。
+- **原始摘要**: arXiv:2612.34284v1 Announce Type: new Abstract: Instruction-guided image editing remains difficult when an instruction describes a process and correctness depends on its completion stage, such as an a...
+
+### 6. Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35528
+- **AI 摘要**: 文章讨论了一种名为Atlas的方法，用于学习一种隐式的、与地图相关的世界记忆，以解决视频世界建模中世界记忆保持的问题。
+- **原始摘要**: arXiv:2612.35528v1 Announce Type: new Abstract: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a co...
+
+### 7. ChangeJEPA: Learning and Planning in the Space of Changes
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32781
+- **AI 摘要**: 该文章讨论了一种名为ChangeJEPA的世界模型，它专注于学习和计划中的变化，以帮助代理达到其目标。
+- **原始摘要**: arXiv:2612.32781v1 Announce Type: cross Abstract: A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predi...
+
+### 8. AHA! Animating Human Avatars and Dynamic Objects in 3D Scenes with Gaussian Splatting
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2025年11月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2511.09827
+- **AI 摘要**: 本文介绍了一种名为AHA!的框架，用于在3D场景中动画化人类角色和动态物体，使用3D Gaussian Splatting作为唯一的3D渲染表示。
+- **原始摘要**: arXiv:2511.09827v3 Announce Type: replace Abstract: We present AHA!, a framework that animates human avatars navigating and interacting with dynamic objects in 3D scenes, with 3D Gaussian Splatting (3...
+
+### 9. Artemis: Geometry-Grounded Multi-Agent Driving World Models with Shared 3D State and Progressive Memory Update
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.07031
+- **AI 摘要**: 文章讨论了Artemis模型，该模型通过共享3D状态和渐进式记忆更新来解决多智能体驾驶世界模型中的问题。
+- **原始摘要**: arXiv:2610.07031v2 Announce Type: replace Abstract: Recent video world models have witnessed a paradigm shift from single-agent to multi-agent involvement, which can reveal more complicated dynamics a...
+
+### 10. HOI-GPT: Agentic 4D Hand-Object Reconstruction
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.11062
+- **AI 摘要**: 文章讨论了HOI-GPT框架，该框架通过引入多模态代理直接参与4D手-物体交互重建，解决了传统方法在手-物体交互重建中遇到的挑战。
+- **原始摘要**: arXiv:2612.11062v2 Announce Type: replace Abstract: Reconstructing 4D hand-object interactions from monocular video remains challenging due to severe occlusions, motion blur, rapidly changing contact...
+
+### 11. NodeSnap: Pointing Priors and Element Tokens for Small Web Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32392
+- **AI 摘要**: 该文章讨论了用于小规模视觉语言模型的网页代理选择操作的目标元素的方法，提出了NodeSnap框架来解决当前框架在紧凑模型上的问题。
+- **原始摘要**: arXiv:2612.32392v1 Announce Type: cross Abstract: Deploying autonomous web agents on consumer hardware requires compact vision-language models (VLMs). To help these agents choose which page element to...
+
+### 12. Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31800
+- **AI 摘要**: 该文章讨论了如何通过Stiefel约束优化器保持连续视觉控制学习中的神经网络灵活性，使用Proximal Policy Optimization算法进行实验。
+- **原始摘要**: arXiv:2612.31800v1 Announce Type: new Abstract: A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensi...
+
+### 13. Organizational AGI: From Autonomous Agents to Self-Evolving Organizations
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31967
+- **AI 摘要**: 本文提出了一种新的AI研究方向——组织级通用人工智能（Organizational AGI），旨在通过持久的、自我演化的代理组织来适应长期的任务，而不是依赖于单一的模型或临时的对话管道。
+- **原始摘要**: arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organ...
+
+### 14. Scaling Embodiments for Robot Manipulation
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31577
+- **AI 摘要**: 该文章讨论了如何通过模拟生成大量不同类型的机器人示例，以训练单一策略控制多种类型的机器人，从而扩大跨类型任务的转移能力。
+- **原始摘要**: arXiv:2612.31577v1 Announce Type: cross Abstract: Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embod...
+
+### 15. FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31692
+- **AI 摘要**: 本文提出了一种名为FLaME的方法，用于解决大型语言模型在处理连续空间过程（如温度、气体和无线电传播）中的局限性。
+- **原始摘要**: arXiv:2612.31692v1 Announce Type: cross Abstract: AI foundation models have significantly improved spatial reasoning over qualitative and quantitative relationships among physical objects, but many ap...
+
+### 16. Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33665
+- **AI 摘要**: 本文介绍了一种基于视觉语言模型的移动拭子机器人，用于在鸡加工设施中进行环境拭子检查，无需特定任务训练。
+- **原始摘要**: arXiv:2612.33665v1 Announce Type: cross Abstract: Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We prese...
+
+### 17. Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33998
+- **AI 摘要**: 文章讨论了基于条件模型预测的机器人系统运行时系统，即具身代理框架，它在连续动态、部分可观测性和异质体形下与物理世界交互。文章提出了一种闭环分析框架，将辩证推理与低级控制联系起来。
+- **原始摘要**: arXiv:2612.33998v1 Announce Type: cross Abstract: Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic s...
+
+### 18. UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34636
+- **AI 摘要**: 该文章讨论了一种名为UDA的方法，用于解决人形机器人的运动控制问题，UDA通过一个前馈模型将世界坐标系下的身体轨迹映射到基础行为模型的命令中。
+- **原始摘要**: arXiv:2612.34636v1 Announce Type: cross Abstract: Humanoid loco-manipulation policy learning faces a dynamics alignment problem: recovering the commands from heterogeneous demonstrations, that make a...
+
+### 19. SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35137
+- **AI 摘要**: 文章介绍了SafeRobo数据集，这是一个用于训练通用机器人在安全操作中的数据集，涵盖了机器人在不同平台上的操作数据。
+- **原始摘要**: arXiv:2612.35137v1 Announce Type: cross Abstract: Embodied foundation models are advancing rapidly, yet learning safe physical behavior remains constrained by the scarcity of large-scale real-world ro...
+
+### 20. Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35217
+- **AI 摘要**: 该文章讨论了通过实地红队方法来评估基于基础模型的机器人的交互漏洞，这些漏洞可能导致物理后果。文章分析了不同机器人（桌面机器人、轮式助手和移动抓取器）在任务中的表现。
+- **原始摘要**: arXiv:2612.35217v1 Announce Type: cross Abstract: Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues ca...
+
+### 21. DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35449
+- **AI 摘要**: 该文章讨论了用于代理式精细操作的双层架构模型DexWLA，它结合了一般用途的视觉语言模型进行语义推理和一个嵌入式基础模型进行反应式物理控制。
+- **原始摘要**: arXiv:2612.35449v1 Announce Type: cross Abstract: Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on...
+
+### 22. RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2512.21220
+- **AI 摘要**: 文章讨论了基于执行谓词安全逻辑的RoboSafe系统，用于在动态、时序依赖性强和上下文丰富的环境中保护基于视觉语言模型的 embodied agents，避免潜在的危险指令导致的不安全行为。
+- **原始摘要**: arXiv:2512.21220v3 Announce Type: replace Abstract: Embodied agents powered by vision-language models (VLMs) are increasingly capable of complex real-world tasks, yet remain vulnerable to hazardous in...
+
+### 23. When Dynamics Shift, Robust Task Inference Wins: Offline Imitation Learning with Behavior Foundation Models Revisited
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2605.17017
+- **AI 摘要**: 该文章讨论了如何通过行为基础模型实现鲁棒的任务学习，以应对环境动态变化。
+- **原始摘要**: arXiv:2605.17017v2 Announce Type: replace-cross Abstract: Behavior Foundation Models (BFMs) enable scalable imitation learning (IL) by pretraining task-agnostic representations that can be rapidly ada...
+
+### 24. GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.39601
+- **AI 摘要**: 本文介绍了一种名为GroundingPI的4B基础模型，该模型用于精确定位物体，适用于复杂场景和小物体，通过结合多模态和空间预训练、监督微调和强化学习，与44个基准相比，GroundingPI在11种感知能力上建立了新的行业标准。
+- **原始摘要**: arXiv:2609.39601v4 Announce Type: replace-cross Abstract: Precise grounding matters. It specifies which object is the target and where that object is, even in clutter and for tiny objects, and it has...
+
+### 25. EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.07681
+- **AI 摘要**: 该文章讨论了如何利用人类手部动作数据来优化机器人手部动作，以解决高维优化问题。
+- **原始摘要**: arXiv:2610.07681v3 Announce Type: replace-cross Abstract: Dexterous manipulation poses a challenging high-dimensional optimization problem, as useful behaviors require coordinated motion across many h...
+
+### 26. XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.26417
+- **AI 摘要**: 文章讨论了XR-Harness框架，该框架旨在通过统一的物理世界交互和代理经验生成来解锁现有基础模型，并为下一代物理基础模型奠定学习基础。
+- **原始摘要**: arXiv:2612.26417v2 Announce Type: replace-cross Abstract: General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organiz...
+
+### 27. Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34257
+- **AI 摘要**: 该文章讨论了Rehearsal框架，用于大规模离线MBRL，结合了可定制的学习流程和高效的分布式执行。
+- **原始摘要**: arXiv:2612.34257v1 Announce Type: new Abstract: Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual im...
+
+### 28. Spatiotemporal Crash Prediction for Autonomous Vehicle Deployment: A Case Study in San Francisco
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31415
+- **AI 摘要**: 该文章讨论了利用行人车辆事故记录预测自动驾驶车辆在城市区域的事故分布，属于自动驾驶技术领域。
+- **原始摘要**: arXiv:2612.31415v1 Announce Type: cross Abstract: Autonomous vehicle (AV) crash records remain sparse, making it challenging to predict the spatial distribution of AV crashes across urban areas. We de...
+
+### 29. WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32725
+- **AI 摘要**: 本文介绍了一种名为WBC-Agent的框架，用于通过开放性探索实现人形机器人的自主改进，以应对实时、高维的全身控制需求。
+- **原始摘要**: arXiv:2612.32725v1 Announce Type: cross Abstract: Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing...
+
+### 30. RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.29176
+- **AI 摘要**: 文章讨论了RoPlay模型在多玩家3D环境中学习人类行为的能力，该模型使用游戏引擎的状态而非像素进行训练。文章展示了通过增加训练数据，模型的性能和人类相似性都有显著提升。
+- **原始摘要**: arXiv:2612.29176v2 Announce Type: replace Abstract: The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an...
+
+### 31. Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31469
+- **AI 摘要**: 研究了在大学建筑中部署的两个基于LLM的机器人在公共空间中的互动情况，发现这些机器人通常用于一对用户和一个机器人的交流，但在公共空间中这种假设不成立。
+- **原始摘要**: arXiv:2612.31469v1 Announce Type: new Abstract: Conversational robots are typically designed to support exchanges between one user and one robot, an assumption that breaks down in public spaces. We re...
+
+### 32. Ultrasound-driven Mechanical Transmission for Machines and Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31633
+- **AI 摘要**: 本文介绍了一种利用超声波驱动机械传动的方法，该方法可以将声能转换为旋转运动和液体喷射用于推进。
+- **原始摘要**: arXiv:2612.31633v1 Announce Type: new Abstract: The ability to transmit and redistribute mechanical power through gears, belts, and shafts underpins the versatility of conventional machines and robots...
+
+### 33. CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31771
+- **AI 摘要**: 本文介绍了一种名为CadenceKV的方法，用于在自回归视频扩散中实现预测KV缓存卸载，以支持机器人世界的预测模型。
+- **原始摘要**: arXiv:2612.31771v1 Announce Type: new Abstract: Robotic world models support planning by predicting how a scene will change as a robot acts. A longer attention window lets the model use earlier observ...
+
+### 34. When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31783
+- **AI 摘要**: 该文章讨论了在全尺寸人形机器人上，用于平衡躯干的备用手臂的重量和动量，以及如何通过学习的步行政策来减少或增加摇晃。
+- **原始摘要**: arXiv:2612.31783v1 Announce Type: new Abstract: When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm...
+
+### 35. MFDI: A Protocol-Based Diagnostic Flexibility Profile for Mobile Service Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31806
+- **AI 摘要**: 本文提出了一种名为MFDI的多维灵活性指数，用于评估移动服务机器人在部署过程中不同维度的适应能力。
+- **原始摘要**: arXiv:2612.31806v1 Announce Type: new Abstract: Mobile service robots must adapt when physical constraints, navigation conditions, task priorities, and communication needs change during deployment. Ov...
+
+### 36. MXI-RoboICL: Geometry-Aware Embodied In-Context Learning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31854
+- **AI 摘要**: 本文提出了一种新的 embodied in-context learning 框架 MXI-RoboICL，用于从单个视觉演示中学习机器人操作。
+- **原始摘要**: arXiv:2612.31854v1 Announce Type: new Abstract: Learning manipulation from a single visual demonstration requires relating the demonstrated actions to the robot and camera configuration in a new scene...
+
+### 37. I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31969
+- **AI 摘要**: 本文提出了一种Bin Dynamics Model（BDM），用于预测机器人在不同空间创建的扫动动作中的接触动力学。
+- **原始摘要**: arXiv:2612.31969v1 Announce Type: new Abstract: In contact-rich manipulation, forces and torques are the fundamental drivers of contact dynamics, dictating how objects move and react to manipulation....
+
+### 38. Form closure beyond rigid objects
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32067
+- **AI 摘要**: 本文研究了如何将形式闭合的概念应用于非刚性物体，扩展了经典理论。
+- **原始摘要**: arXiv:2612.32067v1 Announce Type: new Abstract: Robotic manipulation in human environments requires interaction with objects whose shape may vary significantly. While classical grasping theory provide...
+
+### 39. DANCER: Learning Agile Visual Flight through Clutter
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32090
+- **AI 摘要**: 文章讨论了DANCER框架，该框架通过多模态上下文估计器和基于平坦度的正则化器来实现基于视觉的四旋翼在复杂环境中的敏捷飞行。
+- **原始摘要**: arXiv:2612.32090v1 Announce Type: new Abstract: Maintaining dynamically feasible high-speed flight with reliable obstacle avoidance remains challenging for vision-based quadrotor navigation under limi...
+
+### 40. Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32128
+- **AI 摘要**: 本文提出了一种名为Ego-LAM的模型，用于将人类视频中的隐式动作与机器人执行的行动词汇进行直接对齐。
+- **原始摘要**: arXiv:2612.32128v1 Announce Type: new Abstract: Vision-language-action (VLA) models are limited by the scarcity of robot action labels, while egocentric human videos offer manipulation experience at a...
+
+### 41. CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32134
+- **AI 摘要**: 本文介绍了一种名为CodeMotion的方法，该方法使用大型语言模型代理代替操作员，以生成人类运动先验为基础的机器人定位操作数据，无需手动计划或示范。
+- **原始摘要**: arXiv:2612.32134v1 Announce Type: new Abstract: Humanoid visuomotor policies still learn each new loco-manipulation task from teleoperated demonstrations. Automatic data generators aim to remove this...
+
+### 42. Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32182
+- **AI 摘要**: 该文章讨论了大型语言模型生成的机器人控制器在更新逆向运动学（IK）求解器时的失败问题，涉及模型生成的程序和IK配置的切换。
+- **原始摘要**: arXiv:2612.32182v1 Announce Type: new Abstract: Updating an inverse kinematics (IK) solver can cause a previously successful robot controller to fail even when its code and motion interface stay fixed...
+
+### 43. Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32213
+- **AI 摘要**: 本文研究了视觉语言行动模型中的推理部分，通过干预七种推理领域来分析哪些部分值得保留，以及保留它们的成本。引入了SparseSpec接口来加速生成过程。
+- **原始摘要**: arXiv:2612.32213v1 Announce Type: new Abstract: Explicit reasoning in vision-language-action models lets us inspect and edit decisions before a robot acts. Which parts of an embodied chain of thought...
+
+### 44. Act by Drawing: Robot Actions as Pixels for World Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32223
+- **AI 摘要**: 该文章讨论了一种新的方法，通过将机器人动作表示为像素来改进世界行动模型，保持了预训练视频生成器的完整性。
+- **原始摘要**: arXiv:2612.32223v1 Announce Type: new Abstract: Existing World Action Models (WAMs) adapt pretrained video generators to robot control by attaching separate action modules or action tokens during embo...
+
+### 45. ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32225
+- **AI 摘要**: 文章提出了一种在机器人模仿学习中，通过调整机器人初始姿态和视觉观测来使输入回归训练分布的方法，以应对新布局下的任务。
+- **原始摘要**: arXiv:2612.32225v1 Announce Type: new Abstract: In robotic manipulation, imitation-learned policies typically perform well in in-distribution (ID) layouts but struggle with out-of-distribution (OOD) o...
+
+### 46. Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32233
+- **AI 摘要**: 该文章讨论了机器人在结构化环境中的抓取和操作，强调了主动学习和预测感知的重要性。
+- **原始摘要**: arXiv:2612.32233v1 Announce Type: new Abstract: Robust robotic grasping and manipulation in unstructured environments require more than passive perception of object geometry. While vision provides glo...
+
+### 47. Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32261
+- **AI 摘要**: 本文提出了一种新的相对PPP方法，用于实时轨迹估计，利用单GNSS接收机的时差载波相位测量。
+- **原始摘要**: arXiv:2612.32261v1 Announce Type: new Abstract: This paper proposes Relative-PPP, a real-time trajectory estimation method using time-differenced carrier phase (TDCP) measurements from a single global...
+
+### 48. MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32280
+- **AI 摘要**: 本文介绍了一种名为MiroHOI的系统，该系统利用立体相机捕捉人类与物体的互动，并将其应用于不同形态的机器人上。
+- **原始摘要**: arXiv:2612.32280v1 Announce Type: new Abstract: Learning from human behavior is a scalable route toward dexterous, general-purpose embodied intelligence. However, turning human demonstrations into cro...
+
+### 49. Tactile World Models for Robotic Grasping and Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32297
+- **AI 摘要**: 文章讨论了触觉世界模型在机器人抓取和操作中的应用，涉及机械可观测性、交互估计、传感器动态和反馈控制。
+- **原始摘要**: arXiv:2612.32297v1 Announce Type: new Abstract: The value of a tactile world model lies in its ability to anticipate the physical consequences of an action while those consequences can still be altere...
+
+### 50. Concurrent Learning for Allocation Map Identification in Geometric Adaptive Control of Multirotors
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32302
+- **AI 摘要**: 本文提出了一种同时学习的几何自适应律，用于未知多旋翼分配地图的识别，同时机器人跟踪期望的SE(3)姿态。
+- **原始摘要**: arXiv:2612.32302v1 Announce Type: new Abstract: We propose an integral concurrent-learning geometric adaptive law that identifies the unknown allocation map of a fully-actuated multirotor on its natur...
+
+### 51. EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32395
+- **AI 摘要**: 本文介绍了一种名为EvoDex的自进化代理框架，用于解决复杂精细操作中的接触动力学和多指协调问题。
+- **原始摘要**: arXiv:2612.32395v1 Announce Type: new Abstract: Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intrica...
+
+### 52. Fast Online Learning for Magnetic Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32465
+- **AI 摘要**: 该文章讨论了一种用于磁控制的在线学习方法，以补偿电磁导航系统中难以建模的影响，如连续机器人和磁场的非线性特性。文章提出了一种网络，用于预测参考轨迹窗口中的力矩，并与预设计的反馈控制器结合使用。文章还描述了如何使用测量的跟踪误差和线性模型来估计跟踪损失的梯度和曲率。
+- **原始摘要**: arXiv:2612.32465v1 Announce Type: new Abstract: Electromagnetic navigation systems provide the actuation bandwidth needed for fast motion, but effects that are difficult to model, such as the elastic...
+
+### 53. Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32543
+- **AI 摘要**: 该文章讨论了如何通过添加接近传感器来增强机器人在复杂环境中的碰撞感知能力，属于具身智能领域。
+- **原始摘要**: arXiv:2612.32543v1 Announce Type: new Abstract: Robots operating in cluttered and constrained environments must avoid collisions with their whole body, not just the gripper. Current learned manipulati...
+
+### 54. Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32650
+- **AI 摘要**: 该文章讨论了机器人在执行任务时，如何根据冻结的视觉语言行动（VLA）策略选择动作以满足延迟的语言指令。文章通过模拟器状态恢复和政策运行来估计完成任务的概率。
+- **原始摘要**: arXiv:2612.32650v1 Announce Type: new Abstract: Lifting a bowl before the operator specifies the destination may clear the path to a cabinet but leave too little time to lower the bowl onto a plate. W...
+
+### 55. A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32655
+- **AI 摘要**: 该文章讨论了一种新的零样本架构A2-VLA，用于解决视觉语言动作政策中的模糊指令问题。
+- **原始摘要**: arXiv:2612.32655v1 Announce Type: new Abstract: Vision-Language-Action (VLA) policies allow for robot manipulation using natural-language instructions and visual observations. However, ambiguous instr...
+
+### 56. IPMAI Cycle Monitor: Interpretable Condition Monitoring for Industrial Robots and Harmonic Drives
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32686
+- **AI 摘要**: 该文章描述了IPMAI项目中开发的一种用于工业机器人和谐波驱动器的循环条件监测系统，使用线性神经单元拟合每个操作循环，并通过主成分分析和学习熵量化新颖性，通过多层感知器分类操作条件。
+- **原始摘要**: arXiv:2612.32686v1 Announce Type: new Abstract: This paper describes one of the cycle-wise condition monitoring system developed within the IPMAI project. A linear neural unit is fitted to each operat...
+
+### 57. Targeted Trajectory Repair for Failure-Aware Demonstration Augmentation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32777
+- **AI 摘要**: 该文章讨论了一种针对机器人演示增强的靶向轨迹修复方法，以利用模拟中的政策失败信息来指导修复生成。
+- **原始摘要**: arXiv:2612.32777v1 Announce Type: new Abstract: Demonstration augmentation supports learning robot manipulation policies from a small set of successful demonstrations. These methods transfer complete...
+
+### 58. A Unified Dissipative Observer Framework for Dynamic State Estimation of Soft Continuum Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32856
+- **AI 摘要**: 该文章讨论了用于软连续体机器人的统一耗散观测框架，用于动态状态估计。文章提出了一种直接从全Cosserat杆动力学中推导出的观测器框架。
+- **原始摘要**: arXiv:2612.32856v1 Announce Type: new Abstract: Soft continuum robots have infinite-dimensional states, but sensing is discrete, heterogeneous, and spatially sparse. Existing dynamic estimators often...
+
+### 59. Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32859
+- **AI 摘要**: 该文章讨论了一种新的政策适应框架DAPR，用于基于参考的全身定位和操作，该框架能够根据物体的物理属性（如密度）进行适应。
+- **原始摘要**: arXiv:2612.32859v1 Announce Type: new Abstract: Whole-body loco-manipulation represents a core capability of embodied agents, particularly for humanoid robots across diverse real-world applications. E...
+
+### 60. InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32891
+- **AI 摘要**: 本文提出了一种名为InfiniRUA的运行时系统，用于解决机器人在不同任务间移动时，新观察和先前指令在其上下文窗口中竞争空间的问题。
+- **原始摘要**: arXiv:2612.32891v1 Announce Type: new Abstract: As a robot-use agent (RUA) moves between tasks, new observations and earlier instructions compete for space in its context window. Waiting for a summary...
+
+### 61. Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32913
+- **AI 摘要**: 研究通过编程瓶状平台进行双臂瓶塞移除，探讨了接触丰富的操作中物理区域覆盖的重要性。
+- **原始摘要**: arXiv:2612.32913v1 Announce Type: new Abstract: Robot learning datasets are often curated for visual and semantic diversity, but contact-rich manipulation can also depend on coverage over physical reg...
+
+### 62. Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32974
+- **AI 摘要**: 本文提出了一种名为Free-RUA的训练自由机器人操作代理，用于基于动作的3D定位。该代理利用冻结的语言视觉模型进行预测，并根据预测结果决定是否检查目标、调整图像点或使用深度信息。Free-RUA在L...
+- **原始摘要**: arXiv:2612.32974v1 Announce Type: new Abstract: Vision-language models (VLMs) excel at 2D visual grounding, yet locating an object in an image does not tell a robot where to position its gripper in 3D...
+
+### 63. Collaborative embodied question answering via scene-graph augmented memory probing
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33028
+- **AI 摘要**: 本文提出了一种新的方法SGAMP，用于解决协作式 embodied question answering 中选择哪些记忆片段进行细化的问题。
+- **原始摘要**: arXiv:2612.33028v1 Announce Type: new Abstract: Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer ac?curacy. Collaborative EQA (CoEQA) is a...
+
+### 64. EndoNav-RSI: Decision-Level Attribution of Autonomy in Self-Improving Robotic Endoscopy
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33033
+- **AI 摘要**: 该文章讨论了在机器人内窥镜中的自主决策归因框架，涉及决策归因Harness (DAH)、物理模拟测试以及实际部署中的决策分析。
+- **原始摘要**: arXiv:2612.33033v1 Announce Type: new Abstract: A robotic endoscope can return control to the operator when learned scores meet the stopping criteria or when a timer expires. Both handovers can earn t...
+
+### 65. CLEAR: Combining Scene Changes and Action Trajectories for Robot Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33052
+- **AI 摘要**: 文章讨论了一种名为CLEAR的方法，该方法结合了场景变化和动作轨迹的表示，以指导机器人的控制。
+- **原始摘要**: arXiv:2612.33052v1 Announce Type: new Abstract: World-action models guide robot control by anticipating how a scene will change. However, similar visual transitions can arise from trajectories with di...
+
+### 66. Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33090
+- **AI 摘要**: 本文介绍了一种名为MindReadAR的AR-HRC系统，通过知识推理来估计机器人的感知和解释限制，并将其转化为AR指导，以增强人类和机器人之间的共享心智模型和隐性沟通。
+- **原始摘要**: arXiv:2612.33090v1 Announce Type: new Abstract: Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations...
+
+### 67. Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33169
+- **AI 摘要**: 该文章讨论了Delta并联机器人在高速拾放操作中的轨迹规划方法，包括梯形法、三次样条和不同阶次的多项式。文章分析了这些方法在实际应用中的性能。
+- **原始摘要**: arXiv:2612.33169v1 Announce Type: new Abstract: This paper explores various trajectory generation techniques for a Delta Parallel Robot, including the Trapezoidal method, Cubic Spline, and polynomials...
+
+### 68. Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33213
+- **AI 摘要**: 该文章讨论了一种全双工人形机器人模型Movens-Live，它能够同时生成语音和肢体动作，以应对人类同时说话和移动时的理解和响应问题。
+- **原始摘要**: arXiv:2612.33213v1 Announce Type: new Abstract: Humanoid robots have shown significant promise for homes and public spaces, where they must keep understanding people while speaking and moving. However...
+
+### 69. Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33252
+- **AI 摘要**: 该文章讨论了如何使用认证的轨迹来识别全尺寸人形机器人的四肢，通过限制参数精度和耦合来优化轨迹。
+- **原始摘要**: arXiv:2612.33252v1 Announce Type: new Abstract: Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration...
+
+### 70. RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33269
+- **AI 摘要**: 该文章讨论了如何让人类机器人在面对威胁时能够快速做出反应，避免碰撞，主要通过引入一种名为RITE的层来实现。
+- **原始摘要**: arXiv:2612.33269v1 Announce Type: new Abstract: Animals can interrupt ongoing activity with an innate protective reflex when danger appears. A humanoid facing an incoming threat must detect it, choose...
+
+### 71. An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33305
+- **AI 摘要**: 本文研究了非参数化回放在少样本机器人操作中的有效性，发现即使是最简单的策略也能产生与目标任务一致的动作序列。
+- **原始摘要**: arXiv:2612.33305v1 Announce Type: new Abstract: Despite recent advances in vision-language-action (VLA) models and world action models (WAMs), generalization to unseen tasks and environments remains c...
+
+### 72. WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33332
+- **AI 摘要**: 本文提出了一种名为WeavePace的框架，用于视觉语言行动模型，以适应模型中的执行时间，避免了现有方法的不足。
+- **原始摘要**: arXiv:2612.33332v1 Announce Type: new Abstract: Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated traj...
+
+### 73. Teleoperate What You See through Everyday Screens for Robot Manipulators
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33465
+- **AI 摘要**: 本文提出了一种利用普通设备（如电脑和智能手机）进行机器人操作的新方法，无需额外的硬件，如领航臂或VR控制器。
+- **原始摘要**: arXiv:2612.33465v1 Announce Type: new Abstract: Human teleoperation is widely used to collect demonstrations for robot learning, but many existing systems rely on specialized input hardware, such as a...
+
+### 74. A Crane-Suspended Endpoint Robot for Stabilized Bimanual Physical Interaction
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33612
+- **AI 摘要**: 本文介绍了一种利用工业起重机、多旋翼稳定模块和仿人上半身的空中操作系统，用于稳定双手物理交互。
+- **原始摘要**: arXiv:2612.33612v1 Announce Type: new Abstract: Industrial cranes provide large workspaces and high load capacity, but they offer limited capability for dexterous endpoint interaction. This paper pres...
+
+### 75. Parallel Disassembly Planning via Lazy Multi-Heuristic Search
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33748
+- **AI 摘要**: 该文章讨论了一种通过分解来高效计算CAD模型中碰撞避免装配序列和运动的方法，属于具身智能领域。
+- **原始摘要**: arXiv:2612.33748v1 Announce Type: new Abstract: Computing collision-free assembly orders and motions from a 3D CAD model is a foundational problem across autonomous robotic assembly, design verificati...
+
+### 76. Beyond Nominal Payload: Flow-Matching based Robotic Trajectory Generation with Payload Conditioning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33783
+- **AI 摘要**: 该文章讨论了如何利用条件流匹配学习动态可行关节空间轨迹的连续传输图，以优化其几何形状，从而在不依赖硬件限制的情况下优化负载条件下的轨迹。
+- **原始摘要**: arXiv:2612.33783v1 Announce Type: new Abstract: The dogma of robotic design and application is to select hardware based on the payload rating. However, nominal payload ratings characterize static actu...
+
+### 77. SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33859
+- **AI 摘要**: 本文介绍了一种轮足式多传感器数据集SmartPNT-WLR，用于评估轮足式机器人的定位框架。
+- **原始摘要**: arXiv:2612.33859v1 Announce Type: new Abstract: Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sens...
+
+### 78. EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33875
+- **AI 摘要**: 本文介绍了一种名为EmbodiMind的框架，用于通过双向自我改进实现物理智能的增强学习。该框架利用视觉-语言模型分析厨房演示，构建了连接决策、物理约束、任务进展和结果的密集信号。
+- **原始摘要**: arXiv:2612.33875v1 Announce Type: new Abstract: Demonstrations in the RoboCasa365 kitchen benchmark show how people perform tasks but often leave the criteria for judging each step implicit. We introd...
+
+### 79. ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33888
+- **AI 摘要**: 该文章讨论了一种用于建筑工地的四足机器人导航系统，通过端到端的强化学习方法来直接将摄像头观察结果映射到导航策略。
+- **原始摘要**: arXiv:2612.33888v1 Announce Type: new Abstract: The construction industry is facing a severe labor shortage, and robotic automation systems are increasingly being deployed to support construction task...
+
+### 80. Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33920
+- **AI 摘要**: 本文提出了一种新的算法Twin-DAgger，旨在结合数字孪生技术和人类纠正数据，以提高机器人操作的泛化能力。
+- **原始摘要**: arXiv:2612.33920v1 Announce Type: new Abstract: Imitation learning enables robots to acquire complex manipulation skills from expert demonstrations, but offline-trained policies struggle to generalize...
+
+### 81. Tell Me What You See: AR-enhanced Quadruped Load-Aware Transportation System
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33957
+- **AI 摘要**: 文章讨论了通过增强现实技术增强的四足机器人负载感知运输系统，该系统使用强化学习训练的导航策略来自主导航具有不同形状和大小的负载。
+- **原始摘要**: arXiv:2612.33957v1 Announce Type: new Abstract: Quadruped robots are promising solutions for payload transportation tasks. However, varying oversized payloads could dynamically change the robot's geom...
+
+### 82. Toward Autonomous Navigation for Agriculture Robots in Orchard Farming
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33983
+- **AI 摘要**: 该文章讨论了用于果园农业机器人自主导航的设计与开发，使用立体摄像头识别作物，并结合RTK-GNSS、视觉里程计和IMU数据进行定位。
+- **原始摘要**: arXiv:2612.33983v1 Announce Type: new Abstract: The agricultural sector is increasingly embracing automation for key operations such as planting, harvesting, and pesticide spraying. However, the effec...
+
+### 83. Autonomous Navigation for Human-Following Robots Based on Optimized Position Tracking
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33989
+- **AI 摘要**: 该文章讨论了基于优化位置跟踪的自主导航框架，以增强移动机器人的灵活性，使其在各种工作空间中调整跟踪位置以适应人类。
+- **原始摘要**: arXiv:2612.33989v1 Announce Type: new Abstract: In the field of human-robot interaction, achieving flexibility in following and companionship with humans in real-world environments presents numerous c...
+
+### 84. Real-time Retargeting based Robust Polynomial Guidance for Chandrayaan-3 Lunar Landing Mission
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34011
+- **AI 摘要**: 该文章讨论了嫦娥五号月球着陆任务中使用的一种基于绝对导航的闭环引导设计，提出了一个在状态和控制约束下具有鲁棒性和燃料效率的分析多项式引导算法。
+- **原始摘要**: arXiv:2612.34011v1 Announce Type: new Abstract: The main objective of the Chandrayaan-3 lunar landing mission was to achieve a safe and soft landing near the lunar south pole. The powered descent traj...
+
+### 85. CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34071
+- **AI 摘要**: 本文介绍了一种名为CoSiT的框架，它通过模拟和现实世界中的交互来帮助机器人学习和执行任务，提高了机器人在现实世界中的表现。
+- **原始摘要**: arXiv:2612.34071v1 Announce Type: new Abstract: Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in whic...
+
+### 86. HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34118
+- **AI 摘要**: 该文章讨论了一种名为HATSUNE的方法，用于视觉语言行动模型的在线适应，该方法利用了行为的短期局部性来提高适应效率。
+- **原始摘要**: arXiv:2612.34118v1 Announce Type: new Abstract: Vision-language-action (VLA) models provide a promising foundation for generalist robotic manipulation, yet their adaptation through online reinforcemen...
+
+### 87. Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34182
+- **AI 摘要**: 该文章讨论了如何通过反事实残差学习(CRL)框架来解决轮式双足机器人因手臂引入的动态耦合问题，文章主题与具身智能相关。
+- **原始摘要**: arXiv:2612.34182v1 Announce Type: new Abstract: Wheeled bipedal robots enable more agile and efficient loco-manipulation than purely legged robots. However, due to their inherently unstable dynamics,...
+
+### 88. Hi-SCoPE: Hierarchical Surgical Action Canonicalization for Policy Learning in the Endoscopic Camera Frame
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34194
+- **AI 摘要**: 本文提出了一种新的方法Hi-SCoPE，用于在内窥镜摄像机帧中进行手术操作的标准化，以解决内窥镜政策训练和部署中的绝对动作表示问题。
+- **原始摘要**: arXiv:2612.34194v1 Announce Type: new Abstract: Endoscope-only policy training and deployment across surgical robot setups require a consistent absolute action representation in the endoscopic camera...
+
+### 89. Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34207
+- **AI 摘要**: 文章讨论了机器人在不同视角下执行任务时的挑战，提出了一种基于不确定性引导的视角搜索（UGVS）方法，以帮助机器人找到一个视角，使得一个固定策略能够较好地处理任务。
+- **原始摘要**: arXiv:2612.34207v1 Announce Type: new Abstract: Given a familiar task in an unfamiliar view, humans typically seek a better viewpoint before acting, moving the head until the scene looks familiar or o...
+
+### 90. PLATO: A Unified World-State Representation for VLA Perception and Prediction
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34276
+- **AI 摘要**: 文章讨论了PLATO模型，这是一种用于视觉语言行动（VLA）感知和预测的统一世界状态表示方法。文章未明确指出其具体类别，但根据内容判断更接近具身智能领域。
+- **原始摘要**: arXiv:2612.34276v1 Announce Type: new Abstract: As in Plato's allegory of the cave, vision-language-action (VLA) models learn from 2D visual projections, while the underlying physical world state rema...
+
+### 91. StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34336
+- **AI 摘要**: 文章讨论了一种新的几何基础的VLA模型StateVLA，该模型能够保持3D状态，解决了现有3DVLA模型在推理过程中几何瓶颈的问题。
+- **原始摘要**: arXiv:2612.34336v1 Announce Type: new Abstract: Recent advances in Vision-Language-Action (VLA) models have enabled robotic agents to integrate multimodal understanding with precise action execution....
+
+### 92. AfterImage: Object-Grounded Attention for Vision-Language-Action Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34384
+- **AI 摘要**: 该文章讨论了视觉语言动作策略中的位置编码问题，并提出了一种名为AfterImage的方法来改进动作查询对视觉信息的检索。
+- **原始摘要**: arXiv:2612.34384v1 Announce Type: new Abstract: Vision-language-action policies rely on positional encoding both to construct visual representations and to retrieve visual evidence for control. We unc...
+
+### 93. CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34405
+- **AI 摘要**: 该文章介绍了一种名为CASTOR的CPU基于的运动规划框架，结合了用于检查碰撞的矢量加速采样全局规划（VAMP）和基于递归规划的加速度约束轨迹优化（TO）。
+- **原始摘要**: arXiv:2612.34405v1 Announce Type: new Abstract: Real-time motion planning for high-degree-of-freedom manipulators in changing environments requires collision avoidance, dynamic feasibility, and comput...
+
+### 94. Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34431
+- **AI 摘要**: 本文介绍了一种名为Unisis的开源平台，用于编码智能代理和机器人研究人员的工作，涵盖了模拟、渲染、场景合成、学习、验证和部署等多个领域。
+- **原始摘要**: arXiv:2612.34431v1 Announce Type: new Abstract: We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, v...
+
+### 95. PianoSpline: Hardware-Grounded Receding-Horizon Spline Optimization for Bimanual Piano Playing with Dexterous Hands
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34442
+- **AI 摘要**: 该文章讨论了一种用于双手钢琴演奏的硬件 grounded 回顾式样条优化算法PianoSpline，用于解决机器人在演奏过程中保持持续音符和相邻音符的问题。
+- **原始摘要**: arXiv:2612.34442v1 Announce Type: new Abstract: In polyphonic piano playing, a robot must often move toward the next chord while holding notes from the previous one. A shift of just a few millimeters...
+
+### 96. SemMimic: Language as the Reference for Humanoid Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34482
+- **AI 摘要**: 该文章讨论了一种使用自然语言作为人类形机器人控制参考的方法，提出了SemMimic策略，直接将语言映射到连续控制代码。
+- **原始摘要**: arXiv:2612.34482v1 Announce Type: new Abstract: Natural language lets people direct a humanoid without having to demonstrate how each movement should be performed. Many systems first generate a refere...
+
+### 97. RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34494
+- **AI 摘要**: 文章讨论了用于复杂环境中的机器人任务序列问题的RTSP-Net模型，该模型使用强化学习来优化任务顺序和目标姿态的配置。
+- **原始摘要**: arXiv:2612.34494v1 Announce Type: new Abstract: The Robotic Task Sequencing Problem (RTSP) for manipulators involves determining the order in which targets are visited and selecting a joint configurat...
+
+### 98. GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34551
+- **AI 摘要**: 本文提出了一种基于信号时序逻辑的灰狼优化器引导的灰狼噪声适应框架GWO-SVPIO，用于四足机器人在不确定地形上的安全步行。
+- **原始摘要**: arXiv:2612.34551v1 Announce Type: new Abstract: Safe quadruped locomotion on uncertain terrain requires online adaptation of stochastic exploration without driving the robot toward unsafe states. We p...
+
+### 99. MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34555
+- **AI 摘要**: 本文提出了一种名为MirrorMan的框架，用于闭环处理从单目视频到实时人形模仿的整个链路，目标是在一个系统级的优化目标下，使机器人执行的动作与真实人类动作保持一致。
+- **原始摘要**: arXiv:2612.34555v1 Announce Type: new Abstract: Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages...
+
+### 100. FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34800
+- **AI 摘要**: 本文提出了一种名为FS-Nav的双系统导航框架，旨在解决大模型驱动的零样本物体导航中的高延迟问题。
+- **原始摘要**: arXiv:2612.34800v1 Announce Type: new Abstract: Zero-Shot Object Navigation (ZSON) requires embodied agents to locate goal objects in unfamiliar environments without task-specific training. Existing L...
+
+### 101. Autonomous Data Gathering with Radio Occupancy Planner
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34802
+- **AI 摘要**: 本文提出了一种名为Radio Occupancy Planner（ROP）的方法，用于解决自主数据收集任务中遇到的复杂无线电和环境条件问题。
+- **原始摘要**: arXiv:2612.34802v1 Announce Type: new Abstract: Autonomous data gathering (ADG) aims to navigate a robot to harvest data from remote sensors. Existing ADG methods fail in handling obstacle-rich enviro...
+
+### 102. LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34811
+- **AI 摘要**: 本文提出了一种名为LiveRUA的框架，用于使机器人使用代理在实时交互中保持响应。
+- **原始摘要**: arXiv:2612.34811v1 Announce Type: new Abstract: Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to dist...
+
+### 103. PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34830
+- **AI 摘要**: 文章讨论了PARIS系统，该系统通过物理代理在循环改进系统中连接了需求教学和无教师部署，用于高精度机器人操作。
+- **原始摘要**: arXiv:2612.34830v1 Announce Type: new Abstract: Pretrained vision-language-action (VLA) policies handle routine manipulation, while precision-critical stages often require corrective experience. We in...
+
+### 104. RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34831
+- **AI 摘要**: 本文提出了一种名为RF-DROPO的方法，用于软机器人控制策略的零样本模拟到现实转移，该方法专门针对部分可观测性下的软机器人领域进行适应性域随机化。
+- **原始摘要**: arXiv:2612.34831v1 Announce Type: new Abstract: Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resili...
+
+### 105. PRIME: Predictive Real-Time Inertial Motion Estimation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34875
+- **AI 摘要**: 本文介绍了一种名为PRIME的单次迭代的密集惯性预测器，它能够预测1秒内的惯性测量单元窗口到后续1秒的线性速度序列。
+- **原始摘要**: arXiv:2612.34875v1 Announce Type: new Abstract: Recent learning-based Inertial Measurement Unit (IMU) estimators reconstruct motion over already-observed intervals, whereas dense forecasting of future...
+
+### 106. Managing Data Consistency and Uncertainty in Knowledge Representations for Robot Household Applications
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34886
+- **AI 摘要**: 该文章讨论了如何在知识表示中管理属性值的一致性和不确定性，特别是对于机器人家庭应用中的不确定性和属性测量问题。
+- **原始摘要**: arXiv:2612.34886v1 Announce Type: new Abstract: Knowledge representations store related properties of represented concepts, such as the mass, volume, and density of objects. A change in one of them im...
+
+### 107. FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34891
+- **AI 摘要**: 本文介绍了一种名为FoCo-WAM的模型，它能够增强大型语言模型（LLM）机器人代理的物理预见能力，使其在执行动作前就能预测接触力的变化，从而在执行动作前识别潜在的失败模式。
+- **原始摘要**: arXiv:2612.34891v1 Announce Type: new Abstract: Fine-grained manipulation is often decided by millimeters, yet robot agents built on large language models (LLMs) plan mainly from images and observe co...
+
+### 108. TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34900
+- **AI 摘要**: 本文介绍了一种名为TerraPlan的框架，用于机器人在不同平台上的地形适应导航。该框架通过学习穿越成本来适应地形，同时保留局部坡度，并在探查不确定地面后重新规划。文章在轮式车辆、四足机器人和全地形履带式机器人上进行了测试。
+- **原始摘要**: arXiv:2612.34900v1 Announce Type: new Abstract: Planners often use LiDAR elevation maps to assess terrain. A shrub can look as tall as a rock, yet pushing through flexible branches may cost less energ...
+
+### 109. ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34907
+- **AI 摘要**: 本文提出了一种新的框架ConfluxNav，通过多教师在线蒸馏技术，将多个专门任务的RL专家统一为一个通用专家，提高了导航任务的成功率。
+- **原始摘要**: arXiv:2612.34907v1 Announce Type: new Abstract: Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However,...
+
+### 110. Magnetization as a control variable: visual feedback manipulation of soft magnetic structures
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34932
+- **AI 摘要**: 文章讨论了利用软磁材料的磁化作为控制变量，结合实时视觉反馈来操纵软磁结构的方法。
+- **原始摘要**: arXiv:2612.34932v1 Announce Type: new Abstract: Magnetic manipulation enables untethered robots for applications such as microfabrication and minimally invasive medicine. Control of such robots has pr...
+
+### 111. Measuring progress in embodied AI for autonomous scientific experimentation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35038
+- **AI 摘要**: 本文介绍了一种物理基础的模拟实验基准LabAtlas，用于评估八种前沿编程代理执行实验的能力，揭示了执行证据之间的差距。
+- **原始摘要**: arXiv:2612.35038v1 Announce Type: new Abstract: Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and...
+
+### 112. Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35051
+- **AI 摘要**: 文章讨论了人类形机器人在建筑工地的应用、操作整合和安全管理，涉及管理维度的识别和施工从业者的态度分析。
+- **原始摘要**: arXiv:2612.35051v1 Announce Type: new Abstract: Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites...
+
+### 113. Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35054
+- **AI 摘要**: 文章讨论了机器人在视觉语言动作政策中的记忆分配问题，提出了闭合环路反向水填充的方法来优化记忆保存。
+- **原始摘要**: arXiv:2612.35054v1 Announce Type: new Abstract: Which details should a robot remember most precisely? Minimizing action error can lead a vision-language-action policy to preserve the wrong information...
+
+### 114. DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35065
+- **AI 摘要**: 本文提出了一种名为DyFlow的模型，用于学习视觉语言动作流政策，该模型能够在单个观察下学习运动表示，解决了现有方法在训练和推理时存在不一致的问题。
+- **原始摘要**: arXiv:2612.35065v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models have recently achieved remarkable success in robotic manipulation. However, most existing methods either ignore expl...
+
+### 115. Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35085
+- **AI 摘要**: 研究发现，机器人在进行决策时，如果选择看向某个目标，可能会误以为这是视觉证据，从而导致在实际部署时出现错误行为。文章讨论了这种现象及其对机器人导航和决策的影响。
+- **原始摘要**: arXiv:2612.35085v1 Announce Type: new Abstract: A robot that chooses where to look can mistake its own prediction for visual evidence. Because the expert's next action guides the training view, a poli...
+
+### 116. A Cross-Embodiment Agent for Humanoid Loco-Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35138
+- **AI 摘要**: 本文研究了一种单个代理如何在模拟的双足 humanoid 和轮式机器人上协调运动和操作。代理在给定的传感器反馈下直接发出指令或编写程序。
+- **原始摘要**: arXiv:2612.35138v1 Announce Type: new Abstract: We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6...
+
+### 117. REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35153
+- **AI 摘要**: 本文提出了一种名为REARVIEW的人形世界动作模型，用于长时序的人形机器人全身体动操作，通过保留关键时刻来减少历史信息的负担。
+- **原始摘要**: arXiv:2612.35153v1 Announce Type: new Abstract: World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent fram...
+
+### 118. DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35193
+- **AI 摘要**: 该文章讨论了一种新的死 reckoning方法DR-JEPA，用于在不可靠的视觉下进行长期操作。文章提出了一种轻量级的JEPA世界模型，用于学习前向和反向动力学，以在共享的潜在空间中进行预测和控制。
+- **原始摘要**: arXiv:2612.35193v1 Announce Type: new Abstract: JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual g...
+
+### 119. HoloAgent-1 Technical Report
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35204
+- **AI 摘要**: 该文章描述了HoloAgent-1技术报告，介绍了一种新的统一机器人使用代理框架，用于导航和操作。文章提到了该框架如何在执行过程中做出决策，包括是否继续执行下一个子任务、恢复失败以及重新规划。
+- **原始摘要**: arXiv:2612.35204v1 Announce Type: new Abstract: HoloAgent-0 demonstrated how large language models can orchestrate expert skills and learned policies for long-horizon robotic tasks. However, the model...
+
+### 120. Keep Moving, Robot
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35234
+- **AI 摘要**: 文章讨论了如何改进视觉语言模型在机器人中的应用，使其能够更流畅地控制机器人动作。
+- **原始摘要**: arXiv:2612.35234v1 Announce Type: new Abstract: Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can d...
+
+### 121. From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35238
+- **AI 摘要**: 本文介绍了一种无需运动捕捉和环路摄像机的机器人守门员系统，该系统能够快速预测球的轨迹，并在跳起后落地时进行动态的全身救球。
+- **原始摘要**: arXiv:2612.35238v1 Announce Type: new Abstract: Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a...
+
+### 122. RoboNemesis: Active Testing of Agentic Robotics
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35259
+- **AI 摘要**: 文章讨论了现有的机器人基准测试存在的问题，并提出了一种新的主动测试系统RoboNemesis来解决这些问题。
+- **原始摘要**: arXiv:2612.35259v1 Announce Type: new Abstract: Robotic benchmarks evaluate policies by their success rate on fixed test instances, yet coding agents writing robot programs are rapidly saturating thes...
+
+### 123. Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35284
+- **AI 摘要**: 该文章讨论了使用单一人类操作示范来训练代理学习操纵技能的方法，涉及机器人操作和学习。
+- **原始摘要**: arXiv:2612.35284v1 Announce Type: new Abstract: Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently ac...
+
+### 124. FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35292
+- **AI 摘要**: FlowCloth通过条件流匹配方法，实现了对折叠布料的实时状态估计，相比基于扩散的方法，其准确度更高且速度快25倍。
+- **原始摘要**: arXiv:2612.35292v1 Announce Type: new Abstract: Closed-loop cloth manipulation needs the full 3D state of the cloth, including its self-occluded layers, from a single depth view at camera rate. Diffus...
+
+### 125. RoboVIF: Do Robots Follow What They Are Shown?
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35352
+- **AI 摘要**: 本文介绍了一种新的机器人视觉指令跟随（RoboVIF）基准测试，用于评估机器人在不同执行环境和视觉指令变化下的行为一致性。
+- **原始摘要**: arXiv:2612.35352v1 Announce Type: new Abstract: A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We f...
+
+### 126. CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35354
+- **AI 摘要**: 本文提出了一种名为CoLM的框架，用于从文本描述和明确的对象级空间约束生成和执行人形机器人的定位操作。
+- **原始摘要**: arXiv:2612.35354v1 Announce Type: new Abstract: Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physical...
+
+### 127. Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35364
+- **AI 摘要**: 该文章讨论了最后一公里配送机器人在不同能力人群中的设计，通过反思性主题分析探讨了无障碍设计原则的应用。
+- **原始摘要**: arXiv:2612.35364v1 Announce Type: new Abstract: Last-mile delivery robots (LMDRs) promise cheap, green, contactless delivery, but they do it on sidewalks: shared pedestrian infrastructure that people...
+
+### 128. Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35371
+- **AI 摘要**: 文章讨论了生成式机器人政策中的兼容源分布的重要性，强调了在逆变性变换流下，政策会继承源的等变误差，无法修正不兼容源的问题。文章还通过唯一相对框架的正则形式来描述所有兼容条件源。
+- **原始摘要**: arXiv:2612.35371v1 Announce Type: new Abstract: Equivariant transport alone does not guarantee an equivariant manipulation policy. A compatible source distribution--one that transforms consistently wi...
+
+### 129. Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35510
+- **AI 摘要**: 该文章讨论了在不确定状态估计和动作结果下的任务和运动规划（TAMP），提出了适应性感知的TAMP来找到在固定感知和修复策略下具有低预期执行成本的可行计划。
+- **原始摘要**: arXiv:2612.35510v1 Announce Type: new Abstract: We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop...
+
+### 130. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35514
+- **AI 摘要**: 该文章讨论了通过自我改进运动合成来学习人类形机器人，文章提出了SIMON系统，它能够编写50Hz的全身运动程序，并通过物理验证器执行。
+- **原始摘要**: arXiv:2612.35514v1 Announce Type: new Abstract: We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning....
+
+### 131. SlotWorld: A Fast Object-Centric World Model for Robot Learning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.32619
+- **AI 摘要**: SlotWorld是一种新的世界模型，它通过使用少量的对象槽来表示每一帧，并与动作条件下的动态学习联合，从而在单帧预测数百步上比现有模型快得多。它在现实中的双臂操作和动态预测上比现有模型更准确，使得强化学习在想象中成为可能。
+- **原始摘要**: arXiv:2612.32619v1 Announce Type: cross Abstract: World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a fro...
+
+### 132. NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.33253
+- **AI 摘要**: 本文介绍了一种名为NoteVLA的模型，该模型能够记录长期任务中的视觉信息，并通过分离不同时间尺度和模态的内存来捕捉非马尔可夫任务中的动态。
+- **原始摘要**: arXiv:2612.33253v1 Announce Type: cross Abstract: Most vision-language-action (VLA) models rely solely on the current observation, failing to capture the non-Markovian nature of long-horizon tasks whe...
+
+### 133. Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34746
+- **AI 摘要**: 本文提出了一种无需配对数据的第三人称模仿方法，通过阶段级世界模型模仿单个演示视频中的任务。
+- **原始摘要**: arXiv:2612.34746v1 Announce Type: cross Abstract: Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect...
+
+### 134. ANCHOR: Adaptive Non-parametric Continual Hyperspherical Open-set Recognition for Home-Robot Object Recognition
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.34851
+- **AI 摘要**: 本文提出了一种新的方法ANCHOR，用于解决连续开放集域适应问题，该方法能够在不更新网络的情况下解决分类和开放集拒绝之间的冲突。
+- **原始摘要**: arXiv:2612.34851v1 Announce Type: cross Abstract: Continual open-set domain adaptation requires a system to adapt across a domain shift, reject unknown objects, and learn new classes without forgettin...
+
+### 135. EgoWhale: High-Throughput Ego2Robot Data Synthesis
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.35170
+- **AI 摘要**: 本文介绍了一种名为EgoWhale的数据处理管道，用于将人类操纵数据转换为机器人数据，以提高训练效果。
+- **原始摘要**: arXiv:2612.35170v1 Announce Type: cross Abstract: Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale. However, the graphical gap...
+
+### 136. Parallel Computing Architectures for Robotic Applications: A Comprehensive Review
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2024年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2407.01011
+- **AI 摘要**: 文章讨论了当代机器人系统复杂性和能力增加背景下，需要高级计算解决方案来处理实时处理、传感器集成、决策和控制算法等任务。文章重点介绍了并行计算的不同设计，如多核CPU、GPU、FPGA和分布式系统，这些设计为机器人系统提供了更高的处理能力和效率。
+- **原始摘要**: arXiv:2407.01011v3 Announce Type: replace Abstract: With the growing complexity and capability of contemporary robotic systems, the necessity of sophisticated computing solutions to efficiently handle...
+
+### 137. Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2510.09497
+- **AI 摘要**: 该文章讨论了通过模仿学习开发一种基于Transformer的软机器人导管导航系统，用于血管内手术中的自主导航。
+- **原始摘要**: arXiv:2510.09497v3 Announce Type: replace Abstract: In endovascular surgery, endovascular interventionists push a thin tube called a catheter, guided by a thin wire to a treatment site inside the pati...
+
+### 138. MatterDoor: Sampling Zero-shot Spatio-semantic Priors using Generative Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2510.11014
+- **AI 摘要**: 本文提出了一种方法，利用预训练的生成模型为自主机器人提供零样本的房间结构先验知识，以支持安全导航和目标导向行动。
+- **原始摘要**: arXiv:2510.11014v3 Announce Type: replace Abstract: Autonomous robots often view rooms only partially, through a doorway, where the walls and scene structure hide the geometry and task-relevant semant...
+
+### 139. Empowering Vision-Language-Action Models to Respond to Visual Evidence
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年01月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2601.16667
+- **AI 摘要**: 本文提出了一种新的基准测试套件，用于评估视觉语言动作模型在面对视觉证据时的完成错误。
+- **原始摘要**: arXiv:2601.16667v4 Announce Type: replace Abstract: Although VLAs have emerged as promising manipulation policies and foundational primitives in agentic systems, they may still act according to presum...
+
+### 140. Sapling-NeRF: Geo-Localised Sapling Reconstruction in Forests for Ecological Monitoring
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2602.22731
+- **AI 摘要**: 本文提出了一种结合NeRF、激光雷达SLAM和GNSS的管道，用于森林中树木幼苗的重复地理定位生态监测。
+- **原始摘要**: arXiv:2602.22731v2 Announce Type: replace Abstract: Saplings are key indicators of forest regeneration and overall forest health. However, their fine-scale architectural traits are difficult to captur...
+
+### 141. Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2605.15949
+- **AI 摘要**: 该文章讨论了低成本机器人手臂的动力学参数识别方法，包括使用条件半正定规划投影和闭环输入误差优化来确定39个参数的开环SYMORO基础模型。文章还包括了正定性审计来验证识别的惯性矩阵。
+- **原始摘要**: arXiv:2605.15949v4 Announce Type: replace Abstract: Dynamic parameter identification of low-cost robot arms is challenging because limited sensing and drivetrain nonidealities can yield models that pr...
+
+### 142. Let the Dynamics Flow: Stable Flow Matching Dynamical Systems
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2606.03834
+- **AI 摘要**: 本文提出了一种新的框架Stable Flow Matching Dynamical Systems (SFMDS)，用于连接高度表达性的生成建模与正式稳定性保证，以确保机器人的安全和泛化行为。
+- **原始摘要**: arXiv:2606.03834v3 Announce Type: replace Abstract: Flow matching has recently emerged as a powerful approach for imitation learning, enabling scalable, expressive, and multimodal motion policies. How...
+
+### 143. MagicSim: A Path to Infinite Data for Embodied AI
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2606.17511
+- **AI 摘要**: 本文介绍了一种名为MagicSim的全栈模拟基础设施，旨在通过高效的自动化数据收集路径为 embodied AI 提供无限的数据。
+- **原始摘要**: arXiv:2606.17511v3 Announce Type: replace Abstract: Collecting high-quality robot demonstrations in the real world is labor-intensive, costly, and difficult to scale. We introduce MagicSim, a full-sta...
+
+### 144. Co-policy: Responsive Human-Robot Co-Creation for Musical Performances
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2606.19914
+- **AI 摘要**: 本文提出了一种名为Co-policy的框架，用于人类与机器人之间的音乐共创，解决了语义音乐理解与实时可执行表演之间的连接问题。
+- **原始摘要**: arXiv:2606.19914v2 Announce Type: replace Abstract: Art has long stood as a pivotal expression of human creativity. Embodied artificial intelligence offers a route for generative models to participate...
+
+### 145. Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2606.31037
+- **AI 摘要**: 本文介绍了一种名为Labimus的仿真平台和基准测试，用于评估人形机器人在化学实验室中的灵巧操作能力，包括精确操作和多步骤执行。
+- **原始摘要**: arXiv:2606.31037v3 Announce Type: replace Abstract: Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laborato...
+
+### 146. GPU-Accelerated Polygonal Signed Distance Functions for Real-Time Collision Avoidance
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2607.04310
+- **AI 摘要**: 本文提出了一种基于GPU的训练自由的多边形符号距离函数（PSDF），用于实时避障，以解决复杂机器人和障碍物几何形状带来的碰撞避免约束评估瓶颈问题。
+- **原始摘要**: arXiv:2607.04310v3 Announce Type: replace Abstract: In optimization-based local planning and control, repeated evaluation of collision-avoidance constraints over a prediction horizon can become a bott...
+
+### 147. EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2608.01221
+- **AI 摘要**: 本文介绍了一种名为EndoWAM的模型，用于解决机器人内窥镜导航中的挑战，该模型引入了未来定位的概念，以预测视频世界模型中的中间去噪特征未来的任务相关目标区域。
+- **原始摘要**: arXiv:2608.01221v3 Announce Type: replace Abstract: Autonomous endoscopic navigation remains challenging due to tissue deformation, transient occlusions, and rapid viewpoint changes. Existing policies...
+
+### 148. AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2608.01603
+- **AI 摘要**: 本文提出了一种动态框架AffordTrajDP，用于解决基于意向指导的模仿学习在执行过程中因对象状态变化导致的视觉感知不一致问题。
+- **原始摘要**: arXiv:2608.01603v3 Announce Type: replace Abstract: Affordance-guided imitation learning supports robotic manipulation by compressing visual perception into task-specific geometric cues, such as seman...
+
+### 149. Latent Action as Intention Enables Efficient Future Imagination for World Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2608.24882
+- **AI 摘要**: 文章介绍了一种名为LAWA的WAM架构，该架构使用紧凑的潜在动作作为未来意图的操作表示，以在测试时间实现高效的未来想象，而无需生成未来观察。
+- **原始摘要**: arXiv:2608.24882v3 Announce Type: replace Abstract: World action models (WAMs) improve robot control by modeling how observations evolve, but generating future observations at test time incurs substan...
+
+### 150. TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2608.25798
+- **AI 摘要**: 本文提出了一种名为TacForcing的方法，用于在执行过程中利用实时触觉反馈生成连续的动作。
+- **原始摘要**: arXiv:2608.25798v3 Announce Type: replace Abstract: Contact-rich manipulation requires adapting to contact states that can evolve substantially within an action horizon. However, chunk-based vision-la...
+
+### 151. HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.02653
+- **AI 摘要**: 文章讨论了一种名为HINT的方法，用于提高机器人操作中的目标选择和任务进展。HINT结合了慢速和快速意图管理，并使用地面意图引导来协调代理和策略。
+- **原始摘要**: arXiv:2609.02653v4 Announce Type: replace Abstract: Combining high-level reasoning with visuomotor policies is promising for long-horizon manipulation. However, language alone may fail to guide target...
+
+### 152. Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.18718
+- **AI 摘要**: 该文章讨论了一种基于视觉语言模型的障碍物推理方法，用于在杂乱环境中抓取目标。
+- **原始摘要**: arXiv:2609.18718v2 Announce Type: replace Abstract: Retrieving a target from clutter requires deciding whether to grasp the target, remove a blocker, or defer. Existing methods typically commit to a s...
+
+### 153. InsertAnything: Generalizable Contact-Rich Precision Insertion from Simulation to Reality
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.24511
+- **AI 摘要**: 该文章讨论了一种在模拟环境中训练的强化学习框架，用于实现机器人在现实世界中的精确插入操作，无需实际演示或微调。
+- **原始摘要**: arXiv:2609.24511v2 Announce Type: replace Abstract: Contact-rich precision insertion is a key manipulation skill in robotic assembly. Tight clearances make insertion sensitive to alignment errors and...
+
+### 154. MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.26520
+- **AI 摘要**: 本文介绍了一种名为MATE的平台，用于收集多智能体人形机器人协作数据，该平台允许远程操作员同时控制多个分布在不同地理位置的人形机器人。
+- **原始摘要**: arXiv:2609.26520v2 Announce Type: replace Abstract: Humanoid robots require diverse embodied experiences to acquire complex loco-manipulation and collaborative skills. However, existing humanoid data...
+
+### 155. Passive Cartesian Stiffness in Cable-Suspended Aerial Manipulation via Movable Compliant Anchors
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2609.40102
+- **AI 摘要**: 该文章讨论了通过可移动的弹性锚点来理解悬挂在任意数量的拉紧、直、不可伸长的电缆上的负载的被动刚度。
+- **原始摘要**: arXiv:2609.40102v2 Announce Type: replace Abstract: Cable-suspended aerial manipulation offers a lightweight architecture for cooperative transportation and physical interaction, yet the passive mecha...
+
+### 156. NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.02339
+- **AI 摘要**: NEEDLE方法通过使用RGB图像、本体感觉和整个演示的结局来识别和创建高维机器人演示中的有用连接，从而改进训练数据。
+- **原始摘要**: arXiv:2610.02339v2 Announce Type: replace Abstract: Robot demonstrations may contain useful behavior even when individual episodes are inefficient or unsuccessful. Trajectory stitching offers a way to...
+
+### 157. OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.10855
+- **AI 摘要**: 本文介绍了一种名为OmniHOI的三阶段管道，用于从单目人体视频生成用于灵巧机器人手的操纵轨迹，无需特定任务训练。
+- **原始摘要**: arXiv:2610.10855v3 Announce Type: replace Abstract: Monocular videos provide abundant demonstrations of dexterous manipulation, yet a robot hand can match the demonstrated finger poses and still fail...
+
+### 158. LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.12368
+- **AI 摘要**: 本文提出了一种名为LiteNWM的导航世界模型，能够在减少轨迹误差和提高速度方面优于现有方法。
+- **原始摘要**: arXiv:2610.12368v3 Announce Type: replace Abstract: Direct visual navigation policies generate trajectories efficiently but do not explicitly evaluate their future consequences. Generative navigation...
+
+### 159. PRISM: Precision Forcing for Generalist Vision-Language-Action Policies
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.14704
+- **AI 摘要**: 本文提出了一种名为PRISM的方法，用于解决预训练的视觉语言模型与动作专家结合时在精细操作任务中的可靠性问题。
+- **原始摘要**: arXiv:2610.14704v2 Announce Type: replace Abstract: Coupling a pretrained vision-language model (VLM) with a diffusion or flow-matching action expert has become the mainstream vision-language-action (...
+
+### 160. MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.18123
+- **AI 摘要**: 本文介绍了一种用于温室番茄病叶精准喷洒的模块化农业机器人MARTS，该机器人结合了视觉语言检测器、RGB-D摄像头和低成本喷洒末端执行器。
+- **原始摘要**: arXiv:2610.18123v2 Announce Type: replace Abstract: Targeted spraying can cut chemical use and operator exposure in greenhouses, yet published systems mostly report how well they detect disease, not h...
+
+### 161. Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2610.37393
+- **AI 摘要**: 该文章讨论了一种新的机器人政策QCP，它能够在执行过程中动态调整执行速度和运动平滑度等质量属性。
+- **原始摘要**: arXiv:2610.37393v2 Announce Type: replace Abstract: Robot policy evaluation often relies on a binary success signal for task completion. In real-world deployment, however, desired execution behaviors...
+
+### 162. ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.08664
+- **AI 摘要**: 本文提出了一种名为ForPC的控制框架，用于精确控制人形机器人推重物车。该框架通过分解为两个强化学习阶段来解决机器人和车之间的耦合动态问题。
+- **原始摘要**: arXiv:2611.08664v2 Announce Type: replace Abstract: Wheeled carts are widely used in factories, warehouses, and similar workplaces, and pushing a cart enables a humanoid robot to transport materials f...
+
+### 163. Kinora: A Versioned Workflow for Text-to-Motion Generation, Robot Retargeting, and Interactive Validation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.11601
+- **AI 摘要**: 文章讨论了Kinora系统，该系统用于版本化的动作生成和验证，涉及文本到运动生成、机器人重定向和交互验证。
+- **原始摘要**: arXiv:2611.11601v2 Announce Type: replace Abstract: Generative human-motion models produce plausible candidate trajectories, yet deploying them into interactive robotics workflows also requires recove...
+
+### 164. Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.13251
+- **AI 摘要**: Curie's Jarvis系统通过读取打印的实验步骤，使用普通工作台和普通容器，利用多视角识别容器标签，实现了自主化学实验。
+- **原始摘要**: arXiv:2611.13251v2 Announce Type: replace Abstract: A person running a bench experiment works from a printed instruction sheet, tells identical containers apart by the labels written on them, and look...
+
+### 165. SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.36798
+- **AI 摘要**: 文章讨论了一种名为SReWAM的记忆框架，用于世界行动模型，该模型在一步内生成动作，解决了迭代动作生成的计算开销问题。
+- **原始摘要**: arXiv:2611.36798v2 Announce Type: replace Abstract: World-action models (WAMs) leverage predictive visual representations for robotic manipulation, yet iterative action generation incurs substantial i...
+
+### 166. STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.39251
+- **AI 摘要**: 文章讨论了一种基于大型语言模型的机器人代理，它通过从实体经验中抽象物理模式来学习多物理世界的复杂任务。
+- **原始摘要**: arXiv:2611.39251v2 Announce Type: replace Abstract: Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data r...
+
+### 167. Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.41679
+- **AI 摘要**: 该文章讨论了如何使VLA政策适应移动物体，特别是在物体移动时，动作片段会因物体速度的不同而变化。文章提出了一种名为Kinematic Residual Adaptation（KRA）的方法，以去除这种依赖性。
+- **原始摘要**: arXiv:2611.41679v2 Announce Type: replace Abstract: Vision-language-action (VLA) policies are developed mostly in quasi-static scenes and degrade sharply once the target object moves. The action chunk...
+
+### 168. CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.01459
+- **AI 摘要**: 本文提出了一种新的策略CoRe，用于视觉操控中的图像重写和相机与规划器的协调。
+- **原始摘要**: arXiv:2612.01459v2 Announce Type: replace Abstract: A robot can overwrite an image before its planner uses it. CoRe models camera and planning calls as a cooperative game and values each image by the...
+
+### 169. Self-Refining Scene Memory toward Open-World Robot Autonomy
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.09451
+- **AI 摘要**: 该文章讨论了一种名为SMART的框架，用于构建、维护和优化开放词汇场景记忆，以支持自主机器人长期自治。
+- **原始摘要**: arXiv:2612.09451v2 Announce Type: replace Abstract: Persistent scene memory that organizes spatial and semantic knowledge is fundamental to long-term robot autonomy. However, existing scene memories l...
+
+### 170. GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.11564
+- **AI 摘要**: GEAR-Nav通过使用无机器人演示的视频数据进行训练，实现视觉语言导航，解决了目标条件导航中数据收集成本高和覆盖范围有限的问题。
+- **原始摘要**: arXiv:2612.11564v2 Announce Type: replace Abstract: Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide li...
+
+### 171. Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.12466
+- **AI 摘要**: 文章讨论了人类在协作对话中如何调整交流节奏以匹配对方，提出了一种适应性对话节奏匹配策略用于LMM驱动的社交机器人。
+- **原始摘要**: arXiv:2612.12466v2 Announce Type: replace Abstract: Conversations are intrinsically dynamic: emotions, topics, task needs, and interpersonal relationships continuously change as an interaction unfolds...
+
+### 172. SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.18505
+- **AI 摘要**: 本文介绍了一种名为SHADOW的控制器，用于训练人形机器人在不平坦地形下的控制策略。该控制器通过一个地形相关的不同步世界模型进行训练，以适应不同地形下的步态调整。
+- **原始摘要**: arXiv:2612.18505v2 Announce Type: replace Abstract: Imitating human motion helps humanoid robots learn diverse whole-body skills. Most reference motions are recorded on flat ground, but uneven terrain...
+
+### 173. Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.19892
+- **AI 摘要**: 文章讨论了一种名为Ego-MINT的方法，用于从人类和机器人演示中学习通用操作策略，解决了因异质性数据导致的轨迹难以转移的问题。
+- **原始摘要**: arXiv:2612.19892v3 Announce Type: replace Abstract: Training a foundational vision-language-action (VLA) policy across robot demonstrations, human demonstrations, and unlabeled egocentric videos faces...
+
+### 174. WindowWorld0: The Interface Between Video Prediction and Robot Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.22650
+- **AI 摘要**: WindowWorld0是一种基于Transformer的机器人基础模型，它通过共享的流时间处理每个摄像机的两个未来视频潜在变量和32步动作块。模型设计围绕三个接口决策进行，包括共享冻结编码器对每个摄像机进行编码，保持状态和动作的高密度，以及使用末端执行器相对于当前法兰的行动进行监督。
+- **原始摘要**: arXiv:2612.22650v2 Announce Type: replace Abstract: WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a...
+
+### 175. Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.22941
+- **AI 摘要**: 该文章讨论了如何通过预训练扩展基础模型在机器人使用中的应用，涉及视觉语言模型直接映射摄像头图像和机器人状态到末端执行器目标的技术。
+- **原始摘要**: arXiv:2612.22941v2 Announce Type: replace Abstract: Frontier models such as GPT-6 Astra have shown that vision-language models (VLMs) can act as native robot-use agents (RUAs), directly mapping camera...
+
+### 176. Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.24820
+- **AI 摘要**: 文章讨论了在机器人使用代理（RUAs）及时干预方面，一种名为ReSET的轻量级因果监控器，用于检测视觉语言行动（VLA）政策中的早期故障。
+- **原始摘要**: arXiv:2612.24820v2 Announce Type: replace Abstract: Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level rob...
+
+### 177. StreamRUA: Full-Duplex Streaming Robot-Use Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.26902
+- **AI 摘要**: 本文提出了一种名为StreamRUA的训练自由的全双工流式运行时，用于标准的机器人控制器，无需特权模拟状态、额外验证器模型或策略重新训练。
+- **原始摘要**: arXiv:2612.26902v2 Announce Type: replace Abstract: Robot-Use Agents (RUAs) allow general-purpose Vision-Language Models (VLMs) to control robots directly, yet existing designs struggle to balance eff...
+
+### 178. The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.30564
+- **AI 摘要**: 文章讨论了一种通过触觉记忆和成功感来保存专家物理技能的方法，该方法用于保持工业社会中熟练工人的技能。
+- **原始摘要**: arXiv:2612.30564v2 Announce Type: replace Abstract: Industrial societies risk losing the physical expertise of their skilled workers as they retire. Robots could keep this expertise alive, but how an...
+
+### 179. Extended Set-based Tasks for Multi-task Execution and Prioritization
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2023年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2310.16189
+- **AI 摘要**: 该文章讨论了冗余机器人系统执行多个任务的能力，并提出了使用控制屏障函数使任务空间渐近稳定或前向不变的扩展集合任务的定义。
+- **原始摘要**: arXiv:2310.16189v4 Announce Type: replace-cross Abstract: The ability of executing multiple tasks simultaneously is an important feature of redundant robotic systems. As a matter of fact, complex beha...
+
+### 180. GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2510.03896
+- **AI 摘要**: 本文提出了一种名为GAE的模型，用于将视觉语言模型生成的高阶意图转换为连续的机器人动作轨迹，以解决现有方法在行动生成方面存在的局限性。
+- **原始摘要**: arXiv:2510.03896v3 Announce Type: replace-cross Abstract: Vision-language models demonstrate strong reasoning and planning abilities, yet grounding these predictions into precise robot actions remains...
+
+### 181. MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2605.26006
+- **AI 摘要**: 本文提出了一种名为MIND的方法，用于通过意图扩散框架实现自然语言控制物理模拟人形机器人的方法，解决了现有方法中的模态差距和语义准确性问题。
+- **原始摘要**: arXiv:2605.26006v3 Announce Type: replace-cross Abstract: Controlling physics-based humanoids from natural language requires reconciling textual semantics with low-level motor actuation. Existing two-...
+
+### 182. TypeGo: An OS Runtime for Embodied Agents
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2607.05482
+- **AI 摘要**: TypeGo是一种异步的操作系统运行时，用于嵌入式代理，它通过将推理从机器人的关键路径中移除来提高反应速度。
+- **原始摘要**: arXiv:2607.05482v2 Announce Type: replace-cross Abstract: Embodied agents plan a robot's behavior by composing its skills in response to user requests and real-world events. However, existing agents m...
+
+### 183. From Routes to Steps: Separating Semantic Progress from Local Execution in Long-Horizon Vision-and-Language Navigation
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年08月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2608.03143
+- **AI 摘要**: 该文章讨论了一种新的方法Route2Step，用于在长距离视觉语言导航任务中分离语义进展和局部执行。
+- **原始摘要**: arXiv:2608.03143v2 Announce Type: replace-cross Abstract: Vision-and-Language Navigation (VLN) still suffers from low success rates on long, complex instructions. Over multi-step routes, detours and d...
+
+### 184. The world model planning accelerator (WMPA): Hardware-algorithm co-design for embedded AI in robotics
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2611.10316
+- **AI 摘要**: 该文章讨论了嵌入式AI从感知到预测的发展，以及如何通过硬件和算法协同设计来优化机器人中的世界模型规划加速器（WMPA）。
+- **原始摘要**: arXiv:2611.10316v2 Announce Type: replace-cross Abstract: Embedded AI is moving from perception to prediction. Robots now use world models$\unicode{x2014}$learned simulators that predict the outcome o...
+
+### 185. Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 具身智能
+- **链接**: https://arxiv.org/abs/2612.31832
+- **AI 摘要**: 文章讨论了通过自主优化LLM推理吞吐量的系统Assay，该系统由代理提出并由代码执行。文章主要关注的是AI模型和具身智能领域。
+- **原始摘要**: arXiv:2612.31832v1 Announce Type: cross Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harn...
+
+### 186. Latest News from AGIBOT
+- **来源**: Agibot (智元机器人) (TIER1)
+- **发布日期**: 2026-12-23
 - **类型**: blog
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/skild-crosses-100m-arr
-- **AI 摘要**: Skild AI 在发布商用部署十个月后，年经常性收入达到1亿美元。
+- **分类**: 具身智能
+- **链接**: https://agibot.com/news
+- **AI 摘要**: 文章摘要内容
 
-### 37. Skild AI Expands Global Footprint To BengaluruSkild AI Team·Feb 19, 2026Skild AI opens its newest office in Bengaluru, India, expanding its global footprint from one Silicon Valley to another…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
+## 🏷️  AI芯片
+
+**27 篇文章**
+
+### 1. Cerebras launches disaggregated inferenceNovember 17, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: ber 17, 2026
 - **类型**: blog
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/bengaluru
-- **AI 摘要**: Skild AI 在印度班加罗尔开设新办公室，扩展其全球业务。
+- **分类**: AI芯片
+- **链接**: https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference
+- **AI 摘要**: Cerebras发布了一种分拆的推理技术，引起了广泛关注。
 
-### 38. Announcing Series CSkild AI Team·Jan 14, 2026Skild AI raises $1.4 billion Series C led by SoftBank, valuing the company at over $14 billion. This investment will…
-- **来源**: Skild AI (TIER1)
-- **发布日期**: Dec 17, 2026
-- **类型**: blog
+### 2. MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.skild.ai/blogs/series-c
-- **AI 摘要**: Skild AI宣布完成14亿美元C轮融资，软银领投。
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.33574
+- **AI 摘要**: 本文介绍了一种名为MxGemmini的开源MX加速器生成器，用于混合精度大语言模型（LLM）推理的硬件软件协同设计。
+- **原始摘要**: arXiv:2612.33574v1 Announce Type: cross Abstract: Microscaling floating-point (MXFP) quantization enables efficient LLM inference, but it remains challenging to (1) support multiple formats efficientl...
 
-### 39. Sudeep Bhoja on 3D-Stacked DRAM and the Raptor Roadmap
+### 3. Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.31869
+- **AI 摘要**: 该文章讨论了银行级内存处理（PIM）在大型语言模型（LLM）推理中的应用，特别是在多头注意力和组查询注意力（GQA）的变化对PIM性能的影响。
+- **原始摘要**: arXiv:2612.31869v1 Announce Type: new Abstract: Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but...
+
+### 4. Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.32117
+- **AI 摘要**: 本文介绍了一种名为Loop.xpu的异构推理运行时，用于在移动SoC上高效运行循环语言模型。
+- **原始摘要**: arXiv:2612.32117v1 Announce Type: new Abstract: Looped language models (LoopLMs) are particularly attractive for memory-constrained smartphones, as they improve reasoning capabilities by increasing co...
+
+### 5. Characterizing the Memory Hierarchy of NVIDIA Ampere RT Cores
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.32527
+- **AI 摘要**: 本文通过微基准测试分析了NVIDIA Ampere RT核心的内存层次结构，揭示了RT单元和L1、L2、DRAM之间的数据流动路径。
+- **原始摘要**: arXiv:2612.32527v1 Announce Type: new Abstract: Modern GPUs trace rays with dedicated ray-tracing (RT) units that traverse a bounding-volume hierarchy through chains of dependent memory reads. Althoug...
+
+### 6. Bit-Level Characterization of Matrix Arithmetic in Google TPUs and AWS Trainium3
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.33741
+- **AI 摘要**: 本文研究了Google TPU系列和AWS Trainium3的内部算术特性，通过数值探针恢复了它们处理单元的微架构，并以比特精确的方式建模了BF16和FP8格式。
+- **原始摘要**: arXiv:2612.33741v1 Announce Type: new Abstract: While a matrix-multiply unit specifies the floating-point formats of its inputs and outputs, its internal arithmetic is typically not disclosed. This ar...
+
+### 7. Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.33878
+- **AI 摘要**: 该文章讨论了在FPGA平台上设计和优化基于LUTRAM的矩阵乘法加速器，使用Vitis HLS进行高阶综合，通过矩阵分割、阵列分区、移位寄存器绑定和转移循环重组等方法提高了性能。
+- **原始摘要**: arXiv:2612.33878v1 Announce Type: new Abstract: Systolic arrays have gained renewed relevance driven by the computational demands of modern deep learning workloads, where matrix operations represent a...
+
+### 8. An Area-Time-Efficient Pipelined Design for Binary Neural Networks
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34059
+- **AI 摘要**: 该文章讨论了二进制神经网络的设计，旨在提高硬件资源利用率和能效，与传统高精度架构相比有显著改进。
+- **原始摘要**: arXiv:2612.34059v1 Announce Type: new Abstract: Binary neural networks offer a lightweight alternative to high-precision architectures by compromising absolute accuracy for significant improvements in...
+
+### 9. INT4 Is All You Need: A Unified Theory of Computing
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34098
+- **AI 摘要**: 文章讨论了INT4作为统一计算理论的4位符号整数原子，适用于大型语言模型的推理、训练和科学计算等场景。
+- **原始摘要**: arXiv:2612.34098v1 Announce Type: new Abstract: Modern computing hardware pays a compounding precision-heterogeneity tax across rigid IEEE-754 floating-point islands (FP64, FP32, TF32, FP16, BF16, FP8...
+
+### 10. A System-Level Typed-Graph Environment for Traceable Cycle-Level Co-Design of Heterogeneous AI Accelerators
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34402
+- **AI 摘要**: 文章讨论了一种新的系统级类型图环境STAGE，用于建模和评估异构AI加速器，其能够验证不兼容连接并在仿真前拒绝它们。
+- **原始摘要**: arXiv:2612.34402v1 Announce Type: new Abstract: System-level accelerator comparisons are difficult to interpret because design knobs that affect execution are strongly correlated. We present the Syste...
+
+### 11. Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34744
+- **AI 摘要**: 文章讨论了在向量处理器上实现近似Top-k选择的方法，以解决AI加速器在处理检索增强生成和长上下文稀疏注意力等工作负载时遇到的瓶颈问题。
+- **原始摘要**: arXiv:2612.34744v1 Announce Type: new Abstract: Top-k selection is a critical bottleneck in workloads such as retrieval-augmented generation and long-context sparse attention, where AI accelerators mu...
+
+### 12. Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34918
+- **AI 摘要**: 该文章讨论了如何通过共享KV缓存和减少DRAM访问来优化边缘GPU上的循环变换器的自推测解码。
+- **原始摘要**: arXiv:2612.34918v1 Announce Type: new Abstract: Single-user large language model (LLM) decoding on edge devices is bottlenecked by small, expensive DRAM, as each token fetches all weights and key-valu...
+
+### 13. CoPaCT: Recursive BVH Prefetching for Hardware Ray Tracing
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34975
+- **AI 摘要**: 本文提出了一种新的硬件预取器CoPaCT，用于硬件光栅化，能够在BVH遍历时递归地探索延迟分支，以减少内存延迟。
+- **原始摘要**: arXiv:2612.34975v1 Announce Type: new Abstract: GPU ray-tracing units can hide memory latency by advancing one ray while another waits for data. With a demand-first stack prefetcher on packed geometry...
+
+### 14. Every Watt Counts: Tracing Power Conversion Efficiency Losses from 'Grid to GPU' Under Fluctuating AI Training/Inference Loads
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.31937
+- **AI 摘要**: 该文章讨论了AI训练和推理负载在数据中心中引起的功率转换效率损失，提出了基于能量的周期平均方法来估计在方波负载下的转换效率。
+- **原始摘要**: arXiv:2612.31937v1 Announce Type: cross Abstract: AI training and inference workloads introduce repetitive load fluctuations, typically swinging from 1 pu to 0.2 pu at approximately 0.1Hz to 3Hz, that...
+
+### 15. PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.32031
+- **AI 摘要**: 本文提出了一种名为PowerRAID的低成本硬件背板，它利用了退役的服务器电源单元，将其重新用于GPU研究工作站的电源供应。
+- **原始摘要**: arXiv:2612.32031v1 Announce Type: cross Abstract: Power supply units (PSUs) for servers are engineered for high efficiency and long service life, but the servers they power are retired long before the...
+
+### 16. Same Answer, Different Path: Tolerance-Free, Single-Device Oracles for Silent Data Corruption on AI Accelerators
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.32694
+- **AI 摘要**: 该文章讨论了如何在AI加速器中检测silent data corruption的方法，提出了一种使用精确变换的方法来筛选这种问题。
+- **原始摘要**: arXiv:2612.32694v1 Announce Type: cross Abstract: A GPU with a defect can return wrong numbers without any error signal, and the stress tests that fleets run before deployment miss most such devices....
+
+### 17. Survey of AI and Security in FPGA-Enabled Systems: Instrument, Hosted Asset, and Guardian
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.32922
+- **AI 摘要**: 该文章讨论了AI在FPGA安全中的作用，包括作为仪器、托管资产和守护者。文章分析了2018-2026年间的研究，提出了关于适应性守护者评估和加固的建议。
+- **原始摘要**: arXiv:2612.32922v1 Announce Type: cross Abstract: AI acts as an instrument, a hosted asset and a guardian in FPGA security. Holding FPGA context fixed while varying AI's relation, this survey examines...
+
+### 18. BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.33582
+- **AI 摘要**: 本文介绍了一种自动化设计和验证方法BRACE，通过蓝红代理集成安全性和性能优化。
+- **原始摘要**: arXiv:2612.33582v1 Announce Type: cross Abstract: Human designers typically optimize a chip for performance first, then add security while limiting the performance impact. We introduce BRACE, which au...
+
+### 19. ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.34404
+- **AI 摘要**: 该文章讨论了在代理式语言模型（LLM）服务中使用压缩和写回策略来优化主机内存使用的方法，涉及机器学习模型、缓存管理和内存优化。
+- **原始摘要**: arXiv:2612.34404v1 Announce Type: cross Abstract: LLMs increasingly work as agents that call the model many times per task, and every call resends a growing history. Serving engines reuse the key-valu...
+
+### 20. MIND: Metric-Conditioned Inverse Design for Sample-Efficient Architecture Design Space Exploration on Unseen Workloads
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2025年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2505.03771
+- **AI 摘要**: 本文提出了一种新的设计方法MIND，用于在未知工作负载下进行高效的架构设计空间探索，该方法通过预测配置从目标性能、功耗和面积（PPA）以及指令跟踪开始，无需重新训练模型。
+- **原始摘要**: arXiv:2505.03771v4 Announce Type: replace Abstract: Growing architectural complexity and workload heterogeneity make CPU design space exploration (DSE) increasingly challenging. Metric predictors redu...
+
+### 21. eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2025年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2509.14388
+- **AI 摘要**: 该文章讨论了eIQ Neutron在集成NPU和编译器创新方面的性能提升，目标是提高边缘AI推理的效率。
+- **原始摘要**: arXiv:2509.14388v3 Announce Type: replace Abstract: Neural Processing Units (NPUs) are key to enabling efficient AI inference in resource-constrained edge environments. While peak tera operations per...
+
+### 22. Opto-Atomic Spatio-Temporal Holographic Correlators for High-Speed 3D CNNs
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2604.24800
+- **AI 摘要**: 文章讨论了使用光原子时空相关器来提高3D CNN在视频识别任务中的性能，该方法结合了原子相干性和传统2D光相关器。
+- **原始摘要**: arXiv:2604.24800v2 Announce Type: replace Abstract: Three-dimensional convolutional neural networks (3D CNNs) have demonstrated remarkable performance in video recognition tasks by processing both spa...
+
+### 23. FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年05月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2605.28208
+- **AI 摘要**: 文章讨论了使用非挥发性铁电场域计算单元（FCDC）进行Transformer解码，FCDC使用铪-锆-氧化物（HZO）膜电容存储模拟权重。文章通过模拟评估了FCDC的性能。
+- **原始摘要**: arXiv:2605.28208v4 Announce Type: replace Abstract: Transformer decoding is increasingly constrained by the key-value (KV) cache it must keep resident and re-read across a long session. We present the...
+
+### 24. Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2612.14543
+- **AI 摘要**: 本文提出了一种名为ASU的存储单元，旨在解决大规模稀疏KV服务中的IOPS不足、尾部延迟高和扩展性不足的问题。
+- **原始摘要**: arXiv:2612.14543v2 Announce Type: replace Abstract: Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduce...
+
+### 25. AWE: Adaptive Weight Encoding for Exact Integer Matrix Products with Fewer GEMMs on FP4 Tensor Cores
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年09月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://arxiv.org/abs/2609.24519
+- **AI 摘要**: 本文提出了一种新的方法AWE，用于减少FP4 Tensor Cores上的矩阵乘法操作数量，同时保持精度。
+- **原始摘要**: arXiv:2609.24519v2 Announce Type: replace-cross Abstract: The Ozaki scheme emulates high-accuracy matrix multiplication, such as FP64, with low-precision matrix units, and its central operation is an...
+
+### 26. Here Come the 3D-Stacked DRAM Accelerators
 - **来源**: D-Matrix (TIER1)
-- **发布日期**: 2026-12-19
+- **发布日期**: 2026-12-23
 - **类型**: blog
 - **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.d-matrix.ai/announcements/sudeep-bhoja-on-3d-stacked-dram-and-the-raptor-roadmap/
-- **AI 摘要**: 文章讨论了3D堆叠DRAM和Raptor路线图，与AI模型、Harness工程、具身智能、AI芯片、编译器、光计算、军事技术、经济和时政等类别无关。
+- **分类**: AI芯片
+- **链接**: https://www.d-matrix.ai/announcements/here-come-the-3d-stacked-dram-accelerators/
+- **AI 摘要**: 文章讨论了3D堆叠DRAM加速器，属于AI芯片类别。
 
-### 40. How we built Intelligent UI in ChatGPTEngineeringDec 18, 2026
-- **来源**: OpenAI News (TIER1)
-- **发布日期**: 2026-12-18T08:00:00Z
+### 27. D-Matrix bets stacked DRAM can solve inference’s memory bandwidth problem
+- **来源**: D-Matrix (TIER1)
+- **发布日期**: 2026-12-23
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI芯片
+- **链接**: https://www.d-matrix.ai/announcements/d-matrix-bets-stacked-dram-can-solve-inferences-memory-bandwidth-problem/
+- **AI 摘要**: 文章讨论了D-Matrix对堆栈式DRAM能够解决推理内存带宽问题的信念。
+
+## 🏷️  编译器
+
+**1 篇文章**
+
+### 1. Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 编译器
+- **链接**: https://arxiv.org/abs/2612.33353
+- **AI 摘要**: 该文章讨论了如何通过LoopLattice技术提高语言模型的生成效率，涉及模型优化和编译器技术。
+- **原始摘要**: arXiv:2612.33353v1 Announce Type: new Abstract: Looped language models apply the same layers repeatedly to each token. Block drafters accelerate generation, but drafting pauses while deeper loops veri...
+
+## 🏷️  光计算
+
+**6 篇文章**
+
+### 1. Nonlinear Dynamics of Silicon Microring Modulators
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2612.31522
+- **AI 摘要**: 文章讨论了硅微环调制器在高密度光互连中的应用及其在共振操作下的动态建模。
+- **原始摘要**: arXiv:2612.31522v1 Announce Type: new Abstract: Silicon microring modulators (MRMs) are key building blocks for high-density optical interconnects thanks to their compact footprint and low power consu...
+
+### 2. Photonic Domain Transformation for Photonic In-Sensor Computing
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2612.33095
+- **AI 摘要**: 文章讨论了光传感器和光处理器在信息编码和处理中的物理域差异，并提出了一种新的概念——光子域变换（PDT），以解决这些差异带来的问题。
+- **原始摘要**: arXiv:2612.33095v1 Announce Type: new Abstract: Light carries information in several physical domains, or degrees of freedom: space, time, wavelength, and polarization. Optical sensors encode a measur...
+
+### 3. A Scalable Optical Computing Architecture for Large Language Model Inference
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2612.33469
+- **AI 摘要**: 该文章讨论了一种用于大型语言模型推理的可扩展光计算架构，利用光的高带宽和并行性来加速计算过程。
+- **原始摘要**: arXiv:2612.33469v1 Announce Type: new Abstract: The high bandwidth and parallelism of light could accelerate large language model inference, provided that optical processors can handle large weight ma...
+
+### 4. Inverse design of optical neural networks with gate-based quantum computers
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2612.31518
+- **AI 摘要**: 该文章介绍了一种使用量子计算机进行逆向设计光学神经网络的方法，通过将光学傅里叶变换和相位调制映射到量子傅里叶变换和可训练的相位门上，实现了对光子集成神经网络的模拟。
+- **原始摘要**: arXiv:2612.31518v1 Announce Type: cross Abstract: Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experim...
+
+### 5. A homodyne detection scheme for all-optical photon-photon scattering experiments using 2D detectors
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2606.07460
+- **AI 摘要**: 本文提出了一种利用二维探测器的平衡相干测量方案，用于抑制光子-光子散射实验中的背景噪声。
+- **原始摘要**: arXiv:2606.07460v2 Announce Type: replace-cross Abstract: Photon-photon scattering experiments are often limited by low signal-to-noise ratios. In optical experiments, the large beam sizes inherent to...
+
+### 6. Exact non-Markovian open-quantum-system description of the Mpemba effect on a driven-dissipative bosonic system
+- **来源**: arXiv physics.optics (光学/光计算) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: 光计算
+- **链接**: https://arxiv.org/abs/2612.20773
+- **AI 摘要**: 文章讨论了Mpemba效应在驱动-耗散玻色子系统中的非马尔可夫描述，涉及量子系统动力学。
+- **原始摘要**: arXiv:2612.20773v2 Announce Type: replace-cross Abstract: The Mpemba effect~(ME), the faster thermalization of a state initially farther from equilibrium, is intrinsically an open-quantum-system probl...
+
+## 🏷️  军事技术
+
+**1 篇文章**
+
+### 1. Ukraine readies defence sector for 2027 export drive
+- **来源**: Army Technology (MILITARY)
+- **发布日期**: 2026-12-23
+- **类型**: news
+- **优先级**: medium
+- **分类**: 军事技术
+- **链接**: https://www.army-technology.com/news/ukraine-readies-defence-sector-for-2027-export-drive/
+- **AI 摘要**: 这篇文章主要讨论了乌克兰国防部门为2027年的出口驱动所做的准备，内容与军事装备和国防技术相关。
+
+## 🏷️  经济
+
+**1 篇文章**
+
+### 1. Anthropic Economic Index data release: December 2026
+- **来源**: Anthropic Research (TIER1)
+- **发布日期**: 2026-12-23
+- **类型**: research
+- **优先级**: high
+- **分类**: 经济
+- **链接**: https://www.anthropic.com/research/economic-index-data-release-december-2026
+- **AI 摘要**: Anthropic发布2026年12月经济指数数据。
+
+## 🏷️  时政
+
+**2 篇文章**
+
+### 1. Ukrainian elite with unlimited Western finances opposes peace — Slovak PM
+- **来源**: TASS Defense (MILITARY)
+- **发布日期**: Wed, 23 Dec 2026 03:00:00 +0300 (今天)
+- **类型**: news
+- **优先级**: medium
+- **分类**: 时政
+- **链接**: https://tass.com/world/2239687
+- **AI 摘要**: 斯洛伐克总理罗伯特·菲乔表示，乌克兰政治精英在西方无限的财政资源支持下，不愿意结束冲突。他指出，乌克兰的这一代人必须决定是否继续遵循德国、法国或其他国家的政治或商业利益。
+- **原始摘要**: According to Robert Fico, Ukraine must be guided by its own interests, while ordinary Ukrainians are seeking peace
+
+### 2. Putin’s envoy lashes out at European officials for undermining continent’s security
+- **来源**: TASS Defense (MILITARY)
+- **发布日期**: Wed, 23 Dec 2026 01:51:00 +0300 (今天)
+- **类型**: news
+- **优先级**: medium
+- **分类**: 时政
+- **链接**: https://tass.com/politics/2239683
+- **AI 摘要**: 俄罗斯经济合作特别代表Kirill Dmitriev批评欧洲官员反对欧洲安全协议，认为这将导致世界大战并危及欧洲人民的安全。
+- **原始摘要**: Of course, Europe will benefit from an agreed security framework to prevent WWIII and secure lasting peace, Kirill Dmitriev noted
+
+## 🏷️  AI应用
+
+**36 篇文章**
+
+### 1. Bitcoin rallies after Anthropic research appears to temper quantum jitters
+- **来源**: CNBC Technology (TIER3)
+- **发布日期**: Tue, 22 Dec 2026 23:20:25 GMT (今天)
 - **类型**: news
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://openai.com/index/how-we-built-intelligent-ui/
-- **AI 摘要**: 文章讨论了如何在ChatGPT工程中构建智能UI，属于AI应用类别。
+- **链接**: https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
+- **AI 摘要**: 比特币价格在Anthropic发布研究后上涨，研究显示量子计算短期内不会对保护比特币网络的加密技术构成威胁。
+- **原始摘要**: Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
+
+### 2. Look Before You Code: Visual Priors for Agentic Image Generation
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32791
+- **AI 摘要**: 该文章讨论了一种名为VisCode的框架，用于结合程序控制与生成视觉丰富性，以解决代码驱动的图像生成中可能出现的问题。
+- **原始摘要**: arXiv:2612.32791v1 Announce Type: new Abstract: Code-driven image generation seeks to combine programmatic control with generative visual richness. However, text-only programs can impose simplistic la...
+
+### 3. Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33823
+- **AI 摘要**: 该文章介绍了一种新的视频生成操作系统Agentic Video OS，其中多模态大型语言模型（MLLM）作为核心和控制器，而视频扩散变换器（DiT）则作为生成投影渲染器。文章提出了一种新的方法，使用连续的多层复合隐藏状态轨迹来生成视频。
+- **原始摘要**: arXiv:2612.33823v1 Announce Type: new Abstract: Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning in...
+
+### 4. Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34491
+- **AI 摘要**: 本文提出了一种统一框架，用于从角膜成像中实现开放词汇物体识别，该框架包括引导光路的提示生成管道、感知降质的反射增强以及开放词汇物体识别。
+- **原始摘要**: arXiv:2612.34491v1 Announce Type: new Abstract: The human cornea naturally reflects the surrounding scene, providing an unobtrusive modality for ambient perception. However, corneal reflections are se...
+
+### 5. GenRA: End-to-end Framework for LLM-Driven Animation of Rigged 3D Models
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.31658
+- **AI 摘要**: 本文介绍了一种名为GenRA的框架，用于生成和编辑用户提供的带有绑定姿态和多视图渲染的骨骼动画。
+- **原始摘要**: arXiv:2612.31658v1 Announce Type: cross Abstract: Animating arbitrary rigged 3D assets remains labor-intensive, while existing generative methods rarely provide asset compatibility, language-based con...
+
+### 6. SkinGPT-X: A Self-Evolving Collaborative Multi-Agent System for Transparent and Trustworthy Dermatological Diagnosis
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年03月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2603.26122
+- **AI 摘要**: 文章讨论了一种名为SkinGPT-X的系统，它是一个集成自我进化皮肤病记忆机制的多模态协作多代理系统，用于皮肤病诊断。该系统旨在解决大型语言模型在皮肤病诊断中的局限性。
+- **原始摘要**: arXiv:2603.26122v2 Announce Type: replace Abstract: While recent advancements in Large Language Models have significantly advanced dermatological diagnosis, monolithic LLMs frequently struggle with fi...
+
+### 7. Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology
+- **来源**: arXiv cs.CV (计算机视觉) (TIER1)
+- **提交时间**: 2026年07月
+- **类型**: arxiv
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2607.04020
+- **AI 摘要**: 该文章讨论了用于多模态计算病理学的子宫全片图像和病理报告配对数据集的引入。
+- **原始摘要**: arXiv:2607.04020v3 Announce Type: replace Abstract: Uterine diseases represent an important category of gynecologic pathology and require accurate histopathological assessment for diagnosis and treatm...
+
+### 8. FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32197
+- **AI 摘要**: 该文章介绍了一种新的开放式的多模态语言模型FRAAC-v2，用于解决基于图标的辅助沟通（AAC）中的开放模型和数据集稀缺问题。
+- **原始摘要**: arXiv:2612.32197v1 Announce Type: new Abstract: Pictogram-based Augmentative and Alternative Communication (AAC) supports people with complex communication needs, yet open models and datasets for Fren...
+
+### 9. MGFake: A Multi-Generator Corpus of AI-Written Fake News Across Multiple Domains
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32198
+- **AI 摘要**: 本文发布了一个多生成器假新闻语料库MGFake，包含来自多个大型语言模型的新闻文章和语义相似的对照文章。
+- **原始摘要**: arXiv:2612.32198v1 Announce Type: new Abstract: Detectors of AI-generated fake news are usually trained on articles from a single language model, which often admit that the story is invented. We relea...
+
+### 10. IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32308
+- **AI 摘要**: 本文介绍了一种名为IndicSwipe-v2的开源手势键盘，支持22种印地语等印度语言的快速输入，实现了低延迟的实时移动设备使用。
+- **原始摘要**: arXiv:2612.32308v1 Announce Type: new Abstract: We present IndicSwipe-v2, an open-source, on-device gesture keyboard for swipe-typing across all 22 scheduled languages of India. Unlike closed-source c...
+
+### 11. CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32664
+- **AI 摘要**: 本文介绍了一种名为CharterQA的聊天机器人，它能够从链接到政府服务记录的文件中回答公民关于政府服务的问题，准确率达到70%，优于其他四种基于检索和聚合（RAG）的方法。
+- **原始摘要**: arXiv:2612.32664v1 Announce Type: new Abstract: Citizens need accurate facts about government services, including fees, required documents and processing times. Governments publish these in citizen ch...
+
+### 12. Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33290
+- **AI 摘要**: 文章讨论了将音频-文本模型与大型语言模型结合用于青少年抑郁症筛查的效果，通过实验提高了筛查精度。
+- **原始摘要**: arXiv:2612.33290v1 Announce Type: new Abstract: Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. In China, school-based studies have...
+
+### 13. How Reliable Are LLMs on Arabic Content? A Survey of Hallucination
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33513
+- **AI 摘要**: 文章讨论了大型语言模型在阿拉伯语内容生成中的误报问题，并对相关研究进行了综述。
+- **原始摘要**: arXiv:2612.33513v1 Announce Type: new Abstract: The emergence of large language models (LLMs) has reshaped the landscape of natural language generation (NLG), extending high-quality text-generation ca...
+
+### 14. PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33629
+- **AI 摘要**: 文章讨论了如何通过PAVER系统提高生物医学审查队列的效率，该系统结合了专家支持和候选实体的元数据来预测语料库兼容性。
+- **原始摘要**: arXiv:2612.33629v1 Announce Type: new Abstract: Multi-LLM extraction often surfaces more biomedical entity candidates than experts can review, making review order consequential. Raw vote counts tie di...
+
+### 15. MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.33962
+- **AI 摘要**: 文章讨论了MedDoX多智能体经验学习框架，用于文档支持的临床推理，该框架将医学文档转化为经验库，以提高大型语言模型在临床推理中的性能。
+- **原始摘要**: arXiv:2612.33962v1 Announce Type: new Abstract: Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating e...
+
+### 16. "Should I Follow My Heart or Focus on My Career?": Identity Disclosure Shapes Sycophancy in LLM Personal Advice
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35209
+- **AI 摘要**: 文章讨论了身份披露如何影响语言模型（LLM）提供的个人建议中的阿谀奉承行为，特别是当披露涉及情感而非职业相关的内容时。
+- **原始摘要**: arXiv:2612.35209v1 Announce Type: new Abstract: LLMs increasingly offer personal advice, yet they tend to excessively favor the user's perspective. Prior work has provided early evidence that demograp...
+
+### 17. Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32050
+- **AI 摘要**: 该文章讨论了视觉语言模型在手术视频分析中的局限性，开发了一个六级手术情境意识评估模型。
+- **原始摘要**: arXiv:2612.32050v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly used to analyze medical images and videos, but clinically grounded evidence about what these systems un...
+
+### 18. Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32104
+- **AI 摘要**: 本文介绍了一种新的多模态放射学数据集ViMed-Rad，该数据集涵盖了X射线、CT、MRI和PET/CT四种影像模态，用于解决医疗报告生成中高质量配对医学图像报告数据的稀缺问题。
+- **原始摘要**: arXiv:2612.32104v1 Announce Type: cross Abstract: Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality pa...
+
+### 19. PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32569
+- **AI 摘要**: 该文章讨论了大型语言模型邮件助手的攻击方法，包括隐藏事实和假的回复，这些攻击不会包含指令。文章提到了一个漏洞，即商业Gmail连接器和开源连接器未能检测到用户看不到的模型文本。
+- **原始摘要**: arXiv:2612.32569v1 Announce Type: cross Abstract: Large language model (LLM) assistants now read the user's Gmail, summarize it and draft replies. Prior work treats the risk as prompt injection, in wh...
+
+### 20. ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.32971
+- **AI 摘要**: 本文介绍了一种名为ViMELD的框架，用于增强越南法律文档检索。该框架包括多视图混合检索器、稳健的点对点XGBoost元学习器和解耦晚期融合策略。
+- **原始摘要**: arXiv:2612.32971v1 Announce Type: cross Abstract: Vietnamese Legal Information Retrieval (LIR) is challenged by the implicit semantics of statutory provisions and the dense, non-linear topology of cro...
+
+### 21. MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34311
+- **AI 摘要**: 该文章讨论了如何通过学习记忆方面的领域适应性用户记忆演化来改进语言模型推荐代理，文章提出了MemVista来自动学习记忆方面，并在多个领域和基础模型上进行了评估。
+- **原始摘要**: arXiv:2612.34311v1 Announce Type: cross Abstract: When a compact user memory discards useful history, improving the downstream recommendation policy cannot directly recover that evidence. We study whe...
+
+### 22. Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34834
+- **AI 摘要**: 该文章讨论了在视频时序定位任务中，不同方法对模型性能的影响，并提出了解决方案。
+- **原始摘要**: arXiv:2612.34834v1 Announce Type: cross Abstract: Post-training methods for video LLMs are judged by their gain over a base model, and careful comparisons run both models under one evaluation protocol...
+
+### 23. $How^{2}$: How to learn from procedural How-to questions
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年10月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2510.11144
+- **AI 摘要**: 文章讨论了如何使用如何做问题的答案来帮助AI代理解决当前和未来的任务，但如何有效地提出和回答这些问题仍然具有挑战性。作者提出了一种名为$How^{2}$的内存代理框架，以支持AI代理在互动环境中进行终身学习。
+- **原始摘要**: arXiv:2510.11144v3 Announce Type: replace-cross Abstract: An agent facing a planning problem can use answers to how-to questions to reduce uncertainty and fill knowledge gaps, helping it solve both cu...
+
+### 24. From Essence to Defense: Adaptive Semantic-aware Watermarking for Embedding-as-a-Service Copyright Protection
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2025年12月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2512.16439
+- **AI 摘要**: 文章讨论了基于语义的水印技术在嵌入式服务版权保护中的应用，提出了一种新的语义驱动水印方法。
+- **原始摘要**: arXiv:2512.16439v2 Announce Type: replace-cross Abstract: Benefiting from the superior capabilities of large language models in natural language understanding and generation, Embeddings-as-a-Service (...
+
+### 25. Directed open-endedness: a framework for inhabitable stories
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.31511
+- **AI 摘要**: 文章讨论了建立一种新的故事叙述方式，称为‘ inhabitable stories’，它结合了叙事意义和参与者的自由。文章提出了一个名为‘ directed open-endedness ’（DOE）的框架来捕捉这种新兴的叙述介质。
+- **原始摘要**: arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on a...
+
+### 26. Ichnia: From General to Medical Deep Research
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.34550
+- **AI 摘要**: 文章讨论了Ichnia研究代理在医学领域的应用，该代理能够评估证据并根据新发现调整科学理解或临床建议。
+- **原始摘要**: arXiv:2612.34550v1 Announce Type: new Abstract: Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents...
+
+### 27. Solar power and neighbours dominate European electricity price variation: an analysis using XAI
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2026年06月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2606.19118
+- **AI 摘要**: 文章讨论了使用XAI方法分析欧洲电力市场的价格变化，重点关注相邻市场的影响。
+- **原始摘要**: arXiv:2606.19118v2 Announce Type: replace Abstract: The European electricity market is a deeply interconnected system made up of 49 bidding zones spanning 36 countries, where each bidding zone settles...
+
+### 28. A Comprehensive Survey on Context-Aware Multi-Agent Systems: Techniques, Applications, Challenges and Future Directions
+- **来源**: arXiv cs.AI (人工智能) (TIER1)
+- **提交时间**: 2024年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2402.01968
+- **AI 摘要**: 本文提出了一种综合的上下文感知多智能体系统框架，将符号、强化学习和基于LLM的方法统一起来，以应对动态不确定性、上下文饱和、语义噪声和缺乏正式协调保证等问题。
+- **原始摘要**: arXiv:2402.01968v3 Announce Type: replace-cross Abstract: Autonomous multi-agent systems operating in open, non-stationary environments must continuously perceive evolving situational cues, adapt inte...
+
+### 29. LLM Agents Can Beat Commercial EDA Tool from Scratch
+- **来源**: arXiv cs.LG (机器学习) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35488
+- **AI 摘要**: 文章讨论了LLM在EDA领域的应用，展示了其在物理设计方面的性能超越了现有的EDA工具。
+- **原始摘要**: arXiv:2612.35488v1 Announce Type: new Abstract: In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches...
+
+### 30. AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35027
+- **AI 摘要**: 本文介绍了一个用于农业机器人的视觉基础模型基准测试套件AgriVFMBench，评估了多种模型在不同场景下的性能。
+- **原始摘要**: arXiv:2612.35027v1 Announce Type: cross Abstract: Agricultural robots need perception that works in the field, runs onboard with limited compute and energy, and learns from few labels. General-purpose...
+
+### 31. Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference
+- **来源**: arXiv cs.RO (机器人) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35034
+- **AI 摘要**: 本文提出了一种新的物理AI模型架构Mixture of Components (MoC)，旨在解决单一通用模型在处理长周期任务时的效率问题。
+- **原始摘要**: arXiv:2612.35034v1 Announce Type: cross Abstract: Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different comput...
+
+### 32. MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?
+- **来源**: arXiv cs.AR (硬件架构) (TIER1)
+- **提交时间**: 2026年12月 (约 8 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.35130
+- **AI 摘要**: MetaEDA-Bench研究评估AI代理在15个开源电路上的设计自动化工具构建能力，涵盖从RTL设计到布局的多个任务。GPT-6.3和DeepSeek-V4.1-Flash-1214分别成功交付了15个和7个电路的布局。
+- **原始摘要**: arXiv:2612.35130v1 Announce Type: cross Abstract: Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circ...
+
+### 33. December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale
+- **来源**: Figure AI (TIER1)
+- **发布日期**: December 22, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale
+- **AI 摘要**: 文章介绍了在大规模车队中的现实世界强化学习系统《环路》
+
+### 34. Will Claude discover dark matter? No, but it can help (a lot)
+- **来源**: Anthropic Research (TIER1)
+- **发布日期**: 2026-12-23
+- **类型**: research
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://www.anthropic.com/research/will-claude-discover-dark-matter
+- **AI 摘要**: 文章讨论了Claude模型的潜力，但并未涉及其在发现暗物质方面的应用。文章主要关注Claude模型在其他领域的帮助。
+
+### 35. ChatGPT for Financial ServicesProductDec 22, 2026
+- **来源**: OpenAI News (TIER1)
+- **发布日期**: 2026-12-22T19:00:00.000Z
+- **类型**: news
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://openai.com/index/chatgpt-financial-services-updates/
+- **AI 摘要**: 文章讨论了ChatGPT在金融服务领域的应用产品。
+
+### 36. Opening an OpenAI Office in CanadaCompanyDec 22, 2026
+- **来源**: OpenAI News (TIER1)
+- **发布日期**: 2026-12-22T00:00
+- **类型**: news
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://openai.com/index/opening-an-openai-office-in-canada/
+- **AI 摘要**: 文章提到在加拿大开设OpenAI办公室，与AI公司相关。
 
 ---
 
