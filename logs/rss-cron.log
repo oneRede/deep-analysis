@@ -87233,3 +87233,300 @@ Call log:
    1. 浏览报告，标记感兴趣的文章
    2. 将候选 URL 喂给 Claude，运行深度分析
    3. 对确认收录的内容使用 /curate-research skill
+🚀 运行 RSS 聚合器...
+
+/Users/rede/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+✅ 已从 /Users/rede/Git/deep_analysis/.env 加载环境变量
+============================================================
+📰 AI技术追踪 - 每日报告
+📅 报告日期: 2026-12-24 (昨天)
+🕐 运行时间: 2026-12-25 07:00:01
+============================================================
+
+🤖 使用本地模型: qwen2.5:3b
+✅ Ollama 连接成功，模型 qwen2.5:3b 可用
+
+🚀 开始抓取 RSS feeds - 2026-12-25 07:00:01
+
+
+============================================================
+🕷️  自定义网页爬取
+============================================================
+
+🕷️  爬取: DeepSeek Blog (https://deepseek.ai/blog)
+✅ DeepSeek Blog: 10 篇文章
+🕷️  爬取: DeepSeek Research (https://www.deepseek.ai/research)
+✅ DeepSeek Research: 10 篇文章
+🕷️  爬取: Qwen Blog (https://qwenlm.github.io/blog/)
+✅ Qwen Blog: 5 篇文章
+🕷️  爬取: Zhipu AI Research (https://www.zhipuai.cn/en/research/)
+✅ Zhipu AI Research: 7 篇文章
+🕷️  爬取: Kimi Blog (https://platform.kimi.ai/blog)
+✅ Kimi Blog: 9 篇文章
+🕷️  爬取: Anthropic Research (https://www.anthropic.com/research)
+✅ Anthropic Research: 19 篇文章
+🕷️  爬取 OpenAI (使用Playwright)
+🕷️  爬取: OpenAI News (https://openai.com/news)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI News: 13 篇文章
+🕷️  爬取: OpenAI Research (https://openai.com/research)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI Research: 0 篇文章
+✅ OpenAI 总计: 13 篇文章
+🕷️  爬取: xAI Blog (https://x.ai/blog)
+❌ 爬取 xAI Blog 失败: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /blog (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1078a61c0>, 'Connection to x.ai timed out. (connect timeout=30)'))
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/blog)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/blog) 失败: 429 Client Error: Too Many Requests for url: https://www.physicalintelligence.company/blog
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/research)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/research) 失败: 429 Client Error: Too Many Requests for url: https://www.physicalintelligence.company/research
+🕷️  爬取: Skild AI (https://www.skild.ai/blogs)
+🕷️  爬取: Figure AI (https://www.figure.ai/news)
+🕷️  爬取: 1X Technologies (https://www.1x.tech/discover)
+🕷️  爬取: UBTECH (优必选) (https://www.ubtrobot.com/en/news-list)
+🕷️  爬取: Unitree (宇树科技) (https://www.unitree.com/)
+🕷️  爬取: Agibot (智元机器人) (https://agibot.com/news)
+✅ Figure AI: 1 篇文章
+✅ 1X Technologies: 11 篇文章
+✅ UBTECH (优必选): 4 篇文章
+✅ Unitree (宇树科技): 5 篇文章
+✅ Agibot (智元机器人): 8 篇文章
+🕷️  爬取: Agibot Research (https://agibot.com/research/)
+❌ 爬取 Agibot Research 失败: 404 Client Error: Not Found for url: https://agibot.com/research/content/featured.js
+🕷️  爬取: Cerebras (https://www.cerebras.ai/blog)
+✅ Cerebras: 42 篇文章
+🕷️  爬取: Cerebras (https://www.cerebras.ai/publications)
+✅ Cerebras: 42 篇文章
+🕷️  爬取: SambaNova (https://sambanova.ai/blog)
+✅ SambaNova: 2 篇文章
+🕷️  爬取: Tenstorrent (https://tenstorrent.com/newsroom)
+❌ 爬取 Tenstorrent 失败: HTTPSConnectionPool(host='tenstorrent.com', port=443): Max retries exceeded with url: /newsroom (Caused by ConnectTimeoutError(<HTTPSConnection(host='tenstorrent.com', port=443) at 0x107e2ca30>, 'Connection to tenstorrent.com timed out. (connect timeout=30)'))
+🕷️  爬取: D-Matrix (https://www.d-matrix.ai/blog/)
+  📡 尝试curl方式...
+  ✅ curl成功访问
+✅ D-Matrix: 6 篇文章
+🕷️  爬取: Etched (https://etched.com/progress)
+✅ Etched: 3 篇文章
+🕷️  爬取: Etched (https://etched.com/research)
+✅ Etched: 3 篇文章
+🕷️  爬取: Cambricon (寒武纪) (https://www.cambricon.com/)
+✅ Cambricon (寒武纪): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/news)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/en/research)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Enflame (燧原科技) (https://www.enflame-tech.com/news)
+✅ Enflame (燧原科技): 8 篇文章
+🕷️  爬取: MetaX (沐曦) (https://www.metax-tech.com/news.html)
+✅ MetaX (沐曦): 0 篇文章
+🕷️  爬取: Biren (壁仞科技) (https://www.birentech.com/news/)
+✅ Biren (壁仞科技): 8 篇文章
+  🤖 批量分析 22 篇文章...
+     批次 1/5: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: DeepSeek Web Search API, OCR and Speech: Everythin...
+       处理 2/5: DeepSeek V4.1-Flash-1017: Eight Creator Tests and ...
+       处理 3/5: DeepSeek-V4.1-Flash Is Generally Available: 552B M...
+       处理 4/5: DeepSeek V4.1 Flash vs GPT-6 Astra: Four Real Buil...
+       处理 5/5: DeepSeek V4.1 Flash Enters a Two-Day API Beta: Nat...
+     批次 2/5: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: DeepSeek's Reported 160,000-Chip Huawei Cluster in...
+       处理 2/5: DeepSeek Opens ~150 Engineering Roles — and Not On...
+       处理 3/5: DeepSeek Vision API: Sending Images to deepseek-v4...
+       处理 4/5: DeepSeek V5: Release Date Rumors vs. Confirmed Fac...
+       处理 5/5: DeepSeek Harness Explained: The Open-Source, Plugi...
+     批次 3/5: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: DeepSeek Web Search API, OCR and Speech: Everythin...
+       处理 2/5: DeepSeek V4.1-Flash-1017: Eight Creator Tests and ...
+       处理 3/5: DeepSeek-V4.1-Flash Is Generally Available: 552B M...
+       处理 4/5: DeepSeek V4.1 Flash vs GPT-6 Astra: Four Real Buil...
+       处理 5/5: DeepSeek V4.1 Flash Enters a Two-Day API Beta: Nat...
+     批次 4/5: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: DeepSeek's Reported 160,000-Chip Huawei Cluster in...
+       处理 2/5: DeepSeek Opens ~150 Engineering Roles — and Not On...
+       处理 3/5: DeepSeek Vision API: Sending Images to deepseek-v4...
+       处理 4/5: DeepSeek V5: Release Date Rumors vs. Confirmed Fac...
+       处理 5/5: DeepSeek Harness Explained: The Open-Source, Plugi...
+     批次 5/5: 2 篇
+     处理 tier1 文章: 2 篇（基于摘要）
+       处理 1/2: A Sonnet for Another MachineSafety and AlignmentDe...
+       处理 2/2: 2026-10-22Day0适配 | 壁仞科技率先支持阶跃星辰Step 5 Preview大模型，快...
+✅ 自定义网页爬取: 22 篇文章
+
+============================================================
+🕷️  军事新闻网站爬取
+============================================================
+
+📡 爬取: Jane's Defence
+  找到 0 个文章链接，开始获取详细内容...
+✅ Jane's Defence: 0 篇文章
+📡 爬取: Army Technology
+  ⚠️  cloudscraper失败: 403 Client Error: Forbidden for url: https://www.army-technology.com/
+✅ Army Technology: 4 篇文章
+📡 爬取: 环球网军事
+✅ 环球网军事: 0 篇文章
+
+✅ 军事新闻爬取总计: 4 篇文章
+
+
+============================================================
+📂 TIER1 (13 个信源)
+============================================================
+
+📡 抓取: arXiv cs.CL (计算与语言) (https://export.arxiv.org/rss/cs.CL)
+✅ arXiv cs.CL (计算与语言): 0 篇新文章
+📡 抓取: arXiv cs.AI (人工智能) (https://export.arxiv.org/rss/cs.AI)
+✅ arXiv cs.AI (人工智能): 0 篇新文章
+📡 抓取: arXiv cs.LG (机器学习) (https://export.arxiv.org/rss/cs.LG)
+✅ arXiv cs.LG (机器学习): 0 篇新文章
+📡 抓取: arXiv cs.RO (机器人) (https://export.arxiv.org/rss/cs.RO)
+✅ arXiv cs.RO (机器人): 0 篇新文章
+📡 抓取: arXiv cs.CV (计算机视觉) (https://export.arxiv.org/rss/cs.CV)
+✅ arXiv cs.CV (计算机视觉): 0 篇新文章
+📡 抓取: arXiv cs.AR (硬件架构) (https://export.arxiv.org/rss/cs.AR)
+✅ arXiv cs.AR (硬件架构): 0 篇新文章
+📡 抓取: arXiv physics.optics (光学/光计算) (https://export.arxiv.org/rss/physics.optics)
+✅ arXiv physics.optics (光学/光计算): 0 篇新文章
+📡 抓取: arXiv cs.ET (新兴技术) (https://export.arxiv.org/rss/cs.ET)
+✅ arXiv cs.ET (新兴技术): 0 篇新文章
+📡 抓取: arXiv cs.PL (编程语言) (https://export.arxiv.org/rss/cs.PL)
+✅ arXiv cs.PL (编程语言): 0 篇新文章
+📡 抓取: NVIDIA Technical Blog (https://developer.nvidia.com/blog/feed/)
+✅ NVIDIA Technical Blog: 0 篇新文章
+📡 抓取: NVIDIA AI Blog (https://blogs.nvidia.com/blog/category/deep-learning/feed/)
+✅ NVIDIA AI Blog: 0 篇新文章
+📡 抓取: Google DeepMind Blog (https://deepmind.google/blog/rss.xml)
+⚠️  警告: Google DeepMind Blog - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: SK hynix Newsroom (https://news.skhynix.com/en/feed/)
+✅ SK hynix Newsroom: 0 篇新文章
+
+============================================================
+📂 TIER2 (22 个信源)
+============================================================
+
+📡 抓取: CMU Machine Learning Blog (https://blog.ml.cmu.edu/feed/)
+✅ CMU Machine Learning Blog: 0 篇新文章
+📡 抓取: Hugging Face Blog (https://huggingface.co/blog/feed.xml)
+⚠️  警告: Hugging Face Blog - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Gradient (https://thegradient.pub/rss/)
+✅ The Gradient: 0 篇新文章
+📡 抓取: Together AI Blog (https://www.together.ai/blog/rss.xml)
+✅ Together AI Blog: 0 篇新文章
+📡 抓取: LLVM Blog (https://blog.llvm.org/index.xml)
+✅ LLVM Blog: 0 篇新文章
+📡 抓取: Rust Blog (https://blog.rust-lang.org/feed.xml)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Announcing Rust 1.101.0...
+✅ Rust Blog: 1 篇新文章
+📡 抓取: V8 Blog (https://v8.dev/blog.atom)
+✅ V8 Blog: 0 篇新文章
+📡 抓取: WebKit Blog (https://webkit.org/feed/)
+✅ WebKit Blog: 0 篇新文章
+📡 抓取: Mozilla Hacks (https://hacks.mozilla.org/feed/)
+✅ Mozilla Hacks: 0 篇新文章
+📡 抓取: MaskRay (Fangrui Song) (https://maskray.me/blog/atom.xml)
+⚠️  警告: MaskRay (Fangrui Song) - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Embedded in Academia (John Regehr) (https://blog.regehr.org/feed)
+✅ Embedded in Academia (John Regehr): 0 篇新文章
+📡 抓取: Eli Bendersky's website (https://eli.thegreenplace.net/feeds/all.atom.xml)
+✅ Eli Bendersky's website: 0 篇新文章
+📡 抓取: Adrian Sampson's blog (https://www.cs.cornell.edu/~asampson/blog.xml)
+✅ Adrian Sampson's blog: 0 篇新文章
+📡 抓取: Daniel Lemire's blog (https://lemire.me/blog/feed/)
+✅ Daniel Lemire's blog: 0 篇新文章
+📡 抓取: Meta LLaMA Releases (https://github.com/meta-llama/llama-models/releases.atom)
+✅ Meta LLaMA Releases: 0 篇新文章
+📡 抓取: Mistral AI Releases (https://github.com/mistralai/mistral-inference/releases.atom)
+✅ Mistral AI Releases: 0 篇新文章
+📡 抓取: OpenAI GPT Releases (https://github.com/openai/openai-python/releases.atom)
+✅ OpenAI GPT Releases: 0 篇新文章
+📡 抓取: Anthropic Claude Releases (https://github.com/anthropics/anthropic-sdk-python/releases.atom)
+✅ Anthropic Claude Releases: 0 篇新文章
+📡 抓取: SambaNova Blog (https://sambanova.ai/blog/rss.xml)
+✅ SambaNova Blog: 0 篇新文章
+📡 抓取: TrendForce Insights (https://insights.trendforce.com/feed)
+✅ TrendForce Insights: 0 篇新文章
+📡 抓取: SemiEngineering (https://semiengineering.com/feed/)
+✅ SemiEngineering: 0 篇新文章
+📡 抓取: Nature Photonics (https://www.nature.com/nphoton.rss)
+⚠️  警告: Nature Photonics - <unknown>:2:0: syntax error
+
+============================================================
+📂 TIER3 (30 个信源)
+============================================================
+
+📡 抓取: 量子位 (https://www.qbitai.com/feed)
+  🤖 批量分析 2 篇文章...
+     批次 1/1: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到...
+       处理 2/2: OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化...
+✅ 量子位: 2 篇新文章
+📡 抓取: r/MachineLearning (https://www.reddit.com/r/MachineLearning/.rss)
+⚠️  警告: r/MachineLearning - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/LocalLLaMA (https://www.reddit.com/r/LocalLLaMA/.rss)
+⚠️  警告: r/LocalLLaMA - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/Compilers (https://www.reddit.com/r/Compilers/.rss)
+⚠️  警告: r/Compilers - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/ProgrammingLanguages (https://www.reddit.com/r/ProgrammingLanguages/.rss)
+⚠️  警告: r/ProgrammingLanguages - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: Tom's Hardware (https://www.tomshardware.com/feeds/all)
+  🤖 批量分析 16 篇文章...
+     批次 1/4: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Nvidia AI chips hit glut in the wake of fresh US g...
+       处理 2/5: AI tech companies now seek up to 7-year long-term ...
+       处理 3/5: Buyer opens used MSI GTX 1650 to find double-sided...
+       处理 4/5: Brand-new Android handhelds ship with up to 60% st...
+       处理 5/5: 120-year-old Xerox's shares rocket 110% as printed...
+     批次 2/4: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Pentagon bans US military from buying Bambu Lab, C...
+       处理 2/5: Grab Apple's MacBook Air with M5 at $300 off...
+       处理 3/5: China's chipmaking equipment imports hit a record ...
+       处理 4/5: Annoyed by Gigabyte's automatic OLED monitor dimmi...
+       处理 5/5: AMD’s decade+ old Piledriver and Excavator CPUs ge...
+     批次 3/4: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Tiny 'tsundere' AI chatbot runs natively on Casio ...
+       处理 2/5: Frontier AI capabilities reach 48GB laptops in 11....
+       处理 3/5: Export control loophole lets Chinese firms rent AI...
+       处理 4/5: Utility sues 14 landowners to force high-voltage p...
+       处理 5/5: Working Nvidia AI servers declared 'destroyed in a...
+     批次 4/4: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: 'Twas The Night Before Tom's Christmas 2026...
+✅ Tom's Hardware: 16 篇新文章
+📡 抓取: TechCrunch (https://techcrunch.com/feed/)
+  🤖 批量分析 5 篇文章...
+     批次 1/1: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: In defense of OpenAI’s anti-capitalist poet AI age...
+       处理 2/5: Maven Pet tracks your dog’s vitals so you can chew...
+       处理 3/5: Why tech made us feel insane this year...
+       处理 4/5: Popular to-do app Things now works with ChatGPT an...
+       处理 5/5: Dutch court bans sale of Meta ‘pervert glasses,’ c...
+✅ TechCrunch: 5 篇新文章
+📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+✅ TechCrunch AI: 0 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+  🤖 批量分析 6 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Pentagon Says It Will Hire Companies to Hack Forei...
+       处理 2/5: Of Agents, Thefts and Weddings...
+       处理 3/5: OpenAI Proposes AI Federal Agency; Anthropic’s Pla...
+       处理 4/5: How Anthropic and Rivals Are Building a Quasi Safe...
+       处理 5/5: ByteDance’s Former AI Head to Leave Company...
+     批次 2/2: 1 篇
