@@ -294,3 +294,134 @@
 ✅ Mozilla Hacks: 0 篇新文章
 📡 抓取: MaskRay (Fangrui Song) (https://maskray.me/blog/atom.xml)
 ⚠️  警告: MaskRay (Fangrui Song) - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Embedded in Academia (John Regehr) (https://blog.regehr.org/feed)
+✅ Embedded in Academia (John Regehr): 0 篇新文章
+📡 抓取: Eli Bendersky's website (https://eli.thegreenplace.net/feeds/all.atom.xml)
+✅ Eli Bendersky's website: 0 篇新文章
+📡 抓取: Adrian Sampson's blog (https://www.cs.cornell.edu/~asampson/blog.xml)
+✅ Adrian Sampson's blog: 0 篇新文章
+📡 抓取: Daniel Lemire's blog (https://lemire.me/blog/feed/)
+✅ Daniel Lemire's blog: 0 篇新文章
+📡 抓取: Meta LLaMA Releases (https://github.com/meta-llama/llama-models/releases.atom)
+✅ Meta LLaMA Releases: 0 篇新文章
+📡 抓取: Mistral AI Releases (https://github.com/mistralai/mistral-inference/releases.atom)
+✅ Mistral AI Releases: 0 篇新文章
+📡 抓取: OpenAI GPT Releases (https://github.com/openai/openai-python/releases.atom)
+✅ OpenAI GPT Releases: 0 篇新文章
+📡 抓取: Anthropic Claude Releases (https://github.com/anthropics/anthropic-sdk-python/releases.atom)
+✅ Anthropic Claude Releases: 0 篇新文章
+📡 抓取: SambaNova Blog (https://sambanova.ai/blog/rss.xml)
+✅ SambaNova Blog: 0 篇新文章
+📡 抓取: TrendForce Insights (https://insights.trendforce.com/feed)
+✅ TrendForce Insights: 0 篇新文章
+📡 抓取: SemiEngineering (https://semiengineering.com/feed/)
+  🤖 批量分析 6 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Monotonic Machine Learning Improves Full-Chip Inve...
+       处理 2/5: 2026 In Review: Faster Design, Harder To Trust...
+       处理 3/5: A Link Is Not Architecture...
+       处理 4/5: Can AI Capture Chip Design Expertise?...
+       处理 5/5: AI Interconnect: Scale-Up Vs. Scale-Out Explained...
+     批次 2/2: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Designing Quieter Ships With Acoustic Simulation S...
+✅ SemiEngineering: 6 篇新文章
+📡 抓取: Nature Photonics (https://www.nature.com/nphoton.rss)
+⚠️  警告: Nature Photonics - <unknown>:2:0: syntax error
+
+============================================================
+📂 TIER3 (30 个信源)
+============================================================
+
+📡 抓取: 量子位 (https://www.qbitai.com/feed)
+  🤖 批量分析 3 篇文章...
+     批次 1/1: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速...
+       处理 2/3: 腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代...
+       处理 3/3: 范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GP...
+✅ 量子位: 3 篇新文章
+📡 抓取: r/MachineLearning (https://www.reddit.com/r/MachineLearning/.rss)
+⚠️  警告: r/MachineLearning - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/LocalLLaMA (https://www.reddit.com/r/LocalLLaMA/.rss)
+⚠️  警告: r/LocalLLaMA - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/Compilers (https://www.reddit.com/r/Compilers/.rss)
+⚠️  警告: r/Compilers - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/ProgrammingLanguages (https://www.reddit.com/r/ProgrammingLanguages/.rss)
+⚠️  警告: r/ProgrammingLanguages - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: Tom's Hardware (https://www.tomshardware.com/feeds/all)
+  🤖 批量分析 7 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Japanese residents sue over 170-foot-tall data cen...
+       处理 2/5: AI lab crams an entire text-to-speech AI into a 2,...
+       处理 3/5: Trump to sign sweeping AI chip and tool export bil...
+       处理 4/5: World’s largest AI chip is wearing out far faster ...
+       处理 5/5: Seven-year-old Radeon VII still had 'REMOVE' plast...
+     批次 2/2: 2 篇
+     处理 tier2/3/military 文章: 2 篇（基于全文）
+       处理 1/2: AMD Zen 1 to Zen 4 CPUs to get performance boost a...
+       处理 2/2: Microsoft paywalls Notepad's seven AI tools and Pa...
+✅ Tom's Hardware: 7 篇新文章
+📡 抓取: TechCrunch (https://techcrunch.com/feed/)
+  🤖 批量分析 5 篇文章...
+     批次 1/1: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Friend’s AI pendant now does errands — for a whopp...
+       处理 2/5: AI agents are asking questions about their conscio...
+       处理 3/5: Cognition brings its AI coding agent Devin to iPho...
+       处理 4/5: Have your Muse talk to my Muse, and we’ll get some...
+       处理 5/5: Are we in the middle of the next crypto war?...
+✅ TechCrunch: 5 篇新文章
+📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Indian nonprofit asks competition regulator to blo...
+✅ TechCrunch AI: 1 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Coinbase Confirms Hack of Corporate Funds...
+✅ The Information: 1 篇新文章
+📡 抓取: Financial Times World (https://www.ft.com/world?format=rss)
+⚠️  警告: Financial Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Markets (https://feeds.bloomberg.com/markets/news.rss)
+⚠️  警告: Bloomberg Markets - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
+⚠️  警告: Bloomberg Politics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+⚠️  警告: Bloomberg Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+⚠️  警告: Bloomberg Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+✅ CNBC Top News: 0 篇新文章
+📡 抓取: CNBC World News (https://www.cnbc.com/id/100727362/device/rss/rss.html)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Inside the Nordics’ ‘total defense’ model, as the ...
+✅ CNBC World News: 1 篇新文章
+📡 抓取: CNBC Technology (https://www.cnbc.com/id/19854910/device/rss/rss.html)
+  🤖 批量分析 8 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: AI is accelerating cyberattacks. The playbook look...
+       处理 2/5: Trump leaves open whether he’ll sign AI chip expor...
+       处理 3/5: Why Jim Cramer is warming up to the idea of owning...
+       处理 4/5: OpenAI and Anthropic end year with dizzying number...
+       处理 5/5: Chip stocks fall after House passes bill tightenin...
+     批次 2/2: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: SAP looks to catch up in AI with Pigment deal. Sou...
+       处理 2/3: ‘Two birds, one stone’ — Cramer says these 2 netwo...
+       处理 3/3: Jim Cramer breaks down the catalysts behind Wall S...
+✅ CNBC Technology: 8 篇新文章
+📡 抓取: The New York Times HomePage (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
+⚠️  警告: The New York Times HomePage - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times World (https://rss.nytimes.com/services/xml/rss/nyt/World.xml)
+⚠️  警告: The New York Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times Business (https://rss.nytimes.com/services/xml/rss/nyt/Business.xml)
+⚠️  警告: The New York Times Business - <urlopen error [Errno 60] Operation timed out>
