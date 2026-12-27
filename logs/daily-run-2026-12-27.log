@@ -553,3 +553,124 @@
 ============================================================
 
 📡 抓取: 量子位 (https://www.qbitai.com/feed)
+✅ 量子位: 0 篇新文章
+📡 抓取: r/MachineLearning (https://www.reddit.com/r/MachineLearning/.rss)
+⚠️  警告: r/MachineLearning - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/LocalLLaMA (https://www.reddit.com/r/LocalLLaMA/.rss)
+⚠️  警告: r/LocalLLaMA - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/Compilers (https://www.reddit.com/r/Compilers/.rss)
+⚠️  警告: r/Compilers - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/ProgrammingLanguages (https://www.reddit.com/r/ProgrammingLanguages/.rss)
+⚠️  警告: r/ProgrammingLanguages - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: Tom's Hardware (https://www.tomshardware.com/feeds/all)
+  🤖 批量分析 8 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Save $400 on an RTX 5060 Ti 16GB prebuilt gaming P...
+       处理 2/5: Thermalright’s new GPU support bracket packs a 4.5...
+       处理 3/5: Logitech G Pro X2 Rapid review: Surprisingly refin...
+       处理 4/5: Start your AMD gaming build off right by saving $1...
+       处理 5/5: AI startup crams 26.4B reasoning model into 4.8GB ...
+     批次 2/2: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: China threatens shutdowns and 10x fines for rare e...
+       处理 2/3: Nvidia engineer rejects free GeForce GPU-sharing d...
+       处理 3/3: Windows 11 gets Linux-inspired verbose boot and sh...
+✅ Tom's Hardware: 8 篇新文章
+📡 抓取: TechCrunch (https://techcrunch.com/feed/)
+  🤖 批量分析 5 篇文章...
+     批次 1/1: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: North Korean crypto hacks are reportedly powered b...
+       处理 2/5: Study finds AI chatbots abandon safe medical advic...
+       处理 3/5: The 17 top automotive, transportation, space, and ...
+       处理 4/5: The 18 top ag, food, energy, and clean tech startu...
+       处理 5/5: 2026 was the year AI pace-quitting became a thing...
+✅ TechCrunch: 5 篇新文章
+📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+✅ TechCrunch AI: 0 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: Our 11 Favorite Videogames of 2026...
+✅ The Information: 1 篇新文章
+📡 抓取: Financial Times World (https://www.ft.com/world?format=rss)
+⚠️  警告: Financial Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Markets (https://feeds.bloomberg.com/markets/news.rss)
+⚠️  警告: Bloomberg Markets - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
+⚠️  警告: Bloomberg Politics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+⚠️  警告: Bloomberg Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+⚠️  警告: Bloomberg Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+✅ CNBC Top News: 0 篇新文章
+📡 抓取: CNBC World News (https://www.cnbc.com/id/100727362/device/rss/rss.html)
+✅ CNBC World News: 0 篇新文章
+📡 抓取: CNBC Technology (https://www.cnbc.com/id/19854910/device/rss/rss.html)
+✅ CNBC Technology: 0 篇新文章
+📡 抓取: The New York Times HomePage (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
+⚠️  警告: The New York Times HomePage - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The New York Times World (https://rss.nytimes.com/services/xml/rss/nyt/World.xml)
+⚠️  警告: The New York Times World - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The New York Times Business (https://rss.nytimes.com/services/xml/rss/nyt/Business.xml)
+⚠️  警告: The New York Times Business - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The New York Times Technology (https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml)
+⚠️  警告: The New York Times Technology - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The Wall Street Journal World News (https://feeds.a.dj.com/rss/RSSWorldNews.xml)
+✅ The Wall Street Journal World News: 0 篇新文章
+📡 抓取: The Wall Street Journal US Business (https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml)
+✅ The Wall Street Journal US Business: 0 篇新文章
+📡 抓取: The Wall Street Journal Markets (https://feeds.a.dj.com/rss/RSSMarketsMain.xml)
+✅ The Wall Street Journal Markets: 0 篇新文章
+📡 抓取: The Wall Street Journal Technology (https://feeds.a.dj.com/rss/RSSWSJD.xml)
+✅ The Wall Street Journal Technology: 0 篇新文章
+📡 抓取: The Economist - The World This Week (https://www.economist.com/the-world-this-week/rss.xml)
+⚠️  警告: The Economist - The World This Week - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The Economist Business (https://www.economist.com/business/rss.xml)
+⚠️  警告: The Economist Business - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The Economist Finance & Economics (https://www.economist.com/finance-and-economics/rss.xml)
+⚠️  警告: The Economist Finance & Economics - <urlopen error [Errno 61] Connection refused>
+📡 抓取: The Economist International (https://www.economist.com/international/rss.xml)
+⚠️  警告: The Economist International - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Economist Science & Technology (https://www.economist.com/science-and-technology/rss.xml)
+⚠️  警告: The Economist Science & Technology - <urlopen error [Errno 60] Operation timed out>
+
+============================================================
+📂 MILITARY (7 个信源)
+============================================================
+
+📡 抓取: Defense News (https://www.defensenews.com/arc/outboundfeeds/rss/)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: US Navy ship spotted off Cuba as fears of military...
+✅ Defense News: 1 篇新文章
+📡 抓取: Military Times (https://www.militarytimes.com/m/rss/)
+⚠️  警告: Military Times - <unknown>:214:71: not well-formed (invalid token)
+📡 抓取: Breaking Defense (https://breakingdefense.com/full-rss-feed/?v=2)
+⚠️  警告: Breaking Defense - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Stars and Stripes (https://subscribe.stripes.com/rss)
+⚠️  警告: Stars and Stripes - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: TASS Defense (http://tass.com/rss/v2.xml)
+  🤖 批量分析 37 篇文章...
+     批次 1/8: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Early presidential election to be held in Serbia...
+       处理 2/5: IDF removes claim of Hezbollah chief of staff's el...
+       处理 3/5: Moscow airports resumed their operations...
+       处理 4/5: OSCE provisionally approved chairing countries for...
+       处理 5/5: Putin congratulated Ministry of Emergencies staff ...
+     批次 2/8: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Group of US lawmakers cautions Trump against milit...
+       处理 2/5: Israeli army strikes high-profile Hezbollah milita...
+       处理 3/5: Top diplomat reaffirms Armenia’s commitment to par...
+       处理 4/5: Three killed, two others injured in Ukrainian dron...
+       处理 5/5: Cuban ambassador says no result yet from contacts ...
+     批次 3/8: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Senior Russian diplomat sees Europeans seeking to ...
+       处理 2/5: Latest ceasefire between Russia, Ukraine broadly h...
