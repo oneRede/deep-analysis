@@ -138,3 +138,143 @@
 ✅ arXiv cs.AR (硬件架构): 0 篇新文章
 📡 抓取: arXiv physics.optics (光学/光计算) (https://export.arxiv.org/rss/physics.optics)
 ✅ arXiv physics.optics (光学/光计算): 0 篇新文章
+📡 抓取: arXiv cs.ET (新兴技术) (https://export.arxiv.org/rss/cs.ET)
+✅ arXiv cs.ET (新兴技术): 0 篇新文章
+📡 抓取: arXiv cs.PL (编程语言) (https://export.arxiv.org/rss/cs.PL)
+✅ arXiv cs.PL (编程语言): 0 篇新文章
+📡 抓取: NVIDIA Technical Blog (https://developer.nvidia.com/blog/feed/)
+✅ NVIDIA Technical Blog: 0 篇新文章
+📡 抓取: NVIDIA AI Blog (https://blogs.nvidia.com/blog/category/deep-learning/feed/)
+✅ NVIDIA AI Blog: 0 篇新文章
+📡 抓取: Google DeepMind Blog (https://deepmind.google/blog/rss.xml)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier1 文章: 1 篇（基于摘要）
+       处理 1/1: Dedicated cryptanalysis safeguards for Gemini...
+✅ Google DeepMind Blog: 1 篇新文章
+📡 抓取: SK hynix Newsroom (https://news.skhynix.com/en/feed/)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier1 文章: 1 篇（基于摘要）
+       处理 1/1: SK hynix Completes Development and Begins Mass Pro...
+✅ SK hynix Newsroom: 1 篇新文章
+
+============================================================
+📂 TIER2 (22 个信源)
+============================================================
+
+📡 抓取: CMU Machine Learning Blog (https://blog.ml.cmu.edu/feed/)
+✅ CMU Machine Learning Blog: 0 篇新文章
+📡 抓取: Hugging Face Blog (https://huggingface.co/blog/feed.xml)
+⚠️  警告: Hugging Face Blog - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: The Gradient (https://thegradient.pub/rss/)
+✅ The Gradient: 0 篇新文章
+📡 抓取: Together AI Blog (https://www.together.ai/blog/rss.xml)
+✅ Together AI Blog: 0 篇新文章
+📡 抓取: LLVM Blog (https://blog.llvm.org/index.xml)
+✅ LLVM Blog: 0 篇新文章
+📡 抓取: Rust Blog (https://blog.rust-lang.org/feed.xml)
+✅ Rust Blog: 0 篇新文章
+📡 抓取: V8 Blog (https://v8.dev/blog.atom)
+✅ V8 Blog: 0 篇新文章
+📡 抓取: WebKit Blog (https://webkit.org/feed/)
+✅ WebKit Blog: 0 篇新文章
+📡 抓取: Mozilla Hacks (https://hacks.mozilla.org/feed/)
+✅ Mozilla Hacks: 0 篇新文章
+📡 抓取: MaskRay (Fangrui Song) (https://maskray.me/blog/atom.xml)
+⚠️  警告: MaskRay (Fangrui Song) - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Embedded in Academia (John Regehr) (https://blog.regehr.org/feed)
+✅ Embedded in Academia (John Regehr): 0 篇新文章
+📡 抓取: Eli Bendersky's website (https://eli.thegreenplace.net/feeds/all.atom.xml)
+✅ Eli Bendersky's website: 0 篇新文章
+📡 抓取: Adrian Sampson's blog (https://www.cs.cornell.edu/~asampson/blog.xml)
+✅ Adrian Sampson's blog: 0 篇新文章
+📡 抓取: Daniel Lemire's blog (https://lemire.me/blog/feed/)
+✅ Daniel Lemire's blog: 0 篇新文章
+📡 抓取: Meta LLaMA Releases (https://github.com/meta-llama/llama-models/releases.atom)
+✅ Meta LLaMA Releases: 0 篇新文章
+📡 抓取: Mistral AI Releases (https://github.com/mistralai/mistral-inference/releases.atom)
+✅ Mistral AI Releases: 0 篇新文章
+📡 抓取: OpenAI GPT Releases (https://github.com/openai/openai-python/releases.atom)
+✅ OpenAI GPT Releases: 0 篇新文章
+📡 抓取: Anthropic Claude Releases (https://github.com/anthropics/anthropic-sdk-python/releases.atom)
+✅ Anthropic Claude Releases: 0 篇新文章
+📡 抓取: SambaNova Blog (https://sambanova.ai/blog/rss.xml)
+✅ SambaNova Blog: 0 篇新文章
+📡 抓取: TrendForce Insights (https://insights.trendforce.com/feed)
+✅ TrendForce Insights: 0 篇新文章
+📡 抓取: SemiEngineering (https://semiengineering.com/feed/)
+✅ SemiEngineering: 0 篇新文章
+📡 抓取: Nature Photonics (https://www.nature.com/nphoton.rss)
+⚠️  警告: Nature Photonics - <unknown>:2:0: syntax error
+
+============================================================
+📂 TIER3 (30 个信源)
+============================================================
+
+📡 抓取: 量子位 (https://www.qbitai.com/feed)
+  🤖 批量分析 1 篇文章...
+     批次 1/1: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: 蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜...
+✅ 量子位: 1 篇新文章
+📡 抓取: r/MachineLearning (https://www.reddit.com/r/MachineLearning/.rss)
+⚠️  警告: r/MachineLearning - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/LocalLLaMA (https://www.reddit.com/r/LocalLLaMA/.rss)
+⚠️  警告: r/LocalLLaMA - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/Compilers (https://www.reddit.com/r/Compilers/.rss)
+⚠️  警告: r/Compilers - <urlopen error [Errno 54] Connection reset by peer>
+📡 抓取: r/ProgrammingLanguages (https://www.reddit.com/r/ProgrammingLanguages/.rss)
+⚠️  警告: r/ProgrammingLanguages - <urlopen error [Errno 22] Invalid argument>
+📡 抓取: Tom's Hardware (https://www.tomshardware.com/feeds/all)
+  🤖 批量分析 11 篇文章...
+     批次 1/3: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: MSI's RTX 5070 gaming laptop gets massive $900 pri...
+       处理 2/5: Luxury yachts face a surge in cyber attacks, inclu...
+       处理 3/5: Japan’s word of the year is slang for someone who ...
+       处理 4/5: PS5 homebrew unlocks DisplayPort output on the fro...
+       处理 5/5: Jailbroken PS5 and PS5 Pro run Windows 11 natively...
+     批次 2/3: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Nvidia plans to become a frontier model company, w...
+       处理 2/5: Ukraine used ground drones to save four civilians ...
+       处理 3/5: Save up to $1,000 on RTX 50-series gaming laptops ...
+       处理 4/5: Chinese MiniMax AI model designed a 55nm AI accele...
+       处理 5/5: Modders break Windows 11’s ‘unbreakable’ CPU requi...
+     批次 3/3: 1 篇
+     处理 tier2/3/military 文章: 1 篇（基于全文）
+       处理 1/1: ‘Whistleblower’ warns of Russian shadow tanker plo...
+✅ Tom's Hardware: 11 篇新文章
+📡 抓取: TechCrunch (https://techcrunch.com/feed/)
+  🤖 批量分析 5 篇文章...
+     批次 1/1: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Trump warns Republicans that chip export bill woul...
+       处理 2/5: Google says it’s adding guardrails to prevent Gemi...
+       处理 3/5: Asia-Pacific ends 2026 on high cyber alert...
+       处理 4/5: The 21 top consumer, edtech, and social impact sta...
+       处理 5/5: The 38 top biotech, pharma, health, and wellness s...
+✅ TechCrunch: 5 篇新文章
+📡 抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+✅ TechCrunch AI: 0 篇新文章
+📡 抓取: The Information (https://www.theinformation.com/feed)
+  🤖 批量分析 3 篇文章...
+     批次 1/1: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: Trump Won’t Veto Chip Export Bill but Refuses to S...
+       处理 2/3: Google Bars Gemini From Helping Break Encryption...
+       处理 3/3: The Best New Tech and Business Podcasts 2026...
+✅ The Information: 3 篇新文章
+📡 抓取: Financial Times World (https://www.ft.com/world?format=rss)
+⚠️  警告: Financial Times World - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Markets (https://feeds.bloomberg.com/markets/news.rss)
+⚠️  警告: Bloomberg Markets - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Politics (https://feeds.bloomberg.com/politics/news.rss)
+⚠️  警告: Bloomberg Politics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Economics (https://feeds.bloomberg.com/economics/news.rss)
+⚠️  警告: Bloomberg Economics - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: Bloomberg Technology (https://feeds.bloomberg.com/technology/news.rss)
+⚠️  警告: Bloomberg Technology - <urlopen error [Errno 60] Operation timed out>
+📡 抓取: CNBC Top News (https://www.cnbc.com/id/100003114/device/rss/rss.html)
+✅ CNBC Top News: 0 篇新文章
