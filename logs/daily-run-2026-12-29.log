@@ -1,0 +1,157 @@
+========================================
+开始时间: 2026-12-29 07:00:05
+========================================
+正在运行 RSS 聚合器...
+/Users/rede/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+✅ 已从 /Users/rede/Git/deep_analysis/.env 加载环境变量
+============================================================
+📰 AI技术追踪 - 每日报告
+📅 报告日期: 2026-12-28 (昨天)
+🕐 运行时间: 2026-12-29 07:00:05
+============================================================
+
+🤖 使用本地模型: qwen2.5:3b
+✅ Ollama 连接成功，模型 qwen2.5:3b 可用
+
+🚀 开始抓取 RSS feeds - 2026-12-29 07:00:05
+
+
+============================================================
+🕷️  自定义网页爬取
+============================================================
+
+🕷️  爬取: DeepSeek Blog (https://deepseek.ai/blog)
+✅ DeepSeek Blog: 10 篇文章
+🕷️  爬取: DeepSeek Research (https://www.deepseek.ai/research)
+✅ DeepSeek Research: 10 篇文章
+🕷️  爬取: Qwen Blog (https://qwenlm.github.io/blog/)
+✅ Qwen Blog: 5 篇文章
+🕷️  爬取: Zhipu AI Research (https://www.zhipuai.cn/en/research/)
+✅ Zhipu AI Research: 7 篇文章
+🕷️  爬取: Kimi Blog (https://platform.kimi.ai/blog)
+✅ Kimi Blog: 9 篇文章
+🕷️  爬取: Anthropic Research (https://www.anthropic.com/research)
+✅ Anthropic Research: 19 篇文章
+🕷️  爬取 OpenAI (使用Playwright)
+🕷️  爬取: OpenAI News (https://openai.com/news)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI News: 13 篇文章
+🕷️  爬取: OpenAI Research (https://openai.com/research)
+  📡 正在访问页面...
+  ⏳ 等待Cloudflare验证（最多45秒）...
+  ✅ Cloudflare验证通过（耗时0秒）
+  ⏳ 等待内容加载...
+✅ OpenAI Research: 0 篇文章
+✅ OpenAI 总计: 13 篇文章
+🕷️  爬取: xAI Blog (https://x.ai/blog)
+❌ 爬取 xAI Blog 失败: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /blog (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1096d70d0>, 'Connection to x.ai timed out. (connect timeout=30)'))
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/blog)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/blog) 失败: HTTPSConnectionPool(host='www.physicalintelligence.company', port=443): Max retries exceeded with url: /blog (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.physicalintelligence.company', port=443) at 0x1096d7af0>, 'Connection to www.physicalintelligence.company timed out. (connect timeout=30)'))
+🕷️  爬取: Physical Intelligence (https://www.physicalintelligence.company/research)
+❌ 爬取 Physical Intelligence (https://www.physicalintelligence.company/research) 失败: 429 Client Error: Too Many Requests for url: https://www.physicalintelligence.company/research
+🕷️  爬取: Skild AI (https://www.skild.ai/blogs)
+🕷️  爬取: Figure AI (https://www.figure.ai/news)
+🕷️  爬取: 1X Technologies (https://www.1x.tech/discover)
+🕷️  爬取: UBTECH (优必选) (https://www.ubtrobot.com/en/news-list)
+🕷️  爬取: Unitree (宇树科技) (https://www.unitree.com/)
+🕷️  爬取: Agibot (智元机器人) (https://agibot.com/news)
+✅ 1X Technologies: 11 篇文章
+✅ UBTECH (优必选): 4 篇文章
+✅ Unitree (宇树科技): 5 篇文章
+✅ Agibot (智元机器人): 8 篇文章
+🕷️  爬取: Agibot Research (https://agibot.com/research/)
+❌ 爬取 Agibot Research 失败: 404 Client Error: Not Found for url: https://agibot.com/research/content/featured.js
+🕷️  爬取: Cerebras (https://www.cerebras.ai/blog)
+✅ Cerebras: 42 篇文章
+🕷️  爬取: Cerebras (https://www.cerebras.ai/publications)
+✅ Cerebras: 42 篇文章
+🕷️  爬取: SambaNova (https://sambanova.ai/blog)
+✅ SambaNova: 1 篇文章
+🕷️  爬取: Tenstorrent (https://tenstorrent.com/newsroom)
+❌ 爬取 Tenstorrent 失败: HTTPSConnectionPool(host='tenstorrent.com', port=443): Max retries exceeded with url: /newsroom (Caused by ConnectTimeoutError(<HTTPSConnection(host='tenstorrent.com', port=443) at 0x109c25910>, 'Connection to tenstorrent.com timed out. (connect timeout=30)'))
+🕷️  爬取: D-Matrix (https://www.d-matrix.ai/blog/)
+  📡 尝试curl方式...
+  ✅ curl成功访问
+✅ D-Matrix: 6 篇文章
+🕷️  爬取: Etched (https://etched.com/progress)
+✅ Etched: 3 篇文章
+🕷️  爬取: Etched (https://etched.com/research)
+✅ Etched: 3 篇文章
+🕷️  爬取: Cambricon (寒武纪) (https://www.cambricon.com/)
+✅ Cambricon (寒武纪): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/news)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Iluvatar (天数智芯) (https://www.iluvatar.com/en/research)
+✅ Iluvatar (天数智芯): 0 篇文章
+🕷️  爬取: Enflame (燧原科技) (https://www.enflame-tech.com/news)
+✅ Enflame (燧原科技): 8 篇文章
+🕷️  爬取: MetaX (沐曦) (https://www.metax-tech.com/news.html)
+✅ MetaX (沐曦): 0 篇文章
+🕷️  爬取: Biren (壁仞科技) (https://www.birentech.com/news/)
+✅ Biren (壁仞科技): 8 篇文章
+  🤖 批量分析 16 篇文章...
+     批次 1/4: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: DeepSeek Image Search: Find Pictures With Text or ...
+       处理 2/5: DeepSeek Image Search: Find Pictures With Text or ...
+       处理 3/5: Sharing our current approach to aligning Claude...
+       处理 4/5: Can coding agents accelerate social science?...
+       处理 5/5: Working with AI...
+     批次 2/4: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: Updating our coordinated vulnerability disclosure ...
+       处理 2/5: Testing Claude on real-world electronics design...
+       处理 3/5: Introducing OpenAI VoyagerReleaseDec 21, 2026...
+       处理 4/5: GPT-Ada helps physicists make progress on decades-...
+       处理 5/5: Introducing GPT-6.2 CyberProductDec 21, 2026...
+     批次 3/4: 5 篇
+     处理 tier1 文章: 5 篇（基于摘要）
+       处理 1/5: AGIBOT Retains Global Lead in Humanoid Robot Shipm...
+       处理 2/5: AGIBOT Wins UNIDO Award for Embodied AI in Manufac...
+       处理 3/5: High-level code, wafer-scale performanceNovember 1...
+       处理 4/5: A Smarter Model Won’t Save Your Bad HarnessOctober...
+       处理 5/5: Meet the 100 Newsmakers who shaped Silicon Valley ...
+     批次 4/4: 1 篇
+     处理 tier1 文章: 1 篇（基于摘要）
+       处理 1/1: The 10 Hottest AI Chips Of 2026...
+✅ 自定义网页爬取: 16 篇文章
+
+============================================================
+🕷️  军事新闻网站爬取
+============================================================
+
+📡 爬取: Jane's Defence
+  找到 0 个文章链接，开始获取详细内容...
+✅ Jane's Defence: 0 篇文章
+📡 爬取: Army Technology
+  ⚠️  cloudscraper失败: 403 Client Error: Forbidden for url: https://www.army-technology.com/
+✅ Army Technology: 9 篇文章
+📡 爬取: 环球网军事
+✅ 环球网军事: 0 篇文章
+
+✅ 军事新闻爬取总计: 9 篇文章
+
+  🤖 批量分析 8 篇文章...
+     批次 1/2: 5 篇
+     处理 tier2/3/military 文章: 5 篇（基于全文）
+       处理 1/5: Forecast: Israel defence market data (2026-2035)...
+       处理 2/5: US breaks cover with Elite 8 defence revolution...
+       处理 3/5: UK military weaknesses exposed at CDS’ RUSI speech...
+       处理 4/5: L3Harris begins construction of Virginia rocket mo...
+       处理 5/5: Smart Shooter to supply remote fire-control system...
+     批次 2/2: 3 篇
+     处理 tier2/3/military 文章: 3 篇（基于全文）
+       处理 1/3: US approves $1.375bn Black Hawk helicopter and LAI...
+       处理 2/3: Germany signs $5bn missile procurement, production...
+       处理 3/3: US Army certifies first operational IBCS Patriot b...
+
+============================================================
+📂 TIER1 (13 个信源)
+============================================================
+
+📡 抓取: arXiv cs.CL (计算与语言) (https://export.arxiv.org/rss/cs.CL)
+✅ arXiv cs.CL (计算与语言): 0 篇新文章
