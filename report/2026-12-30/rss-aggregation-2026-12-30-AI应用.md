@@ -1,7 +1,7 @@
 # RSS 聚合报告 - AI应用
 
-**生成时间**: 2026-12-31 08:24:56
-**文章数量**: 52 篇
+**生成时间**: 2026-12-31 08:26:31
+**文章数量**: 59 篇
 
 ---
 
@@ -12,7 +12,7 @@
 - **优先级**: low
 - **分类**: AI应用
 - **链接**: https://www.qbitai.com/2026/12/520088.html
-- **AI 摘要**: B站发布2026年AI测评趋势观察，00后创作者占比超五成，生活兴趣测评更受青睐。B站「AI无限竞技场」升级模型测评榜单，新增场景分榜和模型热度值，吸引135个参测模型，UP主参与度高，内容播放量超过3亿。模型测评不再只是跑分，而是真实任务中的表现，B站成为观察AI模型迭代的重要窗口。
+- **AI 摘要**: B站发布2026 AI测评趋势观察，00后创作者占比超五成，生活兴趣测评更受青睐。B站「AI无限竞技场」升级模型测评榜单，新增场景分榜和模型热度值，UP主成为AI测评的重要推动者。
 - **原始摘要**: 12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单
 
 ### 2. 阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一
@@ -22,7 +22,7 @@
 - **优先级**: low
 - **分类**: AI应用
 - **链接**: https://www.qbitai.com/2026/12/520085.html
-- **AI 摘要**: 阿里发布新一代语音模型Qwen-Audio-4，实现了语音理解、生成及实时任务执行能力的全面升级。该模型在语音合成和声音复刻方面表现优异，同时在语音识别及实时分角色转写方面也取得了显著进步。
+- **AI 摘要**: 阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一。该模型在实时交互、语音合成和语音识别方面均有提升，支持多种语言和方言，可应用于智能座舱、办公Agent等领域。
 - **原始摘要**: 12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列
 
 ### 3. A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密
@@ -32,7 +32,7 @@
 - **优先级**: low
 - **分类**: AI应用
 - **链接**: https://www.qbitai.com/2026/12/520049.html
-- **AI 摘要**: A社利用开源工具进行科研并申请专利，同时封禁原作者的问题引起了科学家们的不满。首尔大学的生物信息学家老马因向Claude提出基础科研问题而被封禁，A社还申请了利用老马团队开源工具发现的新型DNA切割酶的专利。科学家们对此表示不满，认为A社的行为不道德。
+- **AI 摘要**: A社利用AlphaFold2作者老马的开源工具，发现新型DNA切割酶并申请专利，而Claude AI对老马提出的基础科研问题进行封禁。老马因此宣布弃用Claude，并引发DeClaude运动。
 - **原始摘要**: 连夜换上DeepSeek
 
 ### 4. Is Kalshi stacked against the little guy?
@@ -42,7 +42,7 @@
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
-- **AI 摘要**: 文章讨论了预测市场Kalshi的盈利模式，指出大型交易公司会利用其优势，拒绝与赢家交易。文章还提到了零售交易者在过去一年中因使用Parlays而损失了至少15亿美元。文章归类为Fintech。
+- **AI 摘要**: 文章讨论了金融预测市场Kalshi的商业模式，指出大型投资机构通过识别并拒绝与高胜率交易者进行交易来获得优势。文章提到，Kalshi向这些大型交易者免费提供快速的体育赛事数据。文章还指出，普通用户无法查看交易对手的信息或数据优势。
 - **原始摘要**: Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
 
 ### 5. How to get the AI pop-ups in your Google Docs to go away
@@ -52,7 +52,7 @@
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
-- **AI 摘要**: 本文介绍了如何关闭Google Docs中的AI提示框。作者首先描述了遇到AI提示框的情况，然后提供了关闭它的步骤。最后，作者建议关闭Google生态系统中的其他潜在的AI功能。
+- **AI 摘要**: 本文介绍了如何关闭Google Docs中出现的AI弹窗。作者首先展示了如何关闭“Gemini”弹窗，然后建议关闭其他可能打扰用户的AI功能。
 - **原始摘要**: Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
 
 ### 6. The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
@@ -62,99 +62,122 @@
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
-- **AI 摘要**: 本文介绍了2026年TechCrunch Startup Battlefield中选出的21家金融科技、房地产科技和智慧城市领域的初创公司。这些公司涵盖了从投资者关系管理软件到共享住房所有权安排等多个领域。
+- **AI 摘要**: 本文介绍了2026年TechCrunch Startup Battlefield的21家优秀金融科技、房地产科技和智慧城市初创公司。文章没有提及任何AI技术相关内容。
 - **原始摘要**: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with...
 
-### 7. Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models
-- **来源**: Tom's Hardware (TIER3)
-- **发布日期**: Wed, 30 Dec 2026 11:00:00 +0000 (今天)
-- **类型**: news
-- **优先级**: medium
-- **分类**: AI应用
-- **链接**: https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
-- **AI 摘要**: 该文章内容涉及Google Gemini 4 Hydrogen和Carbon模型的代码被盗，属于网络安全事件。因此最合适的类别是AI应用。
-- **原始摘要**: Google says that hackers have stolen "copies of code" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of sayin...
-
-### 8. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
+### 7. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
 - **来源**: TechCrunch (TIER3)
 - **发布日期**: Wed, 30 Dec 2026 00:02:26 +0000 (昨天)
 - **类型**: news
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
-- **AI 摘要**: Meta的首席AI官在私人场合表示，AI将取代人类而非帮助人类，可能会导致经济空心化，并且政府将重新分配由AI创造的巨大财富。这与Meta公开倡导的AI应赋能而非取代人类的观点形成鲜明对比。
+- **AI 摘要**: Meta的首席AI官在私下表示，AI将比人类更擅长建立企业，并可能使政府重新分配由AI创造的巨大财富。这与Meta公开支持AI赋能而非取代的观点形成鲜明对比。
 - **原始摘要**: If you think anything is private anymore, ask Alexandr Wang how his day is going.
 
-### 9. We dug, we pestered, we published: our favorite scoops of 2026
+### 8. We dug, we pestered, we published: our favorite scoops of 2026
 - **来源**: TechCrunch (TIER3)
 - **发布日期**: Tue, 29 Dec 2026 23:23:56 +0000 (昨天)
 - **类型**: news
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
-- **AI 摘要**: 本文主要介绍了TechCrunch在2026年发现的一些重要科技新闻和故事，包括网络安全、人工智能、电动汽车和自动驾驶、风险投资以及气候科技等领域。
+- **AI 摘要**: 本文是TechCrunch的一篇新闻文章，主要报道了2026年TechCrunch发现的一些重要科技新闻和故事。文章并未涉及具体的技术细节或产品解决方案。
 - **原始摘要**: Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
 
-### 10. Predictions 2027: Google Will Buy Instinct
+### 9. Predictions 2027: Google Will Buy Instinct
 - **来源**: The Information (TIER3)
 - **发布日期**: 2026-12-30T16:14:58Z (今天)
 - **类型**: news
 - **优先级**: medium
 - **分类**: AI应用
 - **链接**: https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct
-- **AI 摘要**: 文章提到Google可能收购Instinct个人助理应用，以填补其AI产品线中的空白。Instinct是一个非常受欢迎的个人助理应用。文章讨论了Google在AI代理领域内的尝试和失败，包括Spark和Task。Instinct的收购可能会帮助Google解决其AI产品线中的问题。
+- **AI 摘要**: 文章提到Google正在寻找解决AI代理应用的问题，可能会收购Instinct这个个人助理应用。Instinct是一个非常热门的应用程序，但Google的Spark个人助理应用已经失败了。Instinct可能会帮助Google填补其AI代理应用的空白。
 - **原始摘要**: Google may have gotten its AI groove back a little with the latest Gemini 4 models, but there’s still an obvious hole in the company’s AI portfolio: a standalone AI agent app that can compete with the...
 
-### 11. Google says the Gemini hack was material. It hasn’t said why
+### 10. Google says the Gemini hack was material. It hasn’t said why
 - **来源**: CNBC Technology (TIER3)
 - **发布日期**: Wed, 30 Dec 2026 18:24:15 GMT (今天)
 - **类型**: news
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html
-- **AI 摘要**: 谷歌披露了从两个Gemini AI模型中窃取代码的事件，这是根据SEC关于重大网络安全事件的条款披露的。谷歌表示没有影响其运营，并未说明财务或竞争性影响。网络安全披露专家表示，谷歌知识产权的价值以及声誉受损的可能性可能是披露原因。
+- **AI 摘要**: 谷歌披露了从两个Gemini AI模型中窃取代码的事件，这是对重大网络安全事件的报告。谷歌表示没有对运营造成影响，并且没有详细说明财务或竞争性影响。网络安全披露专家表示，谷歌知识产权的价值和声誉受损的风险可能是报告因素之一。
 - **原始摘要**: In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.
 
-### 12. Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
+### 11. Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
 - **来源**: CNBC Technology (TIER3)
 - **发布日期**: Wed, 30 Dec 2026 07:50:23 GMT (昨天)
 - **类型**: news
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html
-- **AI 摘要**: 亚洲几家银行遭遇了未经授权的资金转移事件，涉及金额约2000万美元。Maybank新加坡分行表示，将对138个账户中未经授权转移的17.5万美元进行赔偿。受影响的客户可能面临更严格的转账限制、更长的等待时间以及可能的其他不便。
+- **AI 摘要**: 亚洲多家银行遭遇黑客攻击，导致约2000万美元的未经授权转账。受影响银行已开始进行赔偿，并可能对客户转账设置更严格的限制。
 - **原始摘要**: Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.
 
-### 13. Rubio tells Canada’s foreign minister Cuba needs immediate reforms
+### 12. MC-21 aircraft completes over 70% of certification flights — UAC
 - **来源**: TASS Defense (MILITARY)
-- **发布日期**: Wed, 30 Dec 2026 22:09:44 +0300 (今天)
+- **发布日期**: Wed, 30 Dec 2026 17:38:01 +0300 (今天)
 - **类型**: news
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://tass.com/world/2243713
-- **AI 摘要**: 文章主要讨论了美国国务卿马库斯·罗比与加拿大外长安妮特·安德森的谈话内容，涉及古巴的改革问题。文章主题不涉及AI模型、Harness工程、具身智能、AI芯片、编译器、光计算、军事技术、经济或时政。因此，最贴切的类别是：AI应用。
-- **原始摘要**: Canada earlier said it was worried about the December 28 US strike on Cuba
+- **链接**: https://tass.com/economy/2243551
+- **AI 摘要**: 俄罗斯MC-21客机已完成70%的适航飞行测试，俄罗斯联合飞机公司CEO表示，Il-114-300已获得适航证书，SJ-100已完成主要飞行测试，MC-21也接近完成适航测试。目前的重点是完成适航认证和尽快开始交付整个客机系列。
+- **原始摘要**: The SJ-100 has completed its primary flight test program
 
-### 14. v1.4.0: Pixtral 👀
+### 13. v1.3.0 Mistral-Nemo
 - **来源**: Mistral AI Releases (TIER2)
-- **发布日期**: 2024-09-13T13:10:17Z
+- **发布日期**: 2024-07-18T15:45:30Z
 - **类型**: releases
 - **优先级**: medium
 - **分类**: AI应用
-- **链接**: https://github.com/mistralai/mistral-inference/releases/tag/v1.4.0
-- **AI 摘要**: 本文发布了一个名为Pixtral的新版本1.4.0，介绍了GitHub上的mistral-inference仓库。
-- **原始摘要**: Pixtral Mistral models can now 👀 ! pip install --upgrade mistral_inference # >= 1.4.0 Download: from huggingface_hub import snapshot_download from pathlib import Path mistral_models_path = Path.home()...
+- **链接**: https://github.com/mistralai/mistral-inference/releases/tag/v1.3.0
+- **AI 摘要**: 这篇文章发布了一个新的Mistral-Nemo版本，属于GitHub上的代码托管和自动化工具。因此，最合适的类别是GitHub应用。
+- **原始摘要**: Welcome Mistral-Nemo from Mistral 🤝 NVIDIA Read more about Mistral-Nemo here. Install pip install mistral-inference>=1.3.0 Download export NEMO_MODEL=$HOME/12B_NEMO_MODEL wget https://models.mistralcd...
 
-### 15. Gemma 4 on Cerebras—The Fastest Inference is Now MultimodalJune 29, 2026
+### 14. v1.2.0 Add Mamba
+- **来源**: Mistral AI Releases (TIER2)
+- **发布日期**: 2024-07-16T18:41:37Z
+- **类型**: releases
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://github.com/mistralai/mistral-inference/releases/tag/v1.2.0
+- **AI 摘要**: 该文章标题为v1.2.0 Add Mamba，内容为GitHub上的一个仓库更新信息。内容与AI技术无关。
+- **原始摘要**: Welcome 🐍 Codestral-Mamba and 🔢 Mathstral pip install mistral-inference>=1.2.0 Codestral-Mamba pip install packaging mamba-ssm causal-conv1d transformers Download export MAMBA_CODE=$HOME/7B_MAMBA_CODE...
+
+### 15. v1.0.4 - Mistral-inference
+- **来源**: Mistral AI Releases (TIER2)
+- **发布日期**: 2024-05-24T18:32:35Z
+- **类型**: releases
+- **优先级**: medium
+- **分类**: AI应用
+- **链接**: https://github.com/mistralai/mistral-inference/releases/tag/v1.0.4
+- **AI 摘要**: 该文章为Mistral-inference项目的版本更新，内容涉及模型的发布和推理服务的部署。
+- **原始摘要**: Mistral-inference is the official inference library for all Mistral models: 7B, 8x7B, 8x22B. Install with: pip install mistral-inference Run with: from mistral_inference.model import Transformer from...
+
+### 16. How Cerebras serves GPT-5.6 Sol at up to 750 tokens per secondAugust 27, 2026
 - **来源**: Cerebras (TIER1)
-- **发布日期**: une 29, 2026
+- **发布日期**: ust 27, 2026
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.cerebras.ai/blog/gemma-4-on-cerebras-the-fastest-inference-is-now-multimodal
-- **AI 摘要**: 文章讨论了Cerebras系统上Gemma 4模型的多模态推理速度提升。
+- **链接**: https://www.cerebras.ai/blog/how-cerebras-serves-gpt-5-6-sol-at-up-to-750-tokens-per-second
+- **AI 摘要**: 文章讨论了Cerebras如何为GPT-5.6提供服务，使其每秒处理750个token的速度提升。
 
-### 16. NewsJuly 23, 2026Accelerating InferenceWe’ve raised $300M at a $10.3B valuation, led by Sequoia Capital alongside Andreessen Horowitz, Jane Street, Diffusion, Argo, and SK Hynix. We’re grateful for their support on our journey to Gigawatt-scale.
+### 17. NewsAugust 18, 2026From Zero to OneWe shipped our first rack to Jane Street.
+
+
+
+This is the first step on our mission to run the world’s inference.
+- **来源**: Etched (TIER1)
+- **发布日期**: ust 18, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://etched.com/progress/progress/from-zero-to-one
+- **AI 摘要**: 文章提到运行世界首个推理任务，属于AI应用类别。
+
+### 18. NewsJuly 23, 2026Accelerating InferenceWe’ve raised $300M at a $10.3B valuation, led by Sequoia Capital alongside Andreessen Horowitz, Jane Street, Diffusion, Argo, and SK Hynix. We’re grateful for their support on our journey to Gigawatt-scale.
 
 Our mission is to run the world’s inference. We believe the world’s most powerful models require an entirely new form of computing. Frontier models deserve frontier inference clusters: co-designed chips, packages, PCBs, cold plates, interconnects, and more that push the entire pareto curve on the most demanding workloads.
 
@@ -165,350 +188,398 @@ Today, under 1% of the global population has access to the most advanced AI mode
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://etched.com/progress/progress/accelerating-inference
-- **AI 摘要**: 文章主要介绍了公司融资情况和其致力于提供更强大的AI模型和计算技术以实现全球广泛访问的目标。
+- **AI 摘要**: 本文介绍了近期获得3亿美元融资的公司，旨在提供全球最先进的AI模型访问技术。公司计划开发新的计算技术以满足最强大的模型需求。
 
-### 17. Stop Shipping AI Slop: How Codex Spark Changes The Way You CodeMarch 04, 2026
+### 19. Figma - MultiAgentsApril 16, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: ril 16, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://www.cerebras.ai/blog/figma-multiagents
+- **AI 摘要**: 文章摘要未提供，无法生成总结。
+
+### 20. Why the AI Race Shifted to SpeedMarch 20, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: rch 20, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://www.cerebras.ai/blog/why-the-ai-race-shifted-to-speed
+- **AI 摘要**: 文章讨论了AI竞赛重心从速度转移的原因。
+
+### 21. How to stop your autoresearch loop from cheatingMarch 19, 2026
+- **来源**: Cerebras (TIER1)
+- **发布日期**: rch 19, 2026
+- **类型**: blog
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://www.cerebras.ai/blog/how-to-stop-your-autoresearch-loop-from-cheating
+- **AI 摘要**: 文章讨论如何防止自研循环作弊，与AI模型、AI芯片、编译器、光计算、军事技术、经济、时政等类别无关。
+
+### 22. Stop Shipping AI Slop: How Codex Spark Changes The Way You CodeMarch 04, 2026
 - **来源**: Cerebras (TIER1)
 - **发布日期**: rch 04, 2026
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.cerebras.ai/blog/codex-spark-best-practices
-- **AI 摘要**: 文章讨论了Codex Codex如何改变编程方式，但未提及具体技术细节或应用。
+- **AI 摘要**: 文章讨论了Codex Codex如何改变编程方式，属于AI应用类别
 
-### 18. The rise of slow personal assistantsSeptember 24, 2026
+### 23. The rise of slow personal assistantsSeptember 24, 2026
 - **来源**: Cerebras (TIER1)
 - **发布日期**: ber 24, 2026
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.cerebras.ai/blog/the-rise-of-slow-personal-assistants
-- **AI 摘要**: 文章摘要：2026年9月24日，关于个人助手发展的文章。
+- **AI 摘要**: 本文讨论了个人助手领域的发展趋势，特别是那些响应速度较慢的个人助手。
 
-### 19. We Taught an AI Agent to QA Our Cloud Console — in Plain EnglishSeptember 08, 2026
+### 24. We Taught an AI Agent to QA Our Cloud Console — in Plain EnglishSeptember 08, 2026
 - **来源**: Cerebras (TIER1)
 - **发布日期**: ber 08, 2026
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.cerebras.ai/blog/we-taught-an-ai-agent-to-qa-our-cloud-console-in-plain-english
-- **AI 摘要**: 文章讲述了如何让AI代理通过简单的英语回答云控制台的问题。
+- **AI 摘要**: 文章讲述了如何让AI代理在普通英语下回答云控制台的问题，属于AI应用类别。
 
-### 20. Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0
+### 25. Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.43270
-- **AI 摘要**: 该文章讨论了在企业文档领域对Qwen3-32B模型的适应性调整，包括KL散度的减少和在多个基准测试中的表现对比。
-- **原始摘要**: arXiv:2612.43270v2 Announce Type: new Abstract: Over two months, we adapted Qwen3-32B to work with Russian-language corporate documents. In the October training run, the Kullback-Leibler (KL) divergen...
+- **链接**: https://arxiv.org/abs/2612.42458
+- **AI 摘要**: 该文章讨论了如何通过添加训练对齐的标签对大型语言模型进行微调，以提高模型的鲁棒性。文章提出了Gold-on-Added（GoA）规则来分配标签，以提高在分布外任务中的准确性。
+- **原始摘要**: arXiv:2612.42458v1 Announce Type: new Abstract: Small classifiers are distilled from a large language model teacher's labels and made robust by adding training pairs that break a shortcut, a surface c...
 
-### 21. AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model
+### 26. AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.43401
-- **AI 摘要**: 该文章讨论了AraGuard模型，这是一个基于LLM的安全性保障模型，旨在解决阿拉伯语安全数据集和支持模型的不足问题。
+- **AI 摘要**: 本文介绍了一种名为AraGuard的阿拉伯语安全对齐数据集和模型，旨在解决阿拉伯语在内容审核和文本安全分类中的不足。
 - **原始摘要**: arXiv:2612.43401v1 Announce Type: new Abstract: LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deploym...
 
-### 22. IncluESD: Towards Inclusive Emotional Support Dialogue Systems
+### 27. IncluESD: Towards Inclusive Emotional Support Dialogue Systems
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.44147
-- **AI 摘要**: 文章讨论了情感支持对话系统在理解个体情感体验的同时，还需考虑文化因素对关注点和需求的影响。提出了一种结构化的文化校准框架，用于对话推理和支持策略选择。
+- **AI 摘要**: 文章讨论了情感支持对话系统在理解个体情感体验和文化因素对关注和需求的影响时面临的挑战，提出了一种结构化的文化校准情感支持框架。
 - **原始摘要**: arXiv:2612.44147v1 Announce Type: new Abstract: Emotional support dialogue systems need to understand not only individuals' emotional experiences but also whether cultural factors shape their concerns...
 
-### 23. MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing
+### 28. QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.41708
-- **AI 摘要**: 该文章介绍了用于土耳其文档OCR的模型MoganOCR-TR和基准测试工具TurkishOCR-Bench，属于AI应用类别。
-- **原始摘要**: arXiv:2612.41708v1 Announce Type: cross Abstract: Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded...
+- **链接**: https://arxiv.org/abs/2612.44536
+- **AI 摘要**: 该文章讨论了一种名为QCover的方法，用于通过合成查询来改进部署的KB，以解决KB中存在的缺陷问题。
+- **原始摘要**: arXiv:2612.44536v1 Announce Type: new Abstract: Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented genera...
 
-### 24. FileMem: Remembering Personal Files at the Right Level of Detail
+### 29. FileMem: Remembering Personal Files at the Right Level of Detail
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.42665
-- **AI 摘要**: 这篇文章讨论了FileMem内存系统，它能够在不同细节水平上存储观察结果，以回答特定问题。FileMem在文件检索和答案准确性任务上超过了所有评估的研究基线。
+- **AI 摘要**: 这篇文章讨论了一个名为FileMem的记忆系统，它能够在不同细节水平上存储观察结果，以回答特定问题。FileMem在文件检索和准确性任务上超过了所有评估的研究基线。
 - **原始摘要**: arXiv:2612.42665v1 Announce Type: cross Abstract: Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated pro...
 
-### 25. PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models
+### 30. PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.44179
-- **AI 摘要**: 该文章介绍了一种方法，将发表的心理学文章转换为可验证的心理学发现，并构建了一个名为PsyLib的库。文章摘要指出，这种方法从30,000篇文章中产生了59,019张卡片，这些卡片通过了数字检查。这些检...
+- **AI 摘要**: 该文章介绍了一种方法，将发表的心理学文章转化为可验证的心理学发现，并构建了一个名为PsyLib的库。文章摘要指出，这种方法从30,000篇文章中产生了59,019张卡片，这些卡片通过了数字检查。
 - **原始摘要**: arXiv:2612.44179v1 Announce Type: cross Abstract: Large language models (LLMs) talk fluently about psychology but seldom show which study supports a claim, whom it tested, or how large the effect was....
 
-### 26. SimProgrammer: Simulating Human Behaviors with LLM-generated Programs
+### 31. SimProgrammer: Simulating Human Behaviors with LLM-generated Programs
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.45002
-- **AI 摘要**: 本文介绍了一种名为SimProgrammer的框架，用于通过大型语言模型生成的程序模拟人类决策。
+- **AI 摘要**: 本文介绍了一种使用大型语言模型生成程序来模拟人类决策的通用框架SimProgrammer，该框架能够自动化从环境设置到评估的整个流程。
 - **原始摘要**: arXiv:2612.45002v1 Announce Type: cross Abstract: This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language model...
 
-### 27. Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?
+### 32. Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2612.45058
-- **AI 摘要**: 文章讨论了在SLMesh架构中使用小语言模型和廉价分类器的效果，发现小模型和分类器的组合在三种任务中表现不优于分类器本身。
+- **AI 摘要**: 文章讨论了在SLMesh模型中，使用廉价分类器和大型语言模型的组合在三种任务上的表现，发现廉价分类器在所有任务中表现更好。
 - **原始摘要**: arXiv:2612.45058v1 Announce Type: cross Abstract: When is it worth passing a request from a cheap classifier to a larger language model? We study this in SLMesh, where a TF-IDF classifier answers when...
 
-### 28. Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications
+### 33. Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 16 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.45073
+- **AI 摘要**: 文章讨论了中国和美国开放权重语言模型的安全性，通过实验测试了模型在生产环境中的表现。
+- **原始摘要**: arXiv:2612.45073v1 Announce Type: cross Abstract: US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, wea...
+
+### 34. Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2025年04月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2504.13629
-- **AI 摘要**: 文章讨论了异构大模型在科研写作中的应用，分析了不同学科、性别和地域的使用情况，以及其对论文修改和引用的影响。
+- **AI 摘要**: 文章讨论了异构大模型在科研写作中的应用和影响，涉及不同学科、性别差异以及综合修订对论文发表和引用的影响。
 - **原始摘要**: arXiv:2504.13629v2 Announce Type: replace Abstract: Generative AI may reduce communication frictions in knowledge production. Using 627,384 arXiv papers, we identify revision styles and document heter...
 
-### 29. Instruction Retrieval at Inference Time for Small Language Models
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2025年10月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2510.13935
-- **AI 摘要**: 该文章讨论了如何在小语言模型的推理过程中引入指令检索，以补充模型的知识，避免在需要时提供错误答案。
-- **原始摘要**: arXiv:2510.13935v4 Announce Type: replace Abstract: Small language models run on consumer hardware at no cost per query. However, a small model holds only a fraction of the world knowledge of a large...
-
-### 30. Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL
-- **来源**: arXiv cs.CL (计算与语言) (TIER1)
-- **提交时间**: 2025年11月
-- **类型**: arxiv
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2511.10192
-- **AI 摘要**: 本文提出了一种新的数据增强框架Text2SQL-Flow，用于解决文本到SQL任务中的数据稀缺、多样性不足和结构简单等问题。
-- **原始摘要**: arXiv:2511.10192v5 Announce Type: replace Abstract: The data-centric paradigm has emerged as a pivotal direction in artificial intelligence (AI), emphasizing the role of high-quality training data. Th...
-
-### 31. Error-Supervised Synthetic Learner Writing for Automated Essay Scoring
+### 35. Error-Supervised Synthetic Learner Writing for Automated Essay Scoring
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年09月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2609.23573
-- **AI 摘要**: 该文章讨论了如何通过错误监督来改进合成作文生成，以提高自动化作文评分系统的性能。
+- **AI 摘要**: 该文章讨论了在自动作文评分中使用带有错误监督的合成作文的方法，通过实验比较了使用真实作文和带有错误监督的合成作文进行训练的效果。
 - **原始摘要**: arXiv:2609.23573v2 Announce Type: replace Abstract: Synthetic essays can help reduce dependence on human-written data in Automated Essay Scoring (AES). However, they often lack realistic errors, limit...
 
-### 32. Real-World End-to-End Product Entity Resolution
+### 36. Real-World End-to-End Product Entity Resolution
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2611.19418
-- **AI 摘要**: 该文章讨论了四种零样本产品实体解析架构在六个基准上的性能评估，涉及多个数据集和语言噪声。
+- **AI 摘要**: 该文章讨论了在电子商务中进行产品实体解析的零样本PER架构的评估，涉及多个数据集和模型。
 - **原始摘要**: arXiv:2611.19418v2 Announce Type: replace Abstract: Product Entity Resolution (PER) in e-commerce is challenging due to unstructured text, formatting inconsistencies, promotional noise, and fine-grain...
 
-### 33. Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels
+### 37. Language Models Meet Vibration Testing for LEO Constellation Satellites with Calibrated Response Prediction from Few-shot Sweeps
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年11月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2611.20579
+- **AI 摘要**: 文章讨论了大型语言模型在低地球轨道巨型星座卫星振动测试中的应用，提出了用于验证大型语言模型驱动工程分析的确定性验证门。
+- **原始摘要**: arXiv:2611.20579v2 Announce Type: replace Abstract: Large language models (LLMs) increasingly drive engineering analysis end to end, turning textual records into the inputs of numerical programs, but...
+
+### 38. Grounding the Translation of Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年12月 (约 16 天前)
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://arxiv.org/abs/2612.20284
-- **AI 摘要**: 该文章讨论了不同供应商的语言模型在医学基准标签审核中的表现对比，涉及多模型面板与单模型面板的性能测试。
-- **原始摘要**: arXiv:2612.20284v2 Announce Type: replace Abstract: Objective: Panels of large language models (LLMs) from different vendors are used to choose benchmark labels for expert re-checking. We asked whethe...
+- **链接**: https://arxiv.org/abs/2612.09840
+- **AI 摘要**: 该文章讨论了将指令数据翻译到冰岛语术语银行中的方法，涉及大规模语言模型和翻译技术。
+- **原始摘要**: arXiv:2612.09840v2 Announce Type: replace Abstract: Of the English conversations in Dolci-Instruct-SFT, the supervised fine-tuning data of OLMo 3, we translate the 1.5 million whose first prompt is no...
 
-### 34. Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis
+### 39. Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2023年10月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2310.09909
-- **AI 摘要**: 文章讨论了GPT-4V在多模态医学诊断中的性能评估，涉及17个人体系统，并使用了多种临床图像数据。
+- **AI 摘要**: 文章讨论了GPT-4V在多模态医学诊断中的性能评估，涉及17个人体系统，使用了多种临床图像数据。
 - **原始摘要**: arXiv:2310.09909v4 Announce Type: replace-cross Abstract: Driven by the large foundation models, the development of artificial intelligence has witnessed tremendous progress lately, leading to a surge...
 
-### 35. OpenJarvis: Personal AI, On Personal Devices
+### 40. Creating a digital poet
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年02月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2602.16578
+- **AI 摘要**: 文章讨论了使用大型语言模型开发数字诗人的过程，包括模型在七个月内的迭代学习和专家反馈。最终生成了50首诗和40首出版诗。
+- **原始摘要**: arXiv:2602.16578v2 Announce Type: replace-cross Abstract: Large language models can generate fluent and creative texts, yet whether sustained human guidance can shape a coherent artistic voice without...
+
+### 41. MMORF: A Multi-agent Framework for Designing Multi-objective Retrosynthesis Planning Systems
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年04月
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2604.05075
+- **AI 摘要**: 文章讨论了MMORF框架，用于设计多目标 retrosynthesis 规划系统，该系统利用多智能体系统来平衡质量、安全和成本目标。文章提出了MMORF框架，包括模块化智能体组件，可以灵活组合和配置成不同的系统，以评估和比较不同的系统设计。
+- **原始摘要**: arXiv:2604.05075v3 Announce Type: replace-cross Abstract: Multi-objective retrosynthesis planning is a critical chemistry task requiring dynamic balancing of quality, safety, and cost objectives. Lang...
+
+### 42. OpenJarvis: Personal AI, On Personal Devices
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年05月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2605.17172
-- **AI 摘要**: 文章讨论了OpenJarvis架构，它将个人AI系统表示为五种类型的规格，旨在解决个人AI系统中本地模型与云端模型之间的性能差距问题。
+- **AI 摘要**: 文章讨论了个人AI系统中将前沿模型替换为本地模型的困难，并提出了一种新的架构OpenJarvis，该架构将个人AI系统表示为五种类型的类型化规格，包括Intelligence和Engin等。
 - **原始摘要**: arXiv:2605.17172v2 Announce Type: replace-cross Abstract: Personal AI stacks, like OpenClaw and Hermes Agent, are becoming central to daily work, yet they route nearly every query (often over sensitiv...
 
-### 36. Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights
+### 43. Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights
 - **来源**: arXiv cs.CL (计算与语言) (TIER1)
 - **提交时间**: 2026年11月
 - **类型**: arxiv
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://arxiv.org/abs/2611.28483
-- **AI 摘要**: 文章讨论了使用AI编程代理直接将能力写入预训练语言模型的权重中，而无需反向传播。该方法在验证条件下证明有效，并且在多个基准测试中提高了模型的表现。
+- **AI 摘要**: 文章介绍了一种AI代理直接将能力写入预训练语言模型的权重中，而无需反向传播。这种能力表现为一个程序，能够精确执行复杂的数学运算。
 - **原始摘要**: arXiv:2611.28483v3 Announce Type: replace-cross Abstract: Language models get new abilities by training, and edits to their weights have so far mostly revealed or redirected what a model already had....
 
-### 37. Qwen3Guard: Real-time Safety for Your Token Stream
+### 44. TurkicLex: A Lexical Knowledge Graph for the Turkic Languages
+- **来源**: arXiv cs.CL (计算与语言) (TIER1)
+- **提交时间**: 2026年12月 (约 16 天前)
+- **类型**: arxiv
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://arxiv.org/abs/2612.41561
+- **AI 摘要**: 本文介绍了一种名为TurkicLex的开放词典知识图谱，用于突厥语族语言。它结合了97个公开资源，如维基词典、词网、双语词典和同源词列表。文章还进行了三个实验测试了该图谱的效果。
+- **原始摘要**: arXiv:2612.41561v1 Announce Type: new Abstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languages. It combines 97 publicly available resources, such as Wiktionary, wordnet...
+
+### 45. Qwen3Guard: Real-time Safety for Your Token Stream
 - **来源**: Qwen Blog (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://qwenlm.github.io/blog/qwen3guard/
-- **AI 摘要**: Qwen3Guard是Qwen家族的第一个安全护栏模型，基于强大的Qwen3基础模型进行专门的细调，以确保负责任的人工智能互动，提供精确的安全检测。
+- **AI 摘要**: Qwen3Guard是Qwen家族的第一个安全护栏模型，基于强大的Qwen3基础模型进行特定的安全分类微调，确保负责任的人工智能交互。
 - **原始摘要**: Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation mo...
 
-### 38. Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency
+### 46. Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency
 - **来源**: Qwen Blog (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://qwenlm.github.io/blog/qwen-image-edit/
-- **AI 摘要**: 本文介绍了一种新的图像编辑模型Qwen-Image-Edit，该模型基于20B参数的Qwen-Image模型，能够实现精确的文字编辑，并且同时利用Qwen2.5-VL和VAE Encoder进行语义和外观编辑。
+- **AI 摘要**: Qwen-Image-Edit是Qwen-Image的图像编辑版本，基于20B参数的Qwen-Image模型，实现了文本渲染的独特能力扩展到图像编辑任务，支持精确文本编辑。同时，Qwen-Image-...
 - **原始摘要**: QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully...
 
-### 39. Security Response Center
+### 47. Security Response Center
 - **来源**: Zhipu AI Research (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: research
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.zhipuai.cn/en/zsrc
-- **AI 摘要**: 文章标题为Security Response Center，摘要未提供具体信息，无法判断其主题类别。
+- **AI 摘要**: 文章标题为Security Response Center，摘要为空，无法根据摘要判断具体类别。
 
-### 40. Business License
+### 48. Business License
 - **来源**: Zhipu AI Research (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: research
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.zhipuai.cn/en/certificates/1
-- **AI 摘要**: 文章标题为Business License，内容与Business License相关，但摘要中未提供足够的信息来判断其具体类别。根据给定的规则，无法准确判断文章主题。
+- **AI 摘要**: 文章标题为《Business License》，摘要为空，无法从摘要中提取相关信息进行分类。
 
-### 41. Kimi Open Platform: New Feature Release Log
+### 49. Kimi Open Platform: New Feature Release Log
 - **来源**: Kimi Blog (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://platform.kimi.ai/blog/posts/changelog
-- **AI 摘要**: 摘要未提供具体信息，无法总结。
+- **AI 摘要**: 文章摘要提到Kimi Open Platform的新功能发布，这通常与AI应用相关。
 
-### 42. Coding with Kimi K2: Top 6 Agents & Setup Guides
-- **来源**: Kimi Blog (TIER1)
-- **发布日期**: 2026-12-31
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://platform.kimi.ai/blog/posts/coding_with_kimi_agents_setup
-- **AI 摘要**: 文章讨论了Kimi K2的六个代理和设置指南，属于AI应用类别
-
-### 43. K2-Vendor-Verifier Now Includes "Kimi K2 Thinking"
+### 50. K2-Vendor-Verifier Now Includes "Kimi K2 Thinking"
 - **来源**: Kimi Blog (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://platform.kimi.ai/blog/posts/K2_Vendor_Verifier_Newsletter
-- **AI 摘要**: 文章提到K2-Vendor-Verifier新增了Kimi K2 Thinking功能，但未提供具体技术细节。根据摘要无法判断其具体类别。
+- **AI 摘要**: 文章提到K2-Vendor-Verifier新增了Kimi K2 Thinking功能，属于AI应用类别。
 
-### 44. Tools for building a golden library for all of mathematics
-- **来源**: Anthropic Research (TIER1)
+### 51. Kimi K2: Open Agentic Intelligence
+- **来源**: Kimi Blog (TIER1)
 - **发布日期**: 2026-12-31
-- **类型**: research
+- **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.anthropic.com/research/tools-for-a-golden-library
-- **AI 摘要**: 文章讨论了构建数学领域通用库的工具，与AI模型、AI芯片、编译器等技术无关。
+- **链接**: https://platform.kimi.ai/blog/posts/k2-report
+- **AI 摘要**: 文章标题为Kimi K2，摘要涉及开放的生成式人工智能，这与具身智能、AI模型、Harness工程、AI芯片、编译器、光计算、军事技术、经济和时政等类别不符。因此，最合适的类别是AI应用。
 
-### 45. Wellbeing and AI use: A study of 2,000 Claude users
+### 52. Wellbeing and AI use: A study of 2,000 Claude users
 - **来源**: Anthropic Research (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: research
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.anthropic.com/research/wellbeing-ai-use
-- **AI 摘要**: 文章讨论了2000名Claude用户在AI使用中的幸福感。
+- **AI 摘要**: 该文章讨论了2000名Claude用户在AI使用中的幸福感，属于AI应用类别。
 
-### 46. Cooking with NEO Beta and Nick DiGiovanniA behind the scenes look into the production of Nick DiGiovanni and NEO Beta's cooking challenge including BTS content and technical details.NOV 08 '24Dar Sleeper
-- **来源**: 1X Technologies (TIER1)
+### 53. Claude solves two open problems in the physics of black holes
+- **来源**: Anthropic Research (TIER1)
 - **发布日期**: 2026-12-31
-- **类型**: blog
+- **类型**: research
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.1x.tech/discover/cooking-with-neo-beta-and-nick-digiovanni
-- **AI 摘要**: 文章讨论了Nick DiGiovanni和NEO Beta烹饪挑战的制作过程，包括幕后花絮和技术细节。
+- **链接**: https://www.anthropic.com/research/claude-black-hole-physics
+- **AI 摘要**: 文章讨论了Claude解决黑洞物理学中的两个开放问题，这与AI模型和Harness工程无关，但与AI应用中的具体行业（如物理学）相关。
 
-### 47. d-Matrix Named a Top 5 Vendor to Watch in 2026 HPCwire Editors’ Choice Awards
+### 54. Intelligence Age
+- **来源**: OpenAI News (TIER1)
+- **发布日期**: 2026-12-31
+- **类型**: news
+- **优先级**: high
+- **分类**: AI应用
+- **链接**: https://openai.com/news/intelligence-age/
+- **AI 摘要**: 文章标题为《Intelligence Age》，摘要为空，无法从摘要中获取具体信息来判断文章主题。
+
+### 55. d-Matrix Named a Top 5 Vendor to Watch in 2026 HPCwire Editors’ Choice Awards
 - **来源**: D-Matrix (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.d-matrix.ai/announcements/d-matrix-named-a-top-5-vendor-to-watch-in-2026-hpcwire-editors-choice-awards/
-- **AI 摘要**: 文章提到d-Matrix获得了HPCwire编辑选择奖，但并未提及具体技术或应用领域。根据摘要内容，难以判断文章主题。
+- **AI 摘要**: 文章内容与AI应用相关，但更偏向于HPCwire编辑选择奖的行业评选，不属于AI应用的范畴。
 
-### 48. 2026-07-17七年WAIC同行，燧原科技持续展示国产AI算力规模化落地成果，共筑Token经济时代算力底座2026年7月17日，中国上海——2026世界人工智能大会暨人工智能全球治理高级别会议（WAIC 2026）在沪开幕。燧原科技以“芯火燎原”为主题参展WAIC 2026（世博展览馆H2馆C117、张江科学会堂海科厅Z1A-601），集中展示其在人工智能算力基础设施建设和产业应用等方面的最新成果，呈现国产AI算力从技术突破迈向规模化应用的发展图景。燧原科技展台伴随“十五五”规划纲要明确部署全面实施“了解更多
+### 56. 2026-07-17七年WAIC同行，燧原科技持续展示国产AI算力规模化落地成果，共筑Token经济时代算力底座2026年7月17日，中国上海——2026世界人工智能大会暨人工智能全球治理高级别会议（WAIC 2026）在沪开幕。燧原科技以“芯火燎原”为主题参展WAIC 2026（世博展览馆H2馆C117、张江科学会堂海科厅Z1A-601），集中展示其在人工智能算力基础设施建设和产业应用等方面的最新成果，呈现国产AI算力从技术突破迈向规模化应用的发展图景。燧原科技展台伴随“十五五”规划纲要明确部署全面实施“了解更多
 - **来源**: Enflame (燧原科技) (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.enflame-tech.com/news/news/2026-07-17
-- **AI 摘要**: 燧原科技在WAIC 2026上展示了国产AI算力的规模化落地成果，包括算力基础设施建设和产业应用等方面。
+- **AI 摘要**: 燧原科技在WAIC 2026上展示了国产AI算力的规模化落地成果，包括算力基础设施建设和产业应用。
 
-### 49. 2025-07-27燧原科技亮相WAIC，以国产算力使能互联网创新应用2025世界人工智能大会暨人工智能全球治理高级别会议（WAIC 2025）在上海隆重开幕。作为国产人工智能算力创新的关键推动者，燧原科技以“芯火燎原”为主题连续第六年参展，全面展示算力基础设施建设、AI商业化落地和研发探索的最新成果。展现多元智算进阶落地实践当前，国家正大力推进“人工智能+”行动，强化算力基础设施建设，促进国产AI算力系统在重点行业落地应用。在大模型驱动的智能产业变革中，AI算力已了解更多
-- **来源**: Enflame (燧原科技) (TIER1)
-- **发布日期**: 2026-12-31
-- **类型**: blog
-- **优先级**: high
-- **分类**: AI应用
-- **链接**: https://www.enflame-tech.com/news/news/2025-07-27
-- **AI 摘要**: 燧原科技亮相2025世界人工智能大会，展示国产算力在互联网创新中的应用和最新成果。
-
-### 50. 2025-02-25燧原S60上线近万卡为美图AI推理业务保驾护航2025蛇年元宵后，美图公司旗下美颜相机凭借“AI换装”功能爆火，获得了国内外用户的极大青睐，App下载量和使用量迅速激增的同时，也面临了海量推理算力即时支持的挑战。作为美图的战略合作伙伴，燧原科技立即做出响应，仅用4天就在2024年底建成并正式投入使用的庆阳智算中心完成了近万张推理卡上线部署，并且确保推理算力性能优异，为美图公司提供强劲的“隐形引擎”。美颜相机的AI换装效果庆阳智算中心搭载了新一了解更多
+### 57. 2025-02-25燧原S60上线近万卡为美图AI推理业务保驾护航2025蛇年元宵后，美图公司旗下美颜相机凭借“AI换装”功能爆火，获得了国内外用户的极大青睐，App下载量和使用量迅速激增的同时，也面临了海量推理算力即时支持的挑战。作为美图的战略合作伙伴，燧原科技立即做出响应，仅用4天就在2024年底建成并正式投入使用的庆阳智算中心完成了近万张推理卡上线部署，并且确保推理算力性能优异，为美图公司提供强劲的“隐形引擎”。美颜相机的AI换装效果庆阳智算中心搭载了新一了解更多
 - **来源**: Enflame (燧原科技) (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.enflame-tech.com/news/news/2025-02-25
-- **AI 摘要**: 燧原科技在庆阳智算中心部署近万张推理卡，为美图AI换装功能提供支持。
+- **AI 摘要**: 燧原科技在庆阳智算中心上线近万张推理卡，为美图公司提供AI推理支持，解决美颜相机的算力问题。
 
-### 51. 2025-02-06燧原科技实现全国各地智算中心DeepSeek的全量推理服务部署以DeepSeek-R1和V3为代表的开源模型系列在多语言理解和复杂推理任务中表现出色，极大优化了算力成本，并进一步改变了训练和部署的算法结构，这一技术创新将快速提升对于推理算力的需求，从而加速推动AI应用场景的落地。作为国产算力领军企业，燧原科技完成了对DeepSeek全量模型的高效适配，包括DeepSeek-R1/V3 671B原生模型、DeepSeek-R1-Distill-Qwen-1.5了解更多
+### 58. 2025-02-06燧原科技实现全国各地智算中心DeepSeek的全量推理服务部署以DeepSeek-R1和V3为代表的开源模型系列在多语言理解和复杂推理任务中表现出色，极大优化了算力成本，并进一步改变了训练和部署的算法结构，这一技术创新将快速提升对于推理算力的需求，从而加速推动AI应用场景的落地。作为国产算力领军企业，燧原科技完成了对DeepSeek全量模型的高效适配，包括DeepSeek-R1/V3 671B原生模型、DeepSeek-R1-Distill-Qwen-1.5了解更多
 - **来源**: Enflame (燧原科技) (TIER1)
 - **发布日期**: 2026-12-31
 - **类型**: blog
 - **优先级**: high
 - **分类**: AI应用
 - **链接**: https://www.enflame-tech.com/news/news/2025-02-06
-- **AI 摘要**: 燧原科技完成对DeepSeek全量模型的高效适配，包括671B原生模型和V3系列模型，这些模型在多语言理解和复杂推理任务中表现出色，提升了算力成本，并加速了AI应用场景的落地。
+- **AI 摘要**: 燧原科技完成对DeepSeek全量模型的高效适配，包括R1/V3 671B原生模型和Distill-Qwen-1.5等开源模型系列，提升了推理算力和算法结构，加速AI应用场景落地。
 
-### 52. 2024-08-20燧原科技万卡集群点亮，助力庆阳打造“东数西算”标杆示范案例2024年8月20日，甘肃省庆阳市——昨日在2024“数盾”生态大会上举办了“燧原科技国产万卡集群点亮仪式”，甘肃省委常委、常务副省长程晓波、庆阳市委副书记、市长周继军等领导出席了大会。周继军在发言中表示，两年多来，庆阳紧抓“东数西算”国家战略机遇，持续在平台搭建、产业协同、服务保障等方面加力突破，推动数字企业生态实现从无到有、从有到优的转变，被国家发改委和数据局评价为在八大枢纽节点中起点最高、增了解更多
-- **来源**: Enflame (燧原科技) (TIER1)
-- **发布日期**: 2026-12-31
-- **类型**: blog
+### 59. Animating worldsResearchDec 23, 2026
+- **来源**: OpenAI News (TIER1)
+- **发布日期**: 2026-12-23T00:00:00Z
+- **类型**: news
 - **优先级**: high
 - **分类**: AI应用
-- **链接**: https://www.enflame-tech.com/news/news/2024-08-20
-- **AI 摘要**: 燧原科技在甘肃省庆阳市点亮国产万卡集群，助力庆阳打造‘东数西算’标杆案例。庆阳市紧抓‘东数西算’国家战略机遇，推动数字企业生态实现从无到有、从有到优的转变。
+- **链接**: https://openai.com/index/animating-worlds/
+- **AI 摘要**: 文章摘要未提供具体内容，仅标题和日期。根据标题无法判断文章内容。
 
 ---
 
